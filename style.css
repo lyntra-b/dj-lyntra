@@ -246,3 +246,8 @@ header nav{position:static;transform:none;left:auto;margin-inline:auto}
   header .language-options{order:0;margin:0 0 0 auto}
   header nav{justify-content:space-between;gap:0}
 }
+
+/* Keep translated statistics within their own columns. */
+html:not([lang="ja"]) .metrics > div { min-width: 0; }
+html:not([lang="ja"]) .metrics strong { white-space: normal; overflow-wrap: anywhere; font-size: clamp(27px, 3.4vw, 48px); line-height: 1.15; }
+.record-head { flex-wrap: wrap; }
