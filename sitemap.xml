@@ -1,0 +1,37 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>{{ '/' | absolute_url | xml_escape }}</loc>
+    <image:image><image:loc>{{ '/assets/city.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
+    <image:image><image:loc>{{ '/assets/dj.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
+  </url>
+  <url>
+    <loc>{{ '/music.html' | absolute_url | xml_escape }}</loc>
+    <image:image><image:loc>{{ '/jackets/montagem-ignis.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
+    <image:image><image:loc>{{ '/jackets/ame.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
+    <image:image><image:loc>{{ '/jackets/ibuki.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
+    <image:image><image:loc>{{ '/jackets/price.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
+    <image:image><image:loc>{{ '/jackets/liberdade.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
+    <image:image><image:loc>{{ '/jackets/funk-best.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
+    <image:image><image:loc>{{ '/jackets/watashi.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
+    <image:image><image:loc>{{ '/jackets/lollipop.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
+    <image:image><image:loc>{{ '/jackets/snow-dome.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
+    <image:image><image:loc>{{ '/jackets/shimaenaga.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
+    <image:image><image:loc>{{ '/jackets/elf.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
+    <image:image><image:loc>{{ '/jackets/afternoon.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
+    <image:image><image:loc>{{ '/jackets/dream.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
+    <image:image><image:loc>{{ '/jackets/best.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
+    <image:image><image:loc>{{ '/jackets/sakura.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
+    <image:image><image:loc>{{ '/jackets/cherry-blossoms.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
+    <image:image><image:loc>{{ '/jackets/winter-bloom.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
+    <image:image><image:loc>{{ '/jackets/snow-light.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
+    <image:image><image:loc>{{ '/jackets/a-fight.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
+  </url>
+  <url><loc>{{ '/index-en.html' | absolute_url | xml_escape }}</loc></url>
+  <url><loc>{{ '/music-en.html' | absolute_url | xml_escape }}</loc></url>
+  <url><loc>{{ '/index-ko.html' | absolute_url | xml_escape }}</loc></url>
+  <url><loc>{{ '/music-ko.html' | absolute_url | xml_escape }}</loc></url>
+</urlset>
