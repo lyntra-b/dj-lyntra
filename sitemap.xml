@@ -34,4 +34,6 @@ layout: null
   <url><loc>{{ '/music-en.html' | absolute_url | xml_escape }}</loc></url>
   <url><loc>{{ '/index-ko.html' | absolute_url | xml_escape }}</loc></url>
   <url><loc>{{ '/music-ko.html' | absolute_url | xml_escape }}</loc></url>
+  <url><loc>{{ '/index-pt.html' | absolute_url | xml_escape }}</loc></url>
+  <url><loc>{{ '/index-es.html' | absolute_url | xml_escape }}</loc></url>
 </urlset>
