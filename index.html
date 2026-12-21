@@ -31,6 +31,11 @@
 #music .ignis-story-entry a{box-sizing:border-box;position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 11px;font-size:clamp(13px,2vw,15px);font-weight:500;line-height:1.25;letter-spacing:.02em;color:#ded9e1;text-decoration:none}
 #music .ignis-story-entry a::after{content:"";position:absolute;inset:7px 0;border:1px solid #4b4040;border-left-color:#9c664a;border-radius:3px;pointer-events:none}
 #music .ignis-story-entry a:is(:hover,:focus-visible){color:#fff;text-decoration:underline;text-underline-offset:3px}
+@media (min-width: 740px) {
+  #about .roots-story { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.8rem 1rem; max-width: none; }
+  #about .roots-story > h3 { grid-column: 1 / -1; margin-bottom: 0; }
+  #about .roots-story > .music-story-card { margin-block: 0; }
+}
 </style>
 </head>
 <body id="top">
