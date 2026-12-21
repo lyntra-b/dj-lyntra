@@ -4,7 +4,7 @@ layout: null
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>{{ '/' | absolute_url | xml_escape }}</loc>
+    <loc>{{ '/index.html' | absolute_url | xml_escape }}</loc>
     <image:image><image:loc>{{ '/assets/city.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
     <image:image><image:loc>{{ '/assets/dj.jpg' | absolute_url | xml_escape }}</image:loc></image:image>
   </url>
@@ -36,4 +36,8 @@ layout: null
   <url><loc>{{ '/music-ko.html' | absolute_url | xml_escape }}</loc></url>
   <url><loc>{{ '/index-pt.html' | absolute_url | xml_escape }}</loc></url>
   <url><loc>{{ '/index-es.html' | absolute_url | xml_escape }}</loc></url>
+  <url><loc>{{ '/ignis.html' | absolute_url | xml_escape }}</loc></url>
+  <url><loc>{{ '/llama.html' | absolute_url | xml_escape }}</loc></url>
+  <url><loc>{{ '/sobe.html' | absolute_url | xml_escape }}</loc></url>
+  <url><loc>{{ '/ame.html' | absolute_url | xml_escape }}</loc></url>
 </urlset>
