@@ -1,0 +1,82 @@
+/* Scoped to the new section; the rest of the homepage keeps its original styles. */
+#music-story, .music-story-card { scroll-margin-top: 7rem; }
+.music-story-header { max-width: 46rem; }
+.music-story-header h2 { margin: .22em 0 .6em; font-size: clamp(2rem, 5vw, 3.5rem); }
+.music-story-header p:not(.music-story-kicker), .music-story-card p:not(.music-story-kicker) { color: #d4d0de; line-height: 1.85; margin: 0 0 .8em; }
+.music-story-kicker { margin: 0; color: #ffab7e; font-size: .78rem; font-weight: 700; letter-spacing: .12em; }
+.music-story ul { list-style: none; padding: 0; }
+.music-story-jumps, .music-story-card ul { display: flex; flex-wrap: wrap; gap: .45rem .8rem; }
+.music-story-jumps { margin: 1.65rem 0 1rem; }
+.music-story a { color: #ffd0b5; display: inline-block; padding: .35em 0; text-decoration: underline; text-underline-offset: .2em; }
+.music-story a:hover { color: #fff; }
+.music-story a:focus-visible, .music-story-entry a:focus-visible { outline: 2px solid #ffab7e; outline-offset: 4px; }
+.music-story-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; }
+.music-story-card { min-width: 0; padding: clamp(1rem, 3vw, 1.5rem); border: 1px solid #ffd0b52e; border-radius: 1rem; background: #141019; }
+.music-story-card h3 { color: #fff; font-size: clamp(1.15rem, 2vw, 1.45rem); margin: .45rem 0 .65rem; }
+.music-story-card ul { margin: .7rem 0 0; }
+.music-story-entry { margin: 1em 0 0; }
+.music-story-entry a { display: inline-block; color: #ffd0b5; text-decoration: underline; text-underline-offset: .2em; padding: .45em 0; }
+@media (max-width: 640px) { .music-story-grid { grid-template-columns: 1fr; } }
+
+.music-story .music-story-cover { display: flex; align-items: center; gap: 1rem; padding: .25rem 0; margin: .35rem 0 .8rem; min-width: 0; text-decoration: none; }
+.music-story-cover img { flex: 0 0 auto; width: min(34%, 110px); height: auto; aspect-ratio: 1; border: 1px solid #ffab7e50; border-radius: .6rem; object-fit: cover; }
+.music-story-cover-title { display: block; overflow-wrap: anywhere; color: #fff; line-height: 1.4; }
+.music-story-cover-action { display: block; margin-top: .25em; font-size: .88rem; text-decoration: underline; text-underline-offset: .2em; }
+.music-story-cover:hover .music-story-cover-title { text-decoration: underline; }
+
+.music-story-hero {
+  position: relative; isolation: isolate; display: grid;
+  grid-template-columns: minmax(0, 1.04fr) minmax(0, 1.2fr);
+  align-items: center; gap: clamp(1.3rem, 4vw, 3.6rem);
+  padding: clamp(1rem, 4vw, 3.3rem); margin: 0 0 clamp(1.15rem, 3vw, 2.4rem);
+  border-radius: 1.25rem; border: 1px solid #ffb08355;
+  background: radial-gradient(ellipse at 9% 15%, #70315460 0, transparent 58%),
+              radial-gradient(ellipse at 94% 90%, #71381753 0, transparent 62%), #120f18;
+}
+.music-story .music-story-hero h2 { margin: .2em 0; font-size: clamp(2rem, 5.5vw, 3.9rem); letter-spacing: .01em; line-height: 1.15; }
+.music-story-hero-sub { max-width: 23em; margin: .7em 0 0; color: #f6e6e1; font-size: clamp(1rem, 2vw, 1.23rem); line-height: 1.65; }
+.music-story-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.5rem, 1.5vw, 1.15rem); min-width: 0; }
+.music-story .music-story-pair a { display: block; min-width: 0; padding: 0; text-decoration: none; }
+.music-story-pair img { display: block; box-sizing: border-box; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border: 1px solid #ffffff39; border-radius: .75rem; }
+.music-story-pair span { display: block; margin-top: .45rem; color: #ffd6bf; font-size: .8rem; line-height: 1.4; overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: .2em; }
+.music-story .music-story-header { max-width: 62rem; padding-inline: clamp(0rem, 2vw, 1.5rem); }
+.music-story .music-story-jumps a { padding: .44rem .75rem; border: 1px solid #ffa67455; border-radius: 999px; text-decoration: none; min-height: 2.5rem; }
+.music-story .music-story-jumps a:hover { text-decoration: underline; background: #331f29; }
+.music-story .music-story-card { border-top: 3px solid var(--story-accent,#ffa171); background: linear-gradient(150deg,var(--story-tint,#271a1b),#141019 57%); }
+.music-story-card#story-anime { --story-accent: #f1a0c2; --story-tint: #382237; }
+.music-story-card#story-satire { --story-accent: #f3b66f; --story-tint: #312319; }
+.music-story-card#story-funk { --story-accent: #ef9268; --story-tint: #2e1a1a; }
+.music-story-card#story-rock { --story-accent: #a9b4f2; --story-tint: #22253d; }
+@media(max-width: 680px) {
+  .music-story-hero { grid-template-columns: minmax(0, 1fr); }
+  .music-story-pair span { font-size: .75rem; }
+}
+
+/* Same content and URL at every width. Three layouts for the music guide. */
+.music-story { --music-thumb: 96px; }
+.music-story-cover img { width: min(34%, var(--music-thumb)); }
+@media (width >= 1080px) {
+  .music-story { --music-thumb: 128px; }
+  .music-story-hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1.24fr); }
+  .music-story-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; }
+}
+@media (640px <= width < 1080px) {
+  .music-story { --music-thumb: 88px; }
+  .music-story-hero { grid-template-columns: minmax(0, 1fr); align-items: start; }
+  .music-story-pair { width: 100%; grid-template-columns: repeat(2, minmax(0,1fr)); max-width: 33rem; justify-self: center; }
+  .music-story-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (width < 640px) {
+  .music-story-hero, .music-story-grid { grid-template-columns: minmax(0, 1fr); }
+  .music-story .music-story-jumps a { min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; }
+  .music-story .music-story-card { padding: 1rem; }
+}
+
+.music-story-track-links { border-top:1px solid #ffab7e45; margin-top:1.35rem;padding-top:.75rem;display:flex;flex-wrap:wrap;gap:.45rem 1rem;align-items:center }
+
+.roots-story { margin-top: clamp(1.5rem,4vw,3rem); max-width: 55rem; }
+.roots-story h3 { font-size: clamp(1.35rem,3vw,1.85rem); }
+.roots-story .music-story-card { margin-block: .8rem; }
+.roots-story h4 { font-size: clamp(1.05rem,2.5vw,1.3rem); margin: .4rem 0 .55rem; line-height:1.5; }
+
+#track-stories { scroll-margin-top: 7rem; }
