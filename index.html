@@ -27,12 +27,10 @@
 <meta name="twitter:image" content="https://lyntra-b.github.io/dj-lyntra/assets/city.jpg"/>
 <meta name="google-site-verification" content="3_WOkicCiOxkBFDePRMMwbziOw-GNI1wiYKDdFEe1FI" />
 <style>
-.hero .ignis-buttons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;width:min(94%,880px);max-width:none;margin:14px auto 0}
-.hero .ignis-buttons .btn,.hero .ignis-buttons .btn:nth-child(n+3){min-width:0;width:100%;box-sizing:border-box;height:auto;min-height:46px;padding:8px 10px;font-size:14px;letter-spacing:0;white-space:normal;overflow-wrap:anywhere;text-align:center;line-height:1.35}
-.hero .ignis-buttons .btn svg{flex:0 0 16px;width:16px;height:16px}
-.hero .ignis-buttons .ignis-cta{grid-column:1/-1;justify-self:center;width:max-content;max-width:100%;padding-inline:22px}
-@media(min-width:776px){.hero .call{top:auto;bottom:clamp(22px,4.1vw,60px)}}
-@media(max-width:775px){.hero .ignis-buttons{grid-template-columns:repeat(2,minmax(0,1fr));max-width:490px}.hero .ignis-buttons .ignis-cta{width:100%}}
+#music .ignis-story-entry{flex:0 0 100%;margin:0;padding:10px 0 2px}
+#music .ignis-story-entry a{box-sizing:border-box;position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 11px;font-size:clamp(13px,2vw,15px);font-weight:500;line-height:1.25;letter-spacing:.02em;color:#ded9e1;text-decoration:none}
+#music .ignis-story-entry a::after{content:"";position:absolute;inset:7px 0;border:1px solid #4b4040;border-left-color:#9c664a;border-radius:3px;pointer-events:none}
+#music .ignis-story-entry a:is(:hover,:focus-visible){color:#fff;text-decoration:underline;text-underline-offset:3px}
 </style>
 </head>
 <body id="top">
@@ -52,12 +50,7 @@
 <main>
 <section aria-label="DJ LYNTRA" class="hero">
 <h1><picture><source media="(max-width:650px)" srcset="assets/dj.jpg"/><img alt="DJ LYNTRA（DJリントラ）公式サイト" fetchpriority="high" src="assets/city.jpg"/></picture></h1>
-<div class="call"><p>世界へ、音を。</p><div class="buttons ignis-buttons">
-<a class="btn primary ignis-cta" href="https://www.youtube.com/watch?v=eWt_8T6yVXM"><svg aria-hidden="true"><use href="#play"></use></svg><span>MONTAGEM IGNISをYouTubeで観る</span></a>
-<a class="btn" href="https://www.tunecore.co.jp/artists?id=1003748">配信サービスで聴く</a>
-<a class="btn" href="https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668356849496"><svg><use href="#book"></use></svg>小説を読む</a>
-<a class="btn" href="https://note.com/dj_lyntra"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14 3H4v18h16V9zM14 3v6h6M8 12h8M8 16h6"></path></svg>DJ LYNTRA 公式note</a>
-<a class="btn" href="https://note.com/joyous_quince503"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14 3H4v18h16V9zM14 3v6h6M8 12h8M8 16h6"></path></svg>麟虎（リントラ）のnote</a></div></div>
+<div class="call"><p>世界に、音を。</p></div>
 </section>
 <section class="wrap block" id="music">
 <div class="heading"><h2>Music<span class="visually-hidden">　DJ LYNTRAの楽曲・アルバム</span></h2><a class="textlink" href="https://www.tunecore.co.jp/artists?id=1003748">TuneCoreで全作品を見る<svg><use href="#out"></use></svg></a></div>
@@ -145,7 +138,8 @@
 <h3><a href="https://linkco.re/11RS7vgU?lang=en">スノーライト・ロマンス</a></h3>
 <a aria-label="スノーライト・ロマンス　この曲を聴く" class="listen" href="https://linkco.re/11RS7vgU?lang=en">この曲を聴く <svg aria-hidden="true"><use href="#out"></use></svg></a></article>
 </div></div></div>
-<div class="music-path"><a class="textlink" href="music.html">ジャンルや曲名から楽曲を探す <svg><use href="#out"></use></svg></a>
+<div class="music-path">
+<p class="ignis-story-entry"><a href="ignis.html">MONTAGEM IGNIS</a></p><a class="textlink" href="music.html">ジャンルや曲名から楽曲を探す <svg><use href="#out"></use></svg></a>
 <div hidden="" id="preview-tools"><button id="choose" type="button">ジャケットを追加してプレビュー</button><input accept="image/png,image/jpeg,image/webp,image/avif" hidden="" id="preview-files" multiple="" type="file"/><span id="preview-result" role="status"></span></div></div>
 <p class="music-story-entry"><a href="#music-story">曲のストーリーを読む →</a></p>
 <div class="platforms">
