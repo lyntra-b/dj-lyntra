@@ -40,4 +40,5 @@ layout: null
   <url><loc>{{ '/llama.html' | absolute_url | xml_escape }}</loc></url>
   <url><loc>{{ '/sobe.html' | absolute_url | xml_escape }}</loc></url>
   <url><loc>{{ '/ame.html' | absolute_url | xml_escape }}</loc></url>
+  <url><loc>{{ '/rintra.html' | absolute_url | xml_escape }}</loc></url>
 </urlset>
