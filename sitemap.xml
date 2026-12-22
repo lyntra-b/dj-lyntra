@@ -41,4 +41,5 @@ layout: null
   <url><loc>{{ '/sobe.html' | absolute_url | xml_escape }}</loc></url>
   <url><loc>{{ '/ame.html' | absolute_url | xml_escape }}</loc></url>
   <url><loc>{{ '/rintra.html' | absolute_url | xml_escape }}</loc></url>
+  <url><loc>https://lyntra-b.github.io/dj-lyntra/dj-lyntra-profile.html</loc></url>
 </urlset>
