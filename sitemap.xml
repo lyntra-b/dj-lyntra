@@ -40,7 +40,7 @@ layout: null
   <url><loc>{{ '/llama.html' | absolute_url | xml_escape }}</loc></url>
   <url><loc>{{ '/sobe.html' | absolute_url | xml_escape }}</loc></url>
   <url><loc>{{ '/ame.html' | absolute_url | xml_escape }}</loc></url>
-  <url><loc>{{ '/rintra.html' | absolute_url | xml_escape }}</loc></url>
+  <url><loc>{{ '/rintra.html' | absolute_url | xml_escape }}</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://lyntra-b.github.io/dj-lyntra/dj-lyntra-profile.html</loc></url>
   <url><loc>{{ '/annual-report.html' | absolute_url | xml_escape }}</loc></url>
 </urlset>
