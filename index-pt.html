@@ -48,6 +48,7 @@
 #latest-note .latest-note-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem 1rem;margin-bottom:.6rem}#latest-note article{min-width:0;border-top:1px solid #ffffff24;padding:.7rem 0}#latest-note h3{font-size:.85rem;margin:0 0 .25rem;color:#ded9e1}#latest-note article a{display:flex;align-items:center;min-height:44px;overflow-wrap:anywhere;color:inherit;text-underline-offset:.2em}#latest-note time{display:block;font-size:.8rem;color:#bcb6c4}#latest-note .heading{flex-wrap:wrap}@media(max-width:650px){#latest-note .latest-note-grid{grid-template-columns:1fr}}
 </style>
 <link rel="stylesheet" href="music-story.css"/>
+<noscript><style>.reel .rail-tools{display:none!important}.reel.ready:not(.expanded) .rail-window{overflow:visible}.reel.ready:not(.expanded) .rail{grid-auto-flow:row;grid-template-columns:repeat(var(--count),minmax(0,1fr));grid-auto-columns:auto}</style></noscript>
 </head>
 <body id="top">
 <svg hidden="" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -74,11 +75,11 @@
 </section>
 <section class="wrap block" id="music">
 <div class="heading"><h2>Music<span class="visually-hidden">　DJ LYNTRA songs and albums</span></h2><a class="textlink" href="https://www.tunecore.co.jp/artists?id=1003748">Veja todos os lançamentos no TuneCore<svg><use href="#out"></use></svg></a></div>
-<div aria-label="DJ LYNTRA songs and albums" class="reel" role="region">
-<div class="rail-tools" hidden="">
-<button aria-controls="release-list" aria-expanded="false" id="all-covers">Mostrar todos os lançamentos</button>
-<div aria-hidden="true" class="progress"><i></i></div>
-<output aria-live="off" id="position"></output>
+<div aria-label="DJ LYNTRA songs and albums" class="reel ready" role="region">
+<div class="rail-tools">
+<button aria-controls="release-list" aria-expanded="false" id="all-covers" data-back-label="Voltar ao carrossel">Mostrar tudo</button>
+<div aria-hidden="true" class="progress"><i style="width:5.263157894736842%"></i></div>
+<output aria-live="off" id="position">01 / 19</output>
 <button aria-label="Capa anterior" id="prev"><svg viewbox="0 0 24 24"><path d="m15 5-7 7 7 7"></path></svg></button>
 <button aria-label="Pausar reprodução automática" id="rotate"><svg viewbox="0 0 24 24"><path d="M8 6v12m8-12v12"></path></svg></button>
 <button aria-label="Próxima capa" id="next"><svg viewbox="0 0 24 24"><path d="m9 5 7 7-7 7"></path></svg></button>
@@ -245,5 +246,5 @@
 <div class="latest-note-grid"><article><h3>DJ LYNTRA</h3><!-- LATEST_DJ_START --><a href="https://note.com/dj_lyntra/n/n602f154e2c2c" lang="ja">鳴り止まない一年だった。──DJ LYNTRAの2026年</a><time datetime="2026-12-18">2026-12-18</time><!-- LATEST_DJ_END --></article><article><h3>麟虎 / Rintora</h3><!-- LATEST_RIN_START --><a href="https://note.com/joyous_quince503/n/nedaa3d61e214" lang="ja">吉見百穴の秘密</a><time datetime="2026-12-23">2026-12-23</time><!-- LATEST_RIN_END --></article></div>
 <a class="textlink" href="https://lyntra-b.github.io/">Mais novidades no portal LYNTRA ↗</a></section></main>
 <footer class="wrap"><span>© 2026 DJ LYNTRA</span><a href="#top">Voltar ao início<svg><use href="#up"></use></svg></a></footer>
-<dialog aria-labelledby="caption"><div class="viewer"><button aria-label="Fechar" class="close">×</button><img alt=""/><div class="controls"><button aria-label="Imagem anterior">←</button><span id="caption"></span><button aria-label="Próxima imagem">→</button></div><a class="play-link textlink" hidden=""></a><a class="full" rel="noopener" target="_blank">Abrir imagem em tamanho original ↗</a></div></dialog>
+<dialog aria-labelledby="caption"><div class="viewer"><button aria-label="Fechar" class="close">×</button><img alt=""/><div class="controls"><button aria-label="Imagem anterior">←</button><span id="caption"></span><button aria-label="Próxima imagem">→</button></div><a class="play-link textlink" hidden=""></a><a class="full" href="jackets/montagem-ignis.jpg" rel="noopener" target="_blank">Abrir imagem em tamanho original ↗</a></div></dialog>
 </body></html>

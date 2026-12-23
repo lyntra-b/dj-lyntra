@@ -2,6 +2,7 @@
 const $ = s => document.querySelector(s);
 const reel = $('.reel'), track = $('.rail'), tools = $('.rail-tools');
 const all = $('#all-covers'), toggle = $('#rotate');
+const allLabel=all.textContent, backLabel=all.dataset.backLabel || 'Back to slideshow';
 const viewer = $('dialog[aria-labelledby="caption"]');
 const photo = viewer.querySelector('img'), playLink = viewer.querySelector('.play-link');
 const [back, forward] = viewer.querySelectorAll('.controls button');
@@ -50,7 +51,7 @@ all.onclick=()=>{
   expanded=!expanded;
   reel.classList.toggle('expanded',expanded);
   all.setAttribute('aria-expanded',String(expanded));
-  all.textContent=expanded?'Back to slideshow':'Show all';
+  all.textContent=expanded?backLabel:allLabel;
   track.replaceChildren(...order);
   update();
 };
@@ -121,7 +122,7 @@ for(const dlg of [viewer]){
   dlg.onclose=schedule;
 }
 tools.hidden=false;reel.classList.add('ready');
-all.textContent='Show all';
+all.textContent=allLabel;
 update();
 
 
