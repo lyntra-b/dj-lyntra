@@ -135,6 +135,8 @@ function addCover(file,url){
     card.removeAttribute('id');
     const a=card.querySelector('.art'), cover=card.querySelector('img'), link=card.querySelector('.listen');
     a.href=cover.src=url;
+    cover.removeAttribute("srcset");
+    cover.removeAttribute("sizes");
     a.dataset.title=name;
     a.setAttribute('aria-label',name+'のジャケットを拡大');
     cover.alt='DJ LYNTRA『'+name+'』のジャケット';
