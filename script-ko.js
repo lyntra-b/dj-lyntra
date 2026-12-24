@@ -103,9 +103,9 @@ function showImage(n){
 document.addEventListener('click',e=>{
   if(performance.now()<blockClickUntil && e.target.closest('.rail, .viewer')){e.preventDefault();return}
   const a=e.target.closest('a.art');
-  if(!a||!viewer.showModal||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+  if(!a||a.hasAttribute('data-popular-link')||!viewer.showModal||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
   e.preventDefault();
-  group=track.contains(a)?order.map(c=>c.querySelector('.art')):a.closest('.covers')?[...a.closest('.covers').querySelectorAll('.art')]:[a];
+  group=track.contains(a)?order.map(c=>c.querySelector('.art')).filter(a=>!a.hasAttribute('data-popular-link')):a.closest('.covers')?[...a.closest('.covers').querySelectorAll('.art')]:[a];
   showImage(group.indexOf(a));
   viewer.showModal();schedule();
 });
@@ -134,6 +134,9 @@ function addCover(file,url){
     const card=order[0].cloneNode(true);
     card.removeAttribute('id');
     const a=card.querySelector('.art'), cover=card.querySelector('img'), link=card.querySelector('.listen');
+    a.removeAttribute('data-popular-link');
+    a.style.removeProperty('cursor');
+    card.removeAttribute('data-rank');
     a.href=cover.src=url;
     cover.removeAttribute("srcset");
     cover.removeAttribute("sizes");
@@ -167,7 +170,7 @@ if(location.protocol==='file:'){
     $('#preview-result').textContent=added?added+'장 추가 (미리보기만)':'새 이미지가 없습니다';
     update();
   };
-}else{
+}else if(!track.hasAttribute('data-popular-ranking')){
   fetch('jackets.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(names=>{
     if(!Array.isArray(names))return;
     for(const file of names)if(validName(file))addCover(file,'jackets/'+encodeURIComponent(file));

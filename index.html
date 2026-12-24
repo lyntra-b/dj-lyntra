@@ -46,6 +46,7 @@
 #latest-note .latest-note-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem 1rem;margin-bottom:.6rem}#latest-note article{min-width:0;border-top:1px solid #ffffff24;padding:.7rem 0}#latest-note h3{font-size:.85rem;margin:0 0 .25rem;color:#ded9e1}#latest-note article a{display:flex;align-items:center;min-height:44px;overflow-wrap:anywhere;color:inherit;text-underline-offset:.2em}#latest-note time{display:block;font-size:.8rem;color:#bcb6c4}#latest-note .heading{flex-wrap:wrap}@media(max-width:650px){#latest-note .latest-note-grid{grid-template-columns:1fr}}
 </style>
 <noscript><style>.reel .rail-tools{display:none!important}.reel.ready:not(.expanded) .rail-window{overflow:visible}.reel.ready:not(.expanded) .rail{grid-auto-flow:row;grid-template-columns:repeat(var(--count),minmax(0,1fr));grid-auto-columns:auto}</style></noscript>
+<style> .skip-link{position:fixed;top:.5rem;left:.5rem;z-index:10000;transform:translateY(-160%);padding:.75rem 1rem;background:#fff;color:#111;border:2px solid #111;border-radius:.25rem}.skip-link:focus{transform:translateY(0)}</style>
 </head>
 <body id="top">
 <svg hidden="" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -56,15 +57,15 @@
 <symbol id="x" viewbox="0 0 24 24"><path d="M2 2h5.8L22 22h-5.8ZM21 2l-7.8 8.9M3 22l7.8-8.9"></path></symbol>
 <symbol id="up" viewbox="0 0 24 24"><path d="M12 21V3m-8 8 8-8 8 8"></path></symbol>
 </defs></svg>
-<header><div class="wrap bar">
+<a class="skip-link" href="#main-content">本文へ移動</a><header><div class="wrap bar">
 <a class="brand" href="#top"><img alt="" height="42" src="assets/logo.jpg" width="42"/>DJ LYNTRA</a>
-<nav aria-label="ページ内メニュー"><a href="#music">Music</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#links">Links</a></nav>
-<div class="social"><a aria-label="DJ LYNTRAのX" href="https://x.com/Asteris80162311"><svg><use href="#x"></use></svg></a><a aria-label="MONTAGEM IGNISをYouTubeで観る" href="https://www.youtube.com/watch?v=eWt_8T6yVXM"><svg><use href="#youtube"></use></svg></a></div>
+<nav aria-label="ページ内メニュー"><a href="#music">音楽</a><a href="#projects">活動</a><a href="#about">紹介</a><a href="#links">リンク</a></nav>
+<div class="social"><a aria-label="DJ LYNTRAのX" href="https://x.com/Asteris80162311"><svg><use href="#x"></use></svg></a><a aria-label="代表曲を聴く — MONTAGEM IGNIS" href="https://www.youtube.com/watch?v=eWt_8T6yVXM"><svg><use href="#youtube"></use></svg></a></div>
 <div class="language-options"><a aria-current="page" class="language-switch" href="https://lyntra-b.github.io/dj-lyntra/" hreflang="ja" lang="ja">日本語</a><a class="language-switch" href="index-en.html" hreflang="en" lang="en">English</a><a class="language-switch" href="index-ko.html" hreflang="ko" lang="ko">한국어</a><a class="language-switch" href="index-pt.html" hreflang="pt" lang="pt">Português</a><a class="language-switch" href="index-es.html" hreflang="es" lang="es">Español</a></div></div></header>
-<main>
+<main id="main-content" tabindex="-1">
 <section aria-label="DJ LYNTRA" class="hero">
-<h1><picture><source media="(max-width:650px)" srcset="assets/dj.jpg"/><img alt="DJ LYNTRA（DJリントラ）公式サイト" fetchpriority="high" src="assets/city.jpg"/></picture></h1>
-<div class="call" style="padding-top:clamp(24px,5vw,96px)"><p>世界に、音を。</p></div>
+<h1><span class="visually-hidden">DJ LYNTRA（DJリントラ）公式サイト・日本発の音楽</span><picture><source media="(max-width:650px)" srcset="assets/dj.jpg"/><img alt="" fetchpriority="high" src="assets/city.jpg"/></picture></h1>
+<div class="call" style="padding-top:clamp(24px,5vw,96px)"><p>世界に、音を。</p><div class="buttons" style="display:flex;justify-content:center"><a class="btn primary" href="https://www.youtube.com/watch?v=eWt_8T6yVXM">MONTAGEM IGNISを聴く</a></div></div>
 </section>
 <section class="wrap block" id="music">
 <div class="heading"><h2>Music<span class="visually-hidden">　DJ LYNTRAの楽曲・アルバム</span></h2><a class="textlink" href="https://www.tunecore.co.jp/artists?id=1003748">TuneCoreで全作品を見る<svg><use href="#out"></use></svg></a></div>

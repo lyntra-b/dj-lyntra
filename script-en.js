@@ -3,6 +3,12 @@ const $ = s => document.querySelector(s);
 const reel = $('.reel'), track = $('.rail'), tools = $('.rail-tools');
 const all = $('#all-covers'), toggle = $('#rotate');
 const allLabel=all.textContent, backLabel=all.dataset.backLabel || 'Back to slideshow';
+const localeLabels={
+  en:{pause:'Pause autoplay',play:'Play autoplay',count:'covers'},
+  pt:{pause:'Pausar reprodução automática',play:'Iniciar reprodução automática',count:'capas'},
+  es:{pause:'Pausar reproducción automática',play:'Iniciar reproducción automática',count:'portadas'}
+};
+const labels=localeLabels[document.documentElement.lang]||localeLabels.en;
 const viewer = $('dialog[aria-labelledby="caption"]');
 const photo = viewer.querySelector('img'), playLink = viewer.querySelector('.play-link');
 const [back, forward] = viewer.querySelectorAll('.controls button');
@@ -15,9 +21,9 @@ function update(){
   const count = parseInt(getComputedStyle(reel).getPropertyValue('--count'),10);
   const pos = order.indexOf(track.firstElementChild) + 1;
   [...track.children].forEach((item,i)=>{item.inert = !expanded && i >= count});
-  $('#position').textContent = expanded ? order.length+' covers' : String(pos).padStart(2,'0')+' / '+order.length;
+  $('#position').textContent = expanded ? order.length+' '+labels.count : String(pos).padStart(2,'0')+' / '+order.length;
   $('.progress i').style.width = 100*pos/order.length+'%';
-  toggle.setAttribute('aria-label',running ? 'Pause autoplay' : 'Play autoplay');
+  toggle.setAttribute('aria-label',running ? labels.pause : labels.play);
   toggle.title = toggle.getAttribute('aria-label');
   toggle.querySelector('svg').innerHTML = running ? '<path d="M8 6v12m8-12v12"/>' : '<use href="#play"/>';
   schedule();
@@ -104,9 +110,9 @@ function showImage(n){
 document.addEventListener('click',e=>{
   if(performance.now()<blockClickUntil && e.target.closest('.rail, .viewer')){e.preventDefault();return}
   const a=e.target.closest('a.art');
-  if(!a||!viewer.showModal||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+  if(!a||a.hasAttribute('data-popular-link')||!viewer.showModal||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
   e.preventDefault();
-  group=track.contains(a)?order.map(c=>c.querySelector('.art')):a.closest('.covers')?[...a.closest('.covers').querySelectorAll('.art')]:[a];
+  group=track.contains(a)?order.map(c=>c.querySelector('.art')).filter(a=>!a.hasAttribute('data-popular-link')):a.closest('.covers')?[...a.closest('.covers').querySelectorAll('.art')]:[a];
   showImage(group.indexOf(a));
   viewer.showModal();schedule();
 });
@@ -135,6 +141,9 @@ function addCover(file,url){
     const card=order[0].cloneNode(true);
     card.removeAttribute('id');
     const a=card.querySelector('.art'), cover=card.querySelector('img'), link=card.querySelector('.listen');
+    a.removeAttribute('data-popular-link');
+    a.style.removeProperty('cursor');
+    card.removeAttribute('data-rank');
     a.href=cover.src=url;
     cover.removeAttribute("srcset");
     cover.removeAttribute("sizes");
@@ -168,7 +177,7 @@ if(location.protocol==='file:'){
     $('#preview-result').textContent=added?added+' added (preview only)':'No new images';
     update();
   };
-}else{
+}else if(!track.hasAttribute('data-popular-ranking')){
   fetch('jackets.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(names=>{
     if(!Array.isArray(names))return;
     for(const file of names)if(validName(file))addCover(file,'jackets/'+encodeURIComponent(file));

@@ -43,4 +43,18 @@ layout: null
   <url><loc>{{ '/rintra.html' | absolute_url | xml_escape }}</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://lyntra-b.github.io/dj-lyntra/dj-lyntra-profile.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>{{ '/annual-report.html' | absolute_url | xml_escape }}</loc></url>
+  <url><loc>https://lyntra-b.github.io/dj-lyntra/music-pt.html</loc></url>
+  <url><loc>https://lyntra-b.github.io/dj-lyntra/music-es.html</loc></url>
+  <url><loc>https://lyntra-b.github.io/dj-lyntra/ignis-en.html</loc></url>
+  <url><loc>https://lyntra-b.github.io/dj-lyntra/ignis-pt.html</loc></url>
+  <url><loc>https://lyntra-b.github.io/dj-lyntra/ignis-es.html</loc></url>
+  <url><loc>https://lyntra-b.github.io/dj-lyntra/ame-en.html</loc></url>
+  <url><loc>https://lyntra-b.github.io/dj-lyntra/ame-pt.html</loc></url>
+  <url><loc>https://lyntra-b.github.io/dj-lyntra/ame-es.html</loc></url>
+  <url><loc>https://lyntra-b.github.io/dj-lyntra/sobe-en.html</loc></url>
+  <url><loc>https://lyntra-b.github.io/dj-lyntra/sobe-pt.html</loc></url>
+  <url><loc>https://lyntra-b.github.io/dj-lyntra/sobe-es.html</loc></url>
+  <url><loc>https://lyntra-b.github.io/dj-lyntra/llama-en.html</loc></url>
+  <url><loc>https://lyntra-b.github.io/dj-lyntra/llama-pt.html</loc></url>
+  <url><loc>https://lyntra-b.github.io/dj-lyntra/llama-es.html</loc></url>
 </urlset>

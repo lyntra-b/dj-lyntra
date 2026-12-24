@@ -49,6 +49,7 @@
 </style>
 <link rel="stylesheet" href="music-story.css"/>
 <noscript><style>.reel .rail-tools{display:none!important}.reel.ready:not(.expanded) .rail-window{overflow:visible}.reel.ready:not(.expanded) .rail{grid-auto-flow:row;grid-template-columns:repeat(var(--count),minmax(0,1fr));grid-auto-columns:auto}</style></noscript>
+<style> .skip-link{position:fixed;top:.5rem;left:.5rem;z-index:10000;transform:translateY(-160%);padding:.75rem 1rem;background:#fff;color:#111;border:2px solid #111;border-radius:.25rem}.skip-link:focus{transform:translateY(0)}</style>
 </head>
 <body id="top">
 <svg hidden="" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -59,22 +60,22 @@
 <symbol id="x" viewbox="0 0 24 24"><path d="M2 2h5.8L22 22h-5.8ZM21 2l-7.8 8.9M3 22l7.8-8.9"></path></symbol>
 <symbol id="up" viewbox="0 0 24 24"><path d="M12 21V3m-8 8 8-8 8 8"></path></symbol>
 </defs></svg>
-<header><div class="wrap bar">
+<a class="skip-link" href="#main-content">Saltar al contenido</a><header><div class="wrap bar">
 <a class="brand" href="#top"><img alt="" height="42" src="assets/logo.jpg" width="42"/>DJ LYNTRA</a>
-<nav aria-label="Page navigation"><a href="#music">Music</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#links">Links</a></nav>
-<div class="social"><a aria-label="DJ LYNTRA on X" href="https://x.com/Asteris80162311"><svg><use href="#x"></use></svg></a><a aria-label="YouTube video" href="https://www.youtube.com/watch?v=eWt_8T6yVXM&amp;list=OLAK5uy_lFn3cwvC2r_M4UKYMWTU7nmuXaKwBTwTA"><svg><use href="#youtube"></use></svg></a></div>
+<nav aria-label="Navegación de la página"><a href="#music">Música</a><a href="#projects">Proyectos</a><a href="#about">Quiénes somos</a><a href="#links">Enlaces</a></nav>
+<div class="social"><a aria-label="DJ LYNTRA on X" href="https://x.com/Asteris80162311"><svg><use href="#x"></use></svg></a><a aria-label="Escucha una canción destacada — MONTAGEM IGNIS" href="https://www.youtube.com/watch?v=eWt_8T6yVXM"><svg><use href="#youtube"></use></svg></a></div>
 <div class="language-options"><a class="language-switch" href="https://lyntra-b.github.io/dj-lyntra/" hreflang="ja" lang="ja">日本語</a><a class="language-switch" href="index-en.html" hreflang="en" lang="en">English</a><a class="language-switch" href="index-ko.html" hreflang="ko" lang="ko">한국어</a><a class="language-switch" href="index-pt.html" hreflang="pt" lang="pt">Português</a><a aria-current="page" class="language-switch" href="index-es.html" hreflang="es" lang="es">Español</a></div></div></header>
-<main>
+<main id="main-content" tabindex="-1">
 <section aria-label="DJ LYNTRA" class="hero">
-<h1><picture><source media="(max-width:650px)" srcset="assets/dj.jpg"/><img alt="DJ LYNTRA official site" fetchpriority="high" src="assets/city.jpg"/></picture></h1>
+<h1><span class="visually-hidden">DJ LYNTRA — sitio oficial, música de Japón</span><picture><source media="(max-width:650px)" srcset="assets/dj.jpg"/><img alt="" fetchpriority="high" src="assets/city.jpg"/></picture></h1>
 <div class="call"><p>Sonido para el mundo.</p><div class="buttons">
-<a class="btn primary" href="https://www.tunecore.co.jp/artists?id=1003748"><svg><use href="#play"></use></svg>Escucha la música</a>
+<a class="btn primary" href="https://www.youtube.com/watch?v=eWt_8T6yVXM"><svg><use href="#play"></use></svg>MONTAGEM IGNIS</a>
 <a class="btn" href="https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668356849496"><svg><use href="#book"></use></svg>Lee la novela (en japonés)</a>
-<a class="btn" href="https://note.com/dj_lyntra"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14 3H4v18h16V9zM14 3v6h6M8 12h8M8 16h6"></path></svg>DJ LYNTRA official note</a>
+<a class="btn" href="https://note.com/dj_lyntra"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14 3H4v18h16V9zM14 3v6h6M8 12h8M8 16h6"></path></svg>note oficial de DJ LYNTRA</a>
 <a class="btn" href="https://note.com/joyous_quince503"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14 3H4v18h16V9zM14 3v6h6M8 12h8M8 16h6"></path></svg>note de Rintora</a></div></div>
 </section>
 <section class="wrap block" id="music">
-<div class="heading"><h2>Music<span class="visually-hidden">　DJ LYNTRA songs and albums</span></h2><a class="textlink" href="https://www.tunecore.co.jp/artists?id=1003748">Ver todos los lanzamientos en TuneCore<svg><use href="#out"></use></svg></a></div>
+<div class="heading"><h2>Música<span class="visually-hidden"> — DJ LYNTRA</span></h2><a class="textlink" href="https://www.tunecore.co.jp/artists?id=1003748">Ver todos los lanzamientos en TuneCore<svg><use href="#out"></use></svg></a></div>
 <div aria-label="DJ LYNTRA songs and albums" class="reel ready" role="region">
 <div class="rail-tools">
 <button aria-controls="release-list" aria-expanded="false" id="all-covers" data-back-label="Volver al carrusel">Ver todo</button>
@@ -159,7 +160,7 @@
 <h3><a href="https://linkco.re/11RS7vgU?lang=en">スノーライト・ロマンス</a></h3>
 <a aria-label="スノーライト・ロマンス　Escuchar la canción" class="listen" href="https://linkco.re/11RS7vgU?lang=en">Escuchar la canción <svg aria-hidden="true"><use href="#out"></use></svg></a></article>
 </div></div></div>
-<div class="music-path"><a class="textlink" href="music-en.html">Buscar música por género o título (en inglés) <svg><use href="#out"></use></svg></a>
+<div class="music-path"><a class="textlink" href="music-es.html">Buscar música por género o título <svg><use href="#out"></use></svg></a>
 <div hidden="" id="preview-tools"><button id="choose" type="button">Add a cover to preview</button><input accept="image/png,image/jpeg,image/webp,image/avif" hidden="" id="preview-files" multiple="" type="file"/><span id="preview-result" role="status"></span></div></div>
 <div class="platforms">
 <a href="https://open.spotify.com/artist/58doKgJcMmVCsstX6MuhrQ">Spotify <svg><use href="#out"></use></svg></a>
@@ -231,18 +232,18 @@
 </section>
 <section class="wrap block" id="links"><div class="heading"><h2>Links<span class="visually-hidden">　Official social media and note</span></h2></div>
 <div class="links"><a href="https://dj-lyntra.booth.pm/">BOOTH <span>Tienda y páginas para colorear</span></a>
-<a href="music-en.html">Catálogo musical <span>Buscar por género</span></a>
+<a href="music-es.html">Catálogo musical <span>Buscar por género</span></a>
 <a href="https://www.youtube.com/@DJLYNTRA">YouTube <span>Canal oficial de DJ LYNTRA</span></a>
 <a href="https://x.com/Asteris80162311">X <span>@Asteris80162311</span></a>
 <a href="https://x.com/asteris80162311/status/2133653465461059757">X <span>DJ LYNTRA Official post</span></a>
 <a href="https://www.threads.com/@lyntra_b">Threads <span>@lyntra_b</span></a>
 <a href="https://linktr.ee/DJ_LYNTRA">Linktree <span>Enlaces de música y redes sociales</span></a>
-<a href="https://note.com/dj_lyntra" id="note-links">note <span>DJ LYNTRA official note</span></a>
+<a href="https://note.com/dj_lyntra" id="note-links">note <span>note oficial de DJ LYNTRA</span></a>
 <a href="https://note.com/joyous_quince503">note <span>note de Rintora</span></a>
 </div>
 <div class="contact" id="contact"><div><small>Contact</small><h3>Consultas profesionales y licencias musicales</h3><p>Invitamos a los creadores a utilizar la música de DJ LYNTRA en sus videos.</p></div>
 <a class="textlink" href="mailto:djlyntra.official@gmail.com">djlyntra.official@gmail.com <svg><use href="#out"></use></svg></a></div>
-</section><div class="wrap"><nav class="music-story-track-links" aria-label="Historias de las canciones (japonés)"><strong>Historias de las canciones (japonés)</strong><a href="ignis.html" hreflang="ja">MONTAGEM IGNIS</a><a href="ame.html" hreflang="ja">MONTAGEM AME</a><a href="sobe.html" hreflang="ja">SOBE!</a><a href="llama.html" hreflang="ja">Llama del Guerrero</a></nav></div><section class="wrap block" id="latest-note" aria-labelledby="latest-note-title"><div class="heading"><h2 id="latest-note-title">Últimos artículos en note</h2><small>Artículos en japonés</small></div>
+</section><div class="wrap"><nav class="music-story-track-links" aria-label="Historias de las canciones (japonés)"><strong>Historias de las canciones (japonés)</strong><a href="ignis-es.html" hreflang="es">MONTAGEM IGNIS</a><a href="ame-es.html" hreflang="es">MONTAGEM AME</a><a href="sobe-es.html" hreflang="es">SOBE!</a><a href="llama-es.html" hreflang="es">Llama del Guerrero</a></nav></div><section class="wrap block" id="latest-note" aria-labelledby="latest-note-title"><div class="heading"><h2 id="latest-note-title">Últimos artículos en note</h2><small>Artículos en japonés</small></div>
 <div class="latest-note-grid"><article><h3>DJ LYNTRA</h3><!-- LATEST_DJ_START --><a href="https://note.com/dj_lyntra/n/n602f154e2c2c" lang="ja">鳴り止まない一年だった。──DJ LYNTRAの2026年</a><time datetime="2026-12-18">2026-12-18</time><!-- LATEST_DJ_END --></article><article><h3>麟虎 / Rintora</h3><!-- LATEST_RIN_START --><a href="https://note.com/joyous_quince503/n/nedaa3d61e214" lang="ja">吉見百穴の秘密</a><time datetime="2026-12-23">2026-12-23</time><!-- LATEST_RIN_END --></article></div>
 <a class="textlink" href="https://lyntra-b.github.io/">Más novedades en el portal LYNTRA ↗</a></section></main>
 <footer class="wrap"><span>© 2026 DJ LYNTRA</span><a href="#top">Volver arriba<svg><use href="#up"></use></svg></a></footer>

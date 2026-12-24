@@ -1,0 +1,86 @@
+{
+  "period_start": "2025-12-23",
+  "period_end": "2026-12-22",
+  "tracks": [
+    {
+      "video_id": "QvKQOGVJnYU",
+      "title": "MONTAGEM AME",
+      "variant": "brasil",
+      "image": "popular-QvKQOGVJnYU.webp",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "video_id": "eWt_8T6yVXM",
+      "title": "MONTAGEM IGNIS",
+      "variant": "original",
+      "image": "popular-eWt_8T6yVXM.webp",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "video_id": "1gGwiGsUNsg",
+      "title": "MONTAGEM IGNIS",
+      "variant": "slowed",
+      "image": "popular-1gGwiGsUNsg.webp",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "video_id": "tWzxa_5S6-Q",
+      "title": "Shimaenaga",
+      "variant": "thai",
+      "image": "popular-tWzxa_5S6-Q.webp",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "video_id": "gPo7Q2HN5vQ",
+      "title": "Llama del Guerrero que Enciende el Barrio",
+      "variant": "automotivo",
+      "image": "popular-gPo7Q2HN5vQ.webp",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "video_id": "fLbaTlh48iA",
+      "title": "BATIDÃO HOLALA!",
+      "variant": "trumpet",
+      "image": "popular-fLbaTlh48iA.webp",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "video_id": "TNutqMiW1x8",
+      "title": "SOBE!",
+      "variant": "phonk",
+      "image": "popular-TNutqMiW1x8.webp",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "video_id": "qCkVpS7uRs0",
+      "title": "Snow Light Romance – Snowboard Lovers",
+      "variant": "kpop",
+      "image": "popular-qCkVpS7uRs0.webp",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "video_id": "25Y_aSQ4ggo",
+      "title": "Lollipop Dance",
+      "variant": "philippines",
+      "image": "popular-25Y_aSQ4ggo.webp",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "video_id": "wFsWBlk0Yu4",
+      "title": "MONTAGEM AME",
+      "variant": "japan",
+      "image": "popular-wFsWBlk0Yu4.webp",
+      "width": 640,
+      "height": 360
+    }
+  ]
+}

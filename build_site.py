@@ -10,6 +10,7 @@ from datetime import timezone, timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from news_archive import generate_news, update_sitemap
+from popular_tracks import load_popular_tracks, render_popular_tracks
 
 BASE = "https://lyntra-b.github.io/dj-lyntra/"
 ACCOUNTS = {"DJ": "dj_lyntra", "RIN": "joyous_quince503"}
@@ -66,7 +67,7 @@ def build():
     entries = {key: latest(account) for key, account in ACCOUNTS.items()}
     out.mkdir()
     for p in root.iterdir():
-        if p.is_file() and not p.is_symlink() and p.suffix.lower() in EXTENSIONS and not p.name.startswith(".") and p.name != "profile-news.json":
+        if p.is_file() and not p.is_symlink() and p.suffix.lower() in EXTENSIONS and not p.name.startswith(".") and p.name not in {"profile-news.json", "popular-tracks.json"}:
             shutil.copy2(p, out / p.name)
     for dirname in ("assets", "jackets"):
         for p in (root / dirname).rglob("*"):
@@ -74,12 +75,15 @@ def build():
                 target = out / p
                 target.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(p, target)
+    popular = load_popular_tracks(root / "popular-tracks.json", root)
     for filename in HOMES + PROFILES:
         p = out / filename
         page = p.read_text(encoding="utf-8")
         keys = list(ACCOUNTS) if filename in HOMES else [key for key in ACCOUNTS if "<!-- LATEST_" + key + "_START -->" in page]
         for key in keys:
             page = replace_entry(page, key, entries[key])
+        if filename in HOMES:
+            page = render_popular_tracks(page, filename, popular)
         p.write_text(page, encoding="utf-8")
     news_locations = generate_news(root / "profile-news.json", out)
     for filename in ("sitemap.xml", "robots.txt"):

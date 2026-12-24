@@ -83,12 +83,35 @@ def replace_marker(page, key, content):
     _,after=rest.split(end,1)
     return before+start+content+end+after
 
-def archive_page(profile, filename, title, body, back):
+ARCHIVE_META = {
+    "rintra": ("AI・小説・IT・社会復帰の活動", "rintra-author-hero.webp",
+               "創作机と未来都市をモチーフにした麟虎のキービジュアル", 1600, 900),
+    "dj": ("AI音楽・音楽トレンド", "assets/city.jpg",
+           "DJ LYNTRA公式サイトのキービジュアル", 1774, 887),
+}
+
+def archive_page(profile, filename, title, body, back, count=None):
     name,profile_file,anchor,_=PROFILES[profile]
     canonical=BASE+filename
+    subject,image,image_alt,width,height=ARCHIVE_META[profile]
+    full_title=title+'｜'+name
+    # Give every monthly archive a distinct, truthful description.
+    description=(name+'の'+subject+'に関する'+title+'の記録（'+str(count)+'件）。日付・出典付き。'
+                 if count is not None else name+'の'+subject+'に関するニュースを年月別に閲覧できる一覧。日付・出典付き。')
+    image_url=BASE+image
+    def meta(key,value,is_property=False):
+        return '<meta '+('property' if is_property else 'name')+'="'+esc(key)+'" content="'+esc(str(value))+'">'
+    cards=''.join(meta(k,v,p) for k,v,p in [
+        ('og:type','website',True),('og:locale','ja_JP',True),('og:site_name','DJ LYNTRA',True),
+        ('og:title',full_title,True),('og:description',description,True),('og:url',canonical,True),
+        ('og:image',image_url,True),('og:image:width',width,True),('og:image:height',height,True),
+        ('og:image:alt',image_alt,True),('twitter:card','summary_large_image',False),
+        ('twitter:title',full_title,False),('twitter:description',description,False),
+        ('twitter:image',image_url,False),('twitter:image:alt',image_alt,False),
+    ])
     return ('<!doctype html>\n<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
-            +'<title>'+esc(title)+'｜'+esc(name)+'</title><meta name="description" content="'+esc(name+'のAI・音楽・活動関連ニュースの記録。日付と出典付き。')+'">'
-            +'<link rel="canonical" href="'+canonical+'"><meta name="robots" content="index,follow">'
+            +'<title>'+esc(full_title)+'</title><meta name="description" content="'+esc(description)+'">'
+            +'<link rel="canonical" href="'+esc(canonical)+'"><meta name="robots" content="index,follow">'+cards
             +'<style>:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;color:#f1f0e9;background:#101115;font-family:system-ui,-apple-system,sans-serif;line-height:1.85}main{width:min(760px,calc(100% - 36px));margin:auto;padding:32px 0 64px}a{color:#e3c69f;overflow-wrap:anywhere;text-underline-offset:.25em;display:inline-block;min-height:44px;padding:.4rem 0}a:focus-visible{outline:2px solid #e3c69f;outline-offset:3px}h1{font-size:clamp(28px,5vw,42px);line-height:1.3}h2{margin-top:2rem;font-size:1.4rem}ul{padding-left:1.3rem}li{margin-bottom:1.25rem;overflow-wrap:anywhere}time,.category{color:#c3c4c8;font-size:.9rem}nav{margin-bottom:1.2rem}</style></head><body><main>'
             +'<nav aria-label="関連ページ"><a href="'+profile_file+'#'+anchor+'">← '+esc(name)+'のプロフィールへ</a>'+back+'</nav>'
             +'<h1>'+esc(title)+'</h1>'+body+'</main></body></html>\n')
@@ -119,7 +142,7 @@ def generate_news(path, out):
                 index_body+='<li><a href="'+month_name+'">'+month_title+'（'+str(len(current))+'件）</a></li>'
                 content='<ul>'+"\n".join(li(r,profile,archive=True) for r in current)+'</ul>'
                 back='　<a href="'+index_name+'">ニュース一覧へ</a>'
-                (out/month_name).write_text(archive_page(profile,month_name,month_title,content,back),encoding="utf-8")
+                (out/month_name).write_text(archive_page(profile,month_name,month_title,content,back,count=len(current)),encoding="utf-8")
                 locations[month_name]=max(r["date"] for r in current)
             index_body+="</ul>"
         (out/index_name).write_text(archive_page(profile,index_name,"過去のニュース",index_body or '<p>まだ記録はありません。</p>',""),encoding="utf-8")

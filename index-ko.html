@@ -49,6 +49,7 @@
 </style>
 <link rel="stylesheet" href="music-story.css"/>
 <noscript><style>.reel .rail-tools{display:none!important}.reel.ready:not(.expanded) .rail-window{overflow:visible}.reel.ready:not(.expanded) .rail{grid-auto-flow:row;grid-template-columns:repeat(var(--count),minmax(0,1fr));grid-auto-columns:auto}</style></noscript>
+<style> .skip-link{position:fixed;top:.5rem;left:.5rem;z-index:10000;transform:translateY(-160%);padding:.75rem 1rem;background:#fff;color:#111;border:2px solid #111;border-radius:.25rem}.skip-link:focus{transform:translateY(0)}</style>
 </head>
 <body id="top">
 <svg hidden="" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -59,16 +60,16 @@
 <symbol id="x" viewbox="0 0 24 24"><path d="M2 2h5.8L22 22h-5.8ZM21 2l-7.8 8.9M3 22l7.8-8.9"></path></symbol>
 <symbol id="up" viewbox="0 0 24 24"><path d="M12 21V3m-8 8 8-8 8 8"></path></symbol>
 </defs></svg>
-<header><div class="wrap bar">
+<a class="skip-link" href="#main-content">본문으로 이동</a><header><div class="wrap bar">
 <a class="brand" href="#top"><img alt="" height="42" src="assets/logo.jpg" width="42"/>DJ LYNTRA</a>
 <nav aria-label="페이지 메뉴"><a href="#music">음악</a><a href="#projects">프로젝트</a><a href="#about">소개</a><a href="#links">링크</a></nav>
-<div class="social"><a aria-label="X에서 DJ LYNTRA 보기" href="https://x.com/Asteris80162311"><svg><use href="#x"></use></svg></a><a aria-label="YouTube 영상" href="https://youtu.be/fyCEyMgckfs"><svg><use href="#youtube"></use></svg></a></div>
+<div class="social"><a aria-label="X에서 DJ LYNTRA 보기" href="https://x.com/Asteris80162311"><svg><use href="#x"></use></svg></a><a aria-label="대표곡 듣기 — MONTAGEM IGNIS" href="https://www.youtube.com/watch?v=eWt_8T6yVXM"><svg><use href="#youtube"></use></svg></a></div>
 <div class="language-options"><a class="language-switch" href="https://lyntra-b.github.io/dj-lyntra/" hreflang="ja" lang="ja">日本語</a><a class="language-switch" href="index-en.html" hreflang="en" lang="en">English</a><a aria-current="page" class="language-switch" href="index-ko.html" hreflang="ko" lang="ko">한국어</a><a class="language-switch" href="index-pt.html" hreflang="pt" lang="pt">Português</a><a class="language-switch" href="index-es.html" hreflang="es" lang="es">Español</a></div></div></header>
-<main>
+<main id="main-content" tabindex="-1">
 <section aria-label="DJ LYNTRA" class="hero">
-<h1><picture><source media="(max-width:650px)" srcset="assets/dj.jpg"/><img alt="DJ LYNTRA 공식 사이트" fetchpriority="high" src="assets/city.jpg"/></picture></h1>
+<h1><span class="visually-hidden">DJ LYNTRA 공식 사이트</span><picture><source media="(max-width:650px)" srcset="assets/dj.jpg"/><img alt="" fetchpriority="high" src="assets/city.jpg"/></picture></h1>
 <div class="call"><p>세상을 향한 소리.</p><div class="buttons">
-<a class="btn primary" href="https://www.tunecore.co.jp/artists?id=1003748"><svg><use href="#play"></use></svg>음악 듣기</a>
+<a class="btn primary" href="https://www.youtube.com/watch?v=eWt_8T6yVXM"><svg><use href="#play"></use></svg>MONTAGEM IGNIS</a>
 <a class="btn" href="https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668356849496"><svg><use href="#book"></use></svg>소설 읽기 (일본어)</a>
 <a class="btn" href="https://note.com/dj_lyntra"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14 3H4v18h16V9zM14 3v6h6M8 12h8M8 16h6"></path></svg>DJ LYNTRA 공식 note</a>
 <a class="btn" href="https://note.com/joyous_quince503"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14 3H4v18h16V9zM14 3v6h6M8 12h8M8 16h6"></path></svg>린토라의 note</a></div></div>
