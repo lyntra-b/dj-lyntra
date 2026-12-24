@@ -1,0 +1,35 @@
+[
+  {
+    "profile": "rintra",
+    "date": "2026-12-24",
+    "category": "ai",
+    "headline": "",
+    "summary": "OpenAIが先端AIの学習開始前に安全性を審査し、必要なら学習を中断する仕組みと実例を公開。",
+    "source": "OpenAI",
+    "source_date": "2026-12-22",
+    "source_url": "https://openai.com/index/openai-safety-cases-update/",
+    "comment": ""
+  },
+  {
+    "profile": "dj",
+    "date": "2026-12-24",
+    "category": "ai",
+    "headline": "",
+    "summary": "Deezerが利用者向けに、AI生成と判定した楽曲を検索から除外できるフィルターを導入。",
+    "source": "Deezer",
+    "source_date": "2026-12-21",
+    "source_url": "https://newsroom-deezer.com/2026/12/deezer-activates-ai-music-filter/",
+    "comment": "こうした機能があってもいいと思います。ただ、真摯に作った音楽まで敬遠され、再生数が落ちてしまったら、正直やるせないですね。"
+  },
+  {
+    "profile": "dj",
+    "date": "2026-12-24",
+    "category": "music",
+    "headline": "",
+    "summary": "Billboard JAPANの急上昇曲チャートでは、劇場版『薬屋のひとりごと』主題歌の米津玄師「春が灯り」が首位。クリスマス・冬の定番曲も上位に多数登場。",
+    "source": "Billboard JAPAN",
+    "source_date": "2026-12-23",
+    "source_url": "https://www.billboard-japan.com/d_news/detail/168730/2",
+    "comment": ""
+  }
+]
