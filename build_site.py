@@ -15,7 +15,7 @@ from popular_tracks import load_popular_tracks, render_popular_tracks
 BASE = "https://lyntra-b.github.io/dj-lyntra/"
 ACCOUNTS = {"DJ": "dj_lyntra", "RIN": "joyous_quince503"}
 HOMES = ("index.html", "index-en.html", "index-ko.html", "index-pt.html", "index-es.html")
-PROFILES = ("dj-lyntra-profile.html", "rintra.html")
+PROFILES = ("dj-lyntra-profile.html", "rintra.html", "rintra-en.html", "dj-lyntra-profile-en.html")
 EXTENSIONS = {".html", ".css", ".js", ".json", ".jpg", ".jpeg", ".png", ".webp", ".svg", ".ico", ".gif", ".woff2"}
 
 def fetch(url, limit=2_000_000):
