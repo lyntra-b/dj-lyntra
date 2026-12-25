@@ -49,7 +49,7 @@ def load_popular_tracks(path, root=None):
         raise ValueError("Ranking must contain exactly 10 music videos")
     seen=set()
     for row in tracks:
-        if not isinstance(row,dict) or set(row)!={"video_id","title","variant","image","width","height"}:
+        if not isinstance(row,dict) or not ({"video_id","title","variant","image","width","height"} <= set(row) <= {"video_id","title","variant","image","width","height","small_image"}):
             raise ValueError("Unexpected track schema")
         vid=row["video_id"]
         if not isinstance(vid,str) or not re.fullmatch(r"[A-Za-z0-9_-]{11}",vid) or vid in seen:
@@ -64,6 +64,10 @@ def load_popular_tracks(path, root=None):
         image=row["image"]
         if not isinstance(image,str) or not re.fullmatch(r"(?:assets/|jackets/)?[A-Za-z0-9_-]+\.(?:webp|jpg|jpeg|png)",image) or not (root/image).is_file():
             raise ValueError("Missing or invalid artwork: "+str(image))
+        if "small_image" in row:
+            small=row["small_image"]
+            if row["width"]!=640 or row["height"]!=360 or not isinstance(small,str) or not re.fullmatch(r"assets/[A-Za-z0-9_-]+-320\.webp",small) or not (root/small).is_file():
+                raise ValueError("Missing or invalid responsive artwork")
         if any(type(row[k]) is not int or not 1<=row[k]<=3000 for k in ("width","height")):
             raise ValueError("Invalid artwork dimensions")
     return data
@@ -83,10 +87,13 @@ def _card(rank, row, lang):
     vid=row["video_id"]
     url="https://www.youtube.com/watch?v="+vid
     label=(f"{rank}{rank_label}" if lang=="ja" else f"{rank_label} {rank}")+" — "+title+" ("+variant+")"
+    responsive=""
+    if row.get("small_image"):
+        responsive=f' srcset="{e(row["small_image"])} 320w, {e(row["image"])} 640w" sizes="(max-width: 650px) 45vw, (max-width: 1080px) 30vw, (max-width: 1366px) 30vw, 300px"'
     return (
       f'<article id="popular-{vid}" data-rank="{rank}">'
       f'<a aria-label="{e(label+" — "+listen)}" class="art" data-popular-link="true" href="{url}" style="cursor:pointer">'
-      f'<img alt="{e("DJ LYNTRA "+title+" ("+variant+") — "+alt_label)}" decoding="async" loading="lazy" src="{e(row["image"])}" width="{row["width"]}" height="{row["height"]}"/></a>'
+      f'<img alt="{e("DJ LYNTRA "+title+" ("+variant+") — "+alt_label)}" decoding="async" loading="lazy" src="{e(row["image"])}" width="{row["width"]}" height="{row["height"]}"{responsive}/></a>'
       f'<h3><a href="{url}">{rank:02d}. {e(title)}<small style="display:block;font-size:.8em;font-weight:400;color:var(--muted)">{e(variant)}</small></a></h3>'
       f'<a aria-label="{e(title+" ("+variant+") — "+listen)}" class="listen" href="{url}">{e(listen)} <svg aria-hidden="true"><use href="#out"></use></svg></a></article>'
     )

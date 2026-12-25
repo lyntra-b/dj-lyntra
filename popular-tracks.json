@@ -8,7 +8,8 @@
       "variant": "brasil",
       "image": "popular-QvKQOGVJnYU.webp",
       "width": 640,
-      "height": 360
+      "height": 360,
+      "small_image": "assets/popular-QvKQOGVJnYU-320.webp"
     },
     {
       "video_id": "eWt_8T6yVXM",
@@ -16,7 +17,8 @@
       "variant": "original",
       "image": "popular-eWt_8T6yVXM.webp",
       "width": 640,
-      "height": 360
+      "height": 360,
+      "small_image": "assets/popular-eWt_8T6yVXM-320.webp"
     },
     {
       "video_id": "1gGwiGsUNsg",
@@ -24,7 +26,8 @@
       "variant": "slowed",
       "image": "popular-1gGwiGsUNsg.webp",
       "width": 640,
-      "height": 360
+      "height": 360,
+      "small_image": "assets/popular-1gGwiGsUNsg-320.webp"
     },
     {
       "video_id": "tWzxa_5S6-Q",
@@ -32,7 +35,8 @@
       "variant": "thai",
       "image": "popular-tWzxa_5S6-Q.webp",
       "width": 640,
-      "height": 360
+      "height": 360,
+      "small_image": "assets/popular-tWzxa_5S6-Q-320.webp"
     },
     {
       "video_id": "gPo7Q2HN5vQ",
@@ -40,7 +44,8 @@
       "variant": "automotivo",
       "image": "popular-gPo7Q2HN5vQ.webp",
       "width": 640,
-      "height": 360
+      "height": 360,
+      "small_image": "assets/popular-gPo7Q2HN5vQ-320.webp"
     },
     {
       "video_id": "fLbaTlh48iA",
@@ -48,7 +53,8 @@
       "variant": "trumpet",
       "image": "popular-fLbaTlh48iA.webp",
       "width": 640,
-      "height": 360
+      "height": 360,
+      "small_image": "assets/popular-fLbaTlh48iA-320.webp"
     },
     {
       "video_id": "TNutqMiW1x8",
@@ -56,7 +62,8 @@
       "variant": "phonk",
       "image": "popular-TNutqMiW1x8.webp",
       "width": 640,
-      "height": 360
+      "height": 360,
+      "small_image": "assets/popular-TNutqMiW1x8-320.webp"
     },
     {
       "video_id": "qCkVpS7uRs0",
@@ -64,7 +71,8 @@
       "variant": "kpop",
       "image": "popular-qCkVpS7uRs0.webp",
       "width": 640,
-      "height": 360
+      "height": 360,
+      "small_image": "assets/popular-qCkVpS7uRs0-320.webp"
     },
     {
       "video_id": "25Y_aSQ4ggo",
@@ -72,7 +80,8 @@
       "variant": "philippines",
       "image": "popular-25Y_aSQ4ggo.webp",
       "width": 640,
-      "height": 360
+      "height": 360,
+      "small_image": "assets/popular-25Y_aSQ4ggo-320.webp"
     },
     {
       "video_id": "wFsWBlk0Yu4",
@@ -80,7 +89,8 @@
       "variant": "japan",
       "image": "popular-wFsWBlk0Yu4.webp",
       "width": 640,
-      "height": 360
+      "height": 360,
+      "small_image": "assets/popular-wFsWBlk0Yu4-320.webp"
     }
   ]
 }
