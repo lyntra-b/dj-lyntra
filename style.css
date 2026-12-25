@@ -207,7 +207,7 @@ dialog[aria-labelledby=caption]{max-height:98dvh;overflow:auto;overscroll-behavi
 @media(max-width:355px){.buttons{width:96%;gap:6px}.buttons .btn:nth-child(n+3){font-size:11px}}
 .catalog header .bar{height:72px;flex-wrap:nowrap;padding:0}
 .catalog .catalog-home{display:inline-flex;gap:6px;align-items:center;font-size:14px}
-.catalog-top{background:linear-gradient(90deg,#0a0710f5,#08081577),url("assets/city.jpg") center 10% / cover;padding:clamp(42px,6vw,82px) 0 40px}
+.catalog-top{background:linear-gradient(90deg,#0a0710f5,#08081577),url("assets/city-fast-1440.webp") center 10% / cover;padding:clamp(42px,6vw,82px) 0 40px}
 .catalog h1{font-size:clamp(30px,4vw,56px);line-height:1.35;letter-spacing:.03em;margin:10px 0 18px}
 .catalog-top p{max-width:40em;color:#e4e1eb}
 .catalog-menu{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
