@@ -13,7 +13,7 @@ from urllib.parse import urlsplit
 
 BASE = "https://lyntra-b.github.io/dj-lyntra/"
 PROFILES = {
-    "rintra": ("麟虎（リントラ）", "rintra.html", "one-line-news", {"ONE_LINE_NEWS": None}),
+    "rintra": ("麟虎（リンコ）", "rintra.html", "one-line-news", {"ONE_LINE_NEWS": None}),
     "dj": ("DJ LYNTRA", "dj-lyntra-profile.html", "profile-news", {"AI_NEWS": "ai", "MUSIC_TREND": "music"}),
 }
 CATEGORIES = {"ai": "AIニュース", "music": "音楽トレンド", "general": "ニュース"}
