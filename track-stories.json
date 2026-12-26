@@ -2,6 +2,626 @@
   "schema_version": 1,
   "entries": [
     {
+      "slug": "chi-chi-chispa",
+      "title": "CHI CHI CHISPA (Blues x Baile Funk)",
+      "genre": "Blues × Baile Funk",
+      "added_on": "2026-12-26",
+      "release_date": "2026-08-21",
+      "duration": "PT1M50S",
+      "cover": {
+        "src": "assets/cover-preview/chi-chi-chispa-320.webp",
+        "variants": [
+          {
+            "src": "assets/cover-preview/chi-chi-chispa-320.webp",
+            "width": 320
+          },
+          {
+            "src": "assets/cover-preview/chi-chi-chispa-640.webp",
+            "width": 640
+          }
+        ],
+        "width": 320,
+        "height": 320
+      },
+      "youtube": "https://www.youtube.com/watch?v=p1B02agj1ts",
+      "distribution": "https://linkco.re/tUsc3PQG?lang=en",
+      "distribution_ja": "https://linkco.re/tUsc3PQG?lang=ja",
+      "source_note": "https://note.com/dj_lyntra/n/n94d9216aac0b",
+      "source_note_date": "2026-08-20",
+      "related": {
+        "title": "LLAMA DEL GUERRERO",
+        "paths": {
+          "ja": "llama.html",
+          "en": "llama-en.html",
+          "ko": "llama.html",
+          "pt": "llama-pt.html",
+          "es": "llama-es.html"
+        }
+      },
+      "translations": {
+        "ja": {
+          "summary": "一度見送ったブルースとファンクの融合を再挑戦。歪んだスライドギターとスペイン語の声が、145 BPMのビートで交わる。",
+          "lead": "消えかけた火花が、今度は音になる。",
+          "story_title": "一度手放した発想に、もう一度火をつける",
+          "story": [
+            "ブルースの湿った響きとブラジリアンファンクの強いリズムを組み合わせる案は、以前にも試していました。制作チームは一度見送ったこの案を改めて取り上げ、ギターを中心に据えました。",
+            "タイトルの「chispa」はスペイン語で火花を意味します。口に出したときの響きと、スペイン語の子音がビートにはまる感覚を大切にした作品です。"
+          ],
+          "listening_title": "この曲の聴きどころ",
+          "listening": "スライドギターが繰り返すフレーズを145 BPMのビートが支える構成に注目。ギターの粘りとファンクの推進力を両立させています。"
+        },
+        "en": {
+          "summary": "A second attempt at fusing blues and baile funk. Distorted slide guitar and Spanish vocals meet a driving 145 BPM beat.",
+          "lead": "A fading spark becomes sound.",
+          "story_title": "Revisiting an abandoned idea",
+          "story": [
+            "The production team had previously set aside an attempt to combine the earthy texture of blues with the force of Brazilian funk. Returning to the idea, they put a singing slide guitar at the center.",
+            "The title uses the Spanish word for spark. Its spoken rhythm and the sharp consonants of Spanish are part of the musical design."
+          ],
+          "listening_title": "What to listen for",
+          "listening": "Listen for the repeating slide-guitar phrase and the straight 145 BPM beat, balancing the guitar’s expressive drag with forward momentum."
+        },
+        "ko": {
+          "summary": "한번 접었던 블루스와 바일리 펑크의 결합을 다시 시도했습니다. 왜곡된 슬라이드 기타와 스페인어 보컬이 145 BPM의 비트 위에서 만납니다.",
+          "lead": "사그라들던 불꽃이 소리가 됩니다.",
+          "story_title": "한번 내려놓은 아이디어에 다시 불을 붙이다",
+          "story": [
+            "제작팀은 블루스의 질감과 브라질리언 펑크의 강한 리듬을 결합하려다 한차례 포기한 적이 있습니다. 이번에는 다시 도전하며 노래하듯 울리는 슬라이드 기타를 중심에 두었습니다.",
+            "제목의 스페인어 chispa는 불꽃을 뜻합니다. 입으로 소리 냈을 때의 리듬과 스페인어 자음이 비트에 맞물리는 느낌을 중시했습니다."
+          ],
+          "listening_title": "감상 포인트",
+          "listening": "반복되는 슬라이드 기타 프레이즈와 145 BPM의 직진하는 비트에 귀 기울여 보세요. 기타의 여운과 펑크의 추진력이 함께 살아납니다."
+        },
+        "pt": {
+          "summary": "Uma segunda tentativa de unir blues e baile funk. Guitarra slide distorcida e vocais em espanhol encontram uma batida de 145 BPM.",
+          "lead": "Uma faísca quase apagada vira som.",
+          "story_title": "Reacendendo uma ideia deixada de lado",
+          "story": [
+            "A equipe já havia tentado combinar a textura do blues com a força do funk brasileiro, mas deixou a ideia de lado. Ao retomá-la, decidiu dar o papel principal à guitarra slide.",
+            "Chispa significa faísca em espanhol. O ritmo da palavra falada e as consoantes da língua se encaixam na batida e fazem parte da criação."
+          ],
+          "listening_title": "O que ouvir na faixa",
+          "listening": "Repare na frase repetida da guitarra slide e na batida reta de 145 BPM, que equilibra a expressão da guitarra com o impulso do funk."
+        },
+        "es": {
+          "summary": "Un segundo intento de unir blues y baile funk. La guitarra slide distorsionada y las voces en español se encuentran sobre un ritmo de 145 BPM.",
+          "lead": "Una chispa casi apagada se convierte en sonido.",
+          "story_title": "Volver a encender una idea descartada",
+          "story": [
+            "El equipo había intentado combinar la textura del blues con la fuerza del funk brasileño, pero dejó la idea de lado. Al retomarla, puso en primer plano una guitarra slide expresiva.",
+            "Chispa significa una pequeña partícula de fuego. El ritmo de la palabra y las consonantes del español forman parte del diseño musical."
+          ],
+          "listening_title": "Claves para escuchar la canción",
+          "listening": "Escucha la frase repetida de la guitarra slide y el ritmo recto de 145 BPM, que equilibran su expresión con el impulso del funk."
+        }
+      }
+    },
+    {
+      "slug": "kipi-kipi",
+      "title": "KIPI KIPI (Dark Brazilian Phonk)",
+      "genre": "Dark Brazilian Phonk",
+      "added_on": "2026-12-26",
+      "release_date": "2026-09-17",
+      "duration": "PT1M37S",
+      "cover": {
+        "src": "assets/cover-preview/kipi-kipi-320.webp",
+        "variants": [
+          {
+            "src": "assets/cover-preview/kipi-kipi-320.webp",
+            "width": 320
+          },
+          {
+            "src": "assets/cover-preview/kipi-kipi-640.webp",
+            "width": 640
+          }
+        ],
+        "width": 320,
+        "height": 320
+      },
+      "youtube": "https://www.youtube.com/watch?v=lnBMrysbu4A",
+      "distribution": "https://linkco.re/vyBYd01G?lang=en",
+      "distribution_ja": "https://linkco.re/vyBYd01G?lang=ja",
+      "source_note": "https://note.com/dj_lyntra/n/n008017ba9a8b",
+      "source_note_date": "2026-09-17",
+      "related": {
+        "title": "SOBE!",
+        "paths": {
+          "ja": "sobe.html",
+          "en": "sobe-en.html",
+          "ko": "sobe.html",
+          "pt": "sobe-pt.html",
+          "es": "sobe-es.html"
+        }
+      },
+      "translations": {
+        "ja": {
+          "summary": "意味に頼らない反復音と暗い808ベース。軽やかな声と重い低域の対比を追求した楽曲。",
+          "lead": "言葉の意味より、響きを。",
+          "story_title": "誰でも口にできる音を探して",
+          "story": [
+            "ブラジリアンフォンクで使われる短い反復音と、日本語の擬音語に共通するリズムに着目しました。特定の言語の意味を知らなくても口にできる響きを選んだのがKIPI KIPIです。",
+            "制作では暗い低音の中に明るい声を置く対比を重視し、小さいスピーカーでも低音の存在感が伝わるよう倍音を調整しました。"
+          ],
+          "listening_title": "この曲の聴きどころ",
+          "listening": "歪んだ808や軋むストリングスの上を、軽い声が弾む対照に耳を向けてみてください。テンポは138 BPMです。"
+        },
+        "en": {
+          "summary": "A repeating, language-independent sound meets dark 808 bass. The track explores the contrast between a light voice and a heavy low end.",
+          "lead": "Sound before meaning.",
+          "story_title": "Finding a sound anyone can say",
+          "story": [
+            "The team noticed a shared rhythmic quality between short repeated sounds in Brazilian phonk and Japanese onomatopoeia. KIPI KIPI was chosen for its sound rather than a dependence on a specific language.",
+            "Production focused on a bright voice against dark bass, with harmonic treatment to keep the low end present on small speakers."
+          ],
+          "listening_title": "What to listen for",
+          "listening": "Listen for the light vocal bouncing above distorted 808s and scraping strings. The track runs at 138 BPM."
+        },
+        "ko": {
+          "summary": "특정 언어의 의미에 기대지 않는 반복음과 어두운 808 베이스. 가벼운 보컬과 무거운 저음의 대비를 탐구한 곡입니다.",
+          "lead": "뜻보다 먼저 울림을.",
+          "story_title": "누구나 입에 담을 수 있는 소리",
+          "story": [
+            "제작팀은 브라질리언 폰크의 짧은 반복음과 일본어 의성어의 리듬이 닮았다는 점에 주목했습니다. 특정 언어의 뜻을 모르더라도 쉽게 발음할 수 있는 울림으로 KIPI KIPI를 선택했습니다.",
+            "어두운 저음 위에 밝은 목소리를 배치하고 작은 스피커에서도 저음의 존재감이 드러나도록 배음을 조정했습니다."
+          ],
+          "listening_title": "감상 포인트",
+          "listening": "왜곡된 808과 거친 현악기 위로 가볍게 튀어 오르는 목소리의 대비를 들어 보세요. 138 BPM의 곡입니다."
+        },
+        "pt": {
+          "summary": "Sons repetidos independentes do idioma encontram um 808 sombrio. A faixa explora o contraste entre voz leve e graves pesados.",
+          "lead": "O som vem antes do significado.",
+          "story_title": "À procura de um som que todos possam dizer",
+          "story": [
+            "A equipe percebeu o ritmo em comum entre os sons repetidos do phonk brasileiro e as onomatopeias japonesas. Escolheu KIPI KIPI pelo som, sem depender do significado em um idioma específico.",
+            "A produção contrapôs uma voz luminosa a graves escuros e trabalhou harmônicos para preservar a presença do baixo em caixas pequenas."
+          ],
+          "listening_title": "O que ouvir na faixa",
+          "listening": "Ouça a voz leve saltando sobre o 808 distorcido e as cordas ásperas. A faixa tem 138 BPM."
+        },
+        "es": {
+          "summary": "Sonidos repetidos que no dependen de un idioma se encuentran con un 808 oscuro. La canción explora el contraste entre voz ligera y graves pesados.",
+          "lead": "El sonido antes que el significado.",
+          "story_title": "Un sonido que cualquiera puede pronunciar",
+          "story": [
+            "El equipo encontró un ritmo común entre los sonidos repetidos del phonk brasileño y las onomatopeyas japonesas. Eligió KIPI KIPI por su sonoridad, sin depender de un significado en un idioma concreto.",
+            "La producción contrapuso una voz luminosa a los graves oscuros y trabajó los armónicos para que el bajo conservara presencia en altavoces pequeños."
+          ],
+          "listening_title": "Claves para escuchar la canción",
+          "listening": "Escucha la voz ligera por encima del 808 distorsionado y las cuerdas ásperas. La canción tiene 138 BPM."
+        }
+      }
+    },
+    {
+      "slug": "kyurara",
+      "title": "KYURARA (Dark Brazilian Phonk)",
+      "genre": "Dark Brazilian Phonk",
+      "added_on": "2026-12-26",
+      "release_date": "2026-09-30",
+      "duration": "PT1M40S",
+      "cover": {
+        "src": "assets/cover-preview/kyurara-320.webp",
+        "variants": [
+          {
+            "src": "assets/cover-preview/kyurara-320.webp",
+            "width": 320
+          },
+          {
+            "src": "assets/cover-preview/kyurara-640.webp",
+            "width": 640
+          }
+        ],
+        "width": 320,
+        "height": 320
+      },
+      "youtube": "https://www.youtube.com/watch?v=8URVY3BZqjs",
+      "distribution": "https://linkco.re/BvSv1RSA?lang=en",
+      "distribution_ja": "https://linkco.re/BvSv1RSA?lang=ja",
+      "source_note": "https://note.com/dj_lyntra/n/n385a32c6dda1",
+      "source_note_date": "2026-09-30",
+      "related": {
+        "title": "SOBE!",
+        "paths": {
+          "ja": "sobe.html",
+          "en": "sobe-en.html",
+          "ko": "sobe.html",
+          "pt": "sobe-pt.html",
+          "es": "sobe-es.html"
+        }
+      },
+      "translations": {
+        "ja": {
+          "summary": "オルゴール、笑い声、弾む808を組み合わせたダーク・ブラジリアン・フォンク。響きそのものが耳に残る。",
+          "lead": "夜が深まるほど、近づく音。",
+          "story_title": "オルゴールと笑い声を、暗いビートに",
+          "story": [
+            "KIPI KIPIの制作を経て、もう一度、言葉の意味ではなく音の響きに焦点を当てました。少女の笑い声をフックに置く発想から、オルゴールとささやき、低音の組み合わせが生まれました。",
+            "声と低音が互いを邪魔しないよう調整を重ね、スマートフォンでも重さを感じられる音を目指しました。ジャケットには月や壊れたオルゴールなど、作品の夜の世界が描かれています。"
+          ],
+          "listening_title": "この曲の聴きどころ",
+          "listening": "静かなオルゴールと笑い声から、力強く弾む808へ移る展開を聴いてみてください。"
+        },
+        "en": {
+          "summary": "Dark Brazilian phonk with a music box, laughter and bouncing 808 bass. The sound itself is meant to linger.",
+          "lead": "A sound that draws closer as night deepens.",
+          "story_title": "Laughter and a music box over a dark beat",
+          "story": [
+            "After making KIPI KIPI, the team returned to the sound of words rather than their meaning. The idea of using a girl’s laughter as a vocal hook led to a music-box opening, whispers and heavy bass.",
+            "They balanced voice and bass repeatedly to preserve the weight of the track on smartphone speakers. The cover artwork reflects its nocturnal world, including the moon and a broken music box."
+          ],
+          "listening_title": "What to listen for",
+          "listening": "Notice how the quiet music box and laughter give way to a powerful, bouncing 808."
+        },
+        "ko": {
+          "summary": "오르골과 웃음소리, 튀어 오르는 808을 결합한 다크 브라질리언 폰크입니다. 소리 자체가 귀에 남는 곡입니다.",
+          "lead": "밤이 깊을수록 다가오는 소리.",
+          "story_title": "어두운 비트 위의 웃음과 오르골",
+          "story": [
+            "KIPI KIPI 이후 제작팀은 다시 단어의 의미보다 울림에 주목했습니다. 소녀의 웃음소리를 훅으로 쓰자는 아이디어에서 오르골과 속삭임, 묵직한 베이스가 어우러졌습니다.",
+            "스마트폰에서도 저음의 무게가 느껴지도록 보컬과 베이스의 균형을 여러 번 조정했습니다. 재킷은 달과 부서진 오르골 등 야간의 세계를 담고 있습니다."
+          ],
+          "listening_title": "감상 포인트",
+          "listening": "고요한 오르골과 웃음이 강렬하게 튀는 808로 전환되는 순간에 귀 기울여 보세요."
+        },
+        "pt": {
+          "summary": "Dark Brazilian phonk com caixa de música, risadas e um 808 pulsante. O próprio som foi pensado para ficar na memória.",
+          "lead": "Um som que se aproxima à medida que a noite avança.",
+          "story_title": "Risadas e caixa de música sobre uma batida sombria",
+          "story": [
+            "Depois de KIPI KIPI, a equipe voltou a explorar a sonoridade das palavras, e não seu significado. A ideia de usar uma risada feminina como gancho levou à combinação de caixa de música, sussurros e graves.",
+            "A voz e o baixo foram ajustados para manter o peso da faixa mesmo em alto-falantes de celular. A capa evoca seu universo noturno, com a lua e uma caixa de música quebrada."
+          ],
+          "listening_title": "O que ouvir na faixa",
+          "listening": "Observe a transição da caixa de música e das risadas tranquilas para um 808 intenso e saltitante."
+        },
+        "es": {
+          "summary": "Dark Brazilian phonk con caja de música, risas y un 808 vibrante. El sonido en sí busca quedarse en la memoria.",
+          "lead": "Un sonido que se acerca cuando avanza la noche.",
+          "story_title": "Risas y caja de música sobre un ritmo oscuro",
+          "story": [
+            "Tras KIPI KIPI, el equipo volvió a explorar la sonoridad de las palabras más que su significado. La idea de usar una risa femenina como gancho dio lugar a una caja de música, susurros y graves intensos.",
+            "Ajustaron el equilibrio de voz y bajo para conservar su peso en altavoces de móviles. La portada refleja su mundo nocturno, con la luna y una caja de música rota."
+          ],
+          "listening_title": "Claves para escuchar la canción",
+          "listening": "Escucha la transición de la caja de música y las risas tranquilas al intenso 808 que hace saltar el ritmo."
+        }
+      }
+    },
+    {
+      "slug": "navidad-sin-parar",
+      "title": "NAVIDAD SIN PARAR - Reggaetón Navideño para Bailar (Latin America Ver.)",
+      "genre": "Christmas Reggaetón × Dembow",
+      "added_on": "2026-12-26",
+      "release_date": "2026-11-13",
+      "duration": "PT2M49S",
+      "cover": {
+        "src": "assets/cover-preview/navidad-sin-parar-320.webp",
+        "variants": [
+          {
+            "src": "assets/cover-preview/navidad-sin-parar-320.webp",
+            "width": 320
+          },
+          {
+            "src": "assets/cover-preview/navidad-sin-parar-640.webp",
+            "width": 640
+          }
+        ],
+        "width": 320,
+        "height": 320
+      },
+      "youtube": "https://youtube.com/playlist?list=OLAK5uy_l8RdSBm8GNwhlJJLPTLlgr38QyqGrfDXg",
+      "distribution": "https://linkco.re/HMCdvamN?lang=en",
+      "distribution_ja": "https://linkco.re/HMCdvamN?lang=ja",
+      "source_note": "https://note.com/dj_lyntra/n/n84e1bd36d1a1",
+      "source_note_date": "2026-11-12",
+      "related": {
+        "title": "LLAMA DEL GUERRERO",
+        "paths": {
+          "ja": "llama.html",
+          "en": "llama-en.html",
+          "ko": "llama.html",
+          "pt": "llama-pt.html",
+          "es": "llama-es.html"
+        }
+      },
+      "translations": {
+        "ja": {
+          "summary": "プエルトリコの温かなクリスマスの夜をイメージしたレゲトン。デンボウと鈴の響きで、終わらないパーティーを描く。",
+          "lead": "まだ終わらない、クリスマスの夜。",
+          "story_title": "踊り続けるクリスマス",
+          "story": [
+            "雪景色とは異なる、カリブ海のにぎやかなクリスマスを思い描いて作られました。近所の人も加わるパーティーや、写真を撮るのも忘れて踊る時間がテーマです。",
+            "制作では歌声が低音に埋もれないよう調整し、ギロや鈴の細かな響きも残しました。小さなスピーカーでも、陽気な歌とリズムが伝わることを目指しています。"
+          ],
+          "listening_title": "この曲の聴きどころ",
+          "listening": "静かな導入の約24秒後、低音とデンボウのビートが大きく入ります。クリスマスの鈴とレゲトンの組み合わせを楽しんでください。"
+        },
+        "en": {
+          "summary": "Reggaetón inspired by warm Puerto Rican Christmas nights. Dembow and bells evoke a party that never wants to end.",
+          "lead": "A Christmas night that keeps going.",
+          "story_title": "A Christmas made for dancing",
+          "story": [
+            "Rather than a snowy Christmas, the team imagined the lively Caribbean celebrations of Puerto Rico, when neighbors join the gathering and everyone keeps dancing.",
+            "The mix was adjusted so that voices, güiro and bells remain audible above the bass. The aim was to keep the cheerful energy clear even on small speakers."
+          ],
+          "listening_title": "What to listen for",
+          "listening": "After a quiet opening of around 24 seconds, the bass and dembow beat arrive. Enjoy the blend of Christmas bells and reggaetón."
+        },
+        "ko": {
+          "summary": "푸에르토리코의 따뜻한 크리스마스 밤에서 영감을 받은 레게톤. 뎀보우와 방울 소리로 끝나지 않는 파티를 그립니다.",
+          "lead": "아직 끝나지 않는 크리스마스 밤.",
+          "story_title": "계속 춤추는 크리스마스",
+          "story": [
+            "눈 내리는 풍경 대신 이웃들이 모여 춤추고 웃는 카리브해의 활기찬 크리스마스를 떠올렸습니다. 푸에르토리코의 파티 분위기를 노래에 담았습니다.",
+            "저음에 보컬이 묻히지 않도록 믹스를 다듬고 귀로와 방울 소리도 선명하게 살렸습니다. 작은 스피커에서도 즐거운 에너지가 전달되도록 만들었습니다."
+          ],
+          "listening_title": "감상 포인트",
+          "listening": "약 24초간의 조용한 도입 뒤에 저음과 뎀보우 비트가 들어옵니다. 크리스마스 방울과 레게톤의 조화를 즐겨 보세요."
+        },
+        "pt": {
+          "summary": "Reggaetón inspirado nas noites quentes de Natal em Porto Rico. Dembow e sinos evocam uma festa que não quer acabar.",
+          "lead": "Uma noite de Natal que continua.",
+          "story_title": "Um Natal feito para dançar",
+          "story": [
+            "Em vez do Natal com neve, a equipe imaginou as celebrações caribenhas de Porto Rico, com vizinhos participando e todos dançando e rindo.",
+            "A mixagem foi ajustada para que vozes, güiro e sinos não ficassem encobertos pelo baixo. A energia alegre deveria permanecer clara até em caixas pequenas."
+          ],
+          "listening_title": "O que ouvir na faixa",
+          "listening": "Após cerca de 24 segundos de introdução tranquila, entram os graves e a batida de dembow. Aproveite a mistura de sinos natalinos e reggaetón."
+        },
+        "es": {
+          "summary": "Reggaetón inspirado en las cálidas noches navideñas de Puerto Rico. El dembow y las campanas evocan una fiesta que no quiere terminar.",
+          "lead": "Una noche de Navidad que continúa.",
+          "story_title": "Una Navidad hecha para bailar",
+          "story": [
+            "En lugar de una Navidad nevada, el equipo imaginó las celebraciones caribeñas de Puerto Rico, con vecinos que se unen a la fiesta y todos bailando.",
+            "Ajustaron la mezcla para que las voces, el güiro y las campanas no quedaran ocultos por el bajo. La energía alegre debía conservarse incluso en altavoces pequeños."
+          ],
+          "listening_title": "Claves para escuchar la canción",
+          "listening": "Tras unos 24 segundos de introducción tranquila, entran los graves y el dembow. Disfruta la combinación de campanas navideñas y reggaetón."
+        }
+      }
+    },
+    {
+      "slug": "tenebris",
+      "title": "MONTAGEM TENEBRIS (Dark Brazilian Phonk)",
+      "genre": "Dark Brazilian Phonk",
+      "added_on": "2026-12-26",
+      "release_date": "2026-10-30",
+      "duration": "PT1M32S",
+      "cover": {
+        "src": "assets/cover-preview/tenebris-320.webp",
+        "variants": [
+          {
+            "src": "assets/cover-preview/tenebris-320.webp",
+            "width": 320
+          },
+          {
+            "src": "assets/cover-preview/tenebris-640.webp",
+            "width": 640
+          }
+        ],
+        "width": 320,
+        "height": 320
+      },
+      "youtube": "https://www.youtube.com/watch?v=evcn4-pt16E",
+      "distribution": "https://linkco.re/uhPZz0Td?lang=en",
+      "distribution_ja": "https://linkco.re/uhPZz0Td?lang=ja",
+      "source_note": "https://note.com/dj_lyntra/n/n4e8c7be937bd",
+      "source_note_date": "2026-11-14",
+      "related": {
+        "title": "MONTAGEM IGNIS",
+        "paths": {
+          "ja": "ignis.html",
+          "en": "ignis-en.html",
+          "ko": "ignis.html",
+          "pt": "ignis-pt.html",
+          "es": "ignis-es.html"
+        }
+      },
+      "translations": {
+        "ja": {
+          "summary": "暗い聖堂をイメージした聖歌風の声と重い低音。通常版とSlowed版で異なる闇の深さを聴き比べる。",
+          "lead": "闇の中から、音が立ち上がる。",
+          "story_title": "光の届かない聖堂を音で描く",
+          "story": [
+            "タイトルのTENEBRISはラテン語で闇を意味する言葉に由来します。炎を映す赤いステンドグラスや、ろうそくを掲げた人物のいる聖堂を思い描いたことが制作の始まりでした。",
+            "通常版には祈りのような静けさと荒々しいファンクの対比を、Slowed版にはさらに沈む低音と遠く響く声の感触を込めています。"
+          ],
+          "listening_title": "この曲の聴きどころ",
+          "listening": "通常版では静かな声から約9秒後に重低音が入る変化を、Slowed版では音が遠ざかる感覚を聴き比べてください。"
+        },
+        "en": {
+          "summary": "Chant-like voices and heavy bass evoke a dark cathedral. Compare the atmosphere of the original and slowed versions.",
+          "lead": "Sound rises from the darkness.",
+          "story_title": "A cathedral beyond the reach of light",
+          "story": [
+            "The title TENEBRIS draws on Latin for darkness. The track began with the imagined scene of a cathedral, red stained glass reflecting flames and a figure holding a candle.",
+            "The original contrasts prayer-like stillness with forceful funk. The slowed version creates a deeper low end and a more distant quality in the voices."
+          ],
+          "listening_title": "What to listen for",
+          "listening": "In the original, hear the transition from quiet voices to heavy bass around nine seconds in. Compare the more distant sound of the slowed version."
+        },
+        "ko": {
+          "summary": "어두운 성당을 연상시키는 성가풍 목소리와 무거운 저음. 원곡과 Slowed 버전의 서로 다른 분위기를 비교해 보세요.",
+          "lead": "어둠 속에서 소리가 솟아오릅니다.",
+          "story_title": "빛이 닿지 않는 성당을 소리로 그리다",
+          "story": [
+            "TENEBRIS라는 제목은 어둠을 뜻하는 라틴어에서 가져왔습니다. 불빛을 반사하는 붉은 스테인드글라스와 촛불을 든 사람이 있는 성당을 상상하며 만들기 시작했습니다.",
+            "원곡은 기도처럼 고요한 목소리와 강렬한 펑크의 대비를 담았습니다. Slowed 버전은 저음이 더욱 깊게 가라앉고 목소리가 멀리서 들리는 듯한 느낌을 냅니다."
+          ],
+          "listening_title": "감상 포인트",
+          "listening": "원곡에서는 약 9초 뒤 고요한 보컬이 무거운 저음으로 전환됩니다. Slowed 버전의 더 멀게 느껴지는 소리와 비교해 보세요."
+        },
+        "pt": {
+          "summary": "Vozes que lembram cânticos e graves pesados evocam uma catedral escura. Compare a atmosfera da versão original e da slowed.",
+          "lead": "O som se ergue da escuridão.",
+          "story_title": "Uma catedral além do alcance da luz",
+          "story": [
+            "O título TENEBRIS remete ao latim para escuridão. A faixa começou com a imagem de uma catedral, vitrais vermelhos refletindo chamas e uma pessoa segurando uma vela.",
+            "A versão original contrapõe vozes serenas como uma oração ao funk intenso. A versão slowed traz graves mais profundos e vozes que parecem mais distantes."
+          ],
+          "listening_title": "O que ouvir na faixa",
+          "listening": "Na versão original, perceba a passagem das vozes calmas para os graves pesados após cerca de nove segundos. Compare com o som mais distante da slowed."
+        },
+        "es": {
+          "summary": "Voces que evocan cantos y graves pesados dibujan una catedral oscura. Compara la atmósfera de la versión original y la slowed.",
+          "lead": "El sonido se alza en la oscuridad.",
+          "story_title": "Una catedral a la que no llega la luz",
+          "story": [
+            "El título TENEBRIS remite al latín para oscuridad. La canción surgió de la imagen de una catedral, vidrieras rojas que reflejan llamas y una figura que sostiene una vela.",
+            "La versión original contrapone voces serenas como una oración a un funk intenso. La versión slowed crea graves más profundos y voces que parecen más lejanas."
+          ],
+          "listening_title": "Claves para escuchar la canción",
+          "listening": "En la original, escucha el paso de las voces tranquilas a los graves pesados tras unos nueve segundos. Compara esa sensación con el sonido más distante de la slowed."
+        }
+      },
+      "versions": [
+        {
+          "title": "MONTAGEM TENEBRIS (Dark Brazilian Phonk Slowed)",
+          "release_date": "2026-11-13",
+          "duration": "PT2M12S",
+          "youtube": "https://www.youtube.com/watch?v=wYAce93Phb4",
+          "distribution": "https://linkco.re/BA0Phh4c?lang=en",
+          "distribution_ja": "https://linkco.re/BA0Phh4c?lang=ja",
+          "cover": "assets/cover-preview/tenebris-slowed-320.webp"
+        }
+      ]
+    },
+    {
+      "slug": "christmas-at-midnight",
+      "title": "A Solitary Christmas — Three Language Versions",
+      "genre": "Dark Brazilian Funk",
+      "added_on": "2026-12-26",
+      "release_date": "2026-11-27",
+      "duration": "PT3M5S",
+      "cover": {
+        "src": "assets/cover-preview/midnight-alone-320.webp",
+        "variants": [
+          {
+            "src": "assets/cover-preview/midnight-alone-320.webp",
+            "width": 320
+          },
+          {
+            "src": "assets/cover-preview/midnight-alone-640.webp",
+            "width": 640
+          }
+        ],
+        "width": 320,
+        "height": 320,
+        "alt_title": "午前0時ひとり (Dark Brazilian Funk Japan Ver.)"
+      },
+      "youtube": "https://youtube.com/playlist?list=OLAK5uy_kAP7An_cUARRS3rS1sv7Km0J5ZFg0lWok",
+      "distribution": "https://linkco.re/BXRV5T8e?lang=en",
+      "distribution_ja": "https://linkco.re/BXRV5T8e?lang=ja",
+      "source_note": "https://note.com/dj_lyntra/n/neccbd4650859",
+      "source_note_date": "2026-11-28",
+      "related": {
+        "title": "MONTAGEM AME",
+        "paths": {
+          "ja": "ame.html",
+          "en": "ame-en.html",
+          "ko": "ame.html",
+          "pt": "ame-pt.html",
+          "es": "ame-es.html"
+        }
+      },
+      "translations": {
+        "ja": {
+          "summary": "クリスマスの深夜を韓国語・スペイン語・日本語で描く3曲のシリーズ。ひとりで迎える静かな夜に寄り添う。",
+          "lead": "同じ真夜中を、三つの言葉で。",
+          "story_title": "にぎやかな街と、ひとりの部屋",
+          "story": [
+            "華やかな街と対照的な静かな部屋を舞台に、一人で過ごすクリスマスの気持ちを3つの言葉で描きました。単なる翻訳ではなく、それぞれの言語の響きやリズムに合わせて表現を書き分けています。",
+            "韓国語版はK-Popの旋律、スペイン語版はデンボウ、日本語版は部屋の風景が浮かぶ歌を軸にしています。3曲ともダークなブラジリアンファンクを土台とし、控えめな鈴やベルを添えました。"
+          ],
+          "listening_title": "この曲の聴きどころ",
+          "listening": "歪んだ低音と近くに聞こえる声、曲が静かに消えていく終わり方に注目。3言語で音の表情を聴き比べてください。",
+          "display_title": "ひとりのクリスマス（3言語シリーズ）"
+        },
+        "en": {
+          "summary": "Three songs about a Christmas midnight in Korean, Spanish and Japanese, for the quiet hours spent alone.",
+          "lead": "One midnight, three languages.",
+          "story_title": "A festive city and a room for one",
+          "story": [
+            "The series portrays a solitary Christmas, with a quiet room contrasting against the festive city outside. Instead of literal translations, the team wrote each version to suit the rhythms and sounds of its language.",
+            "The Korean version emphasizes K-pop melody, the Spanish version adds a restrained dembow rhythm, and the Japanese version focuses on the room’s intimate atmosphere. Dark Brazilian funk and understated bells connect all three."
+          ],
+          "listening_title": "What to listen for",
+          "listening": "Hear the distorted bass, close vocal presence and gentle fade at the end. Compare the different expressions across the three languages.",
+          "display_title": "A Solitary Christmas — Three Language Versions"
+        },
+        "ko": {
+          "summary": "크리스마스 자정을 한국어, 스페인어, 일본어로 그린 세 곡의 시리즈입니다. 혼자 보내는 조용한 밤을 위한 음악입니다.",
+          "lead": "같은 자정, 세 가지 언어.",
+          "story_title": "축제의 거리와 혼자 있는 방",
+          "story": [
+            "화려한 거리와 대조되는 고요한 방을 배경으로 혼자 보내는 크리스마스의 마음을 세 언어로 표현했습니다. 직역하지 않고 각각의 언어가 지닌 소리와 리듬에 맞추어 새롭게 썼습니다.",
+            "한국어 버전은 K팝의 멜로디, 스페인어 버전은 절제된 뎀보우 리듬, 일본어 버전은 방 안의 정경에 중점을 둡니다. 어두운 브라질리언 펑크와 은은한 방울소리가 세 곡을 이어 줍니다."
+          ],
+          "listening_title": "감상 포인트",
+          "listening": "왜곡된 저음과 가까이 들리는 보컬, 조용히 사라지는 마지막에 귀 기울여 보세요. 세 가지 언어의 다른 표현을 비교할 수 있습니다.",
+          "display_title": "혼자 보내는 크리스마스 (3개 언어 시리즈)"
+        },
+        "pt": {
+          "summary": "Três canções sobre a meia-noite de Natal em coreano, espanhol e japonês, para as horas tranquilas passadas a sós.",
+          "lead": "Uma meia-noite, três idiomas.",
+          "story_title": "Uma cidade em festa e um quarto solitário",
+          "story": [
+            "A série retrata um Natal solitário, com o silêncio de um quarto em contraste com a cidade festiva. Em vez de traduções literais, a equipe escreveu cada versão de acordo com o ritmo e a sonoridade de seu idioma.",
+            "A versão coreana destaca melodias de K-pop, a espanhola inclui um dembow discreto e a japonesa enfatiza o ambiente íntimo do quarto. O funk brasileiro sombrio e sinos sutis unem as três."
+          ],
+          "listening_title": "O que ouvir na faixa",
+          "listening": "Repare no baixo distorcido, na proximidade da voz e no final que se dissolve suavemente. Compare a expressão das três línguas.",
+          "display_title": "Um Natal a sós — Três versões"
+        },
+        "es": {
+          "summary": "Tres canciones sobre la medianoche de Navidad en coreano, español y japonés, para las horas tranquilas que se pasan a solas.",
+          "lead": "Una medianoche, tres idiomas.",
+          "story_title": "Una ciudad de fiesta y una habitación solitaria",
+          "story": [
+            "La serie retrata una Navidad en soledad, con el silencio de una habitación en contraste con la ciudad festiva. En lugar de traducir literalmente, el equipo escribió cada versión según el ritmo y los sonidos de su idioma.",
+            "La versión coreana destaca la melodía del K-pop, la española añade un dembow discreto y la japonesa se centra en el ambiente íntimo de la habitación. El funk brasileño oscuro y las campanas sutiles unen las tres."
+          ],
+          "listening_title": "Claves para escuchar la canción",
+          "listening": "Escucha los graves distorsionados, la cercanía de las voces y el final que se desvanece suavemente. Compara las diferentes expresiones en los tres idiomas.",
+          "display_title": "Una Navidad a solas — Tres versiones"
+        }
+      },
+      "versions": [
+        {
+          "title": "자정에 혼자 / Alone at Midnight (K-Pop x Brazilian Funk Korea Ver.)",
+          "release_date": "2026-11-23",
+          "duration": "PT2M55S",
+          "youtube": "https://www.youtube.com/watch?v=bRiSiFIAABQ",
+          "distribution": "https://linkco.re/8Yv0fNDB?lang=en",
+          "distribution_ja": "https://linkco.re/8Yv0fNDB?lang=ja",
+          "cover": "assets/cover-preview/alone-at-midnight-ko-320.webp",
+          "genre": "K-Pop × Brazilian Funk"
+        },
+        {
+          "title": "Navidad a Solas (Dark Brazilian Funk Latin America Ver.)",
+          "release_date": "2026-11-27",
+          "duration": "PT3M3S",
+          "youtube": "https://youtube.com/playlist?list=OLAK5uy_mLeWmMh84Wv7a_4EIOyzSpVgDxjtze5DQ",
+          "distribution": "https://linkco.re/ahU0tnr7?lang=en",
+          "distribution_ja": "https://linkco.re/ahU0tnr7?lang=ja",
+          "cover": "assets/cover-preview/navidad-a-solas-320.webp",
+          "genre": "Dark Brazilian Funk × Dembow"
+        },
+        {
+          "title": "午前0時ひとり / Midnight Alone (Dark Brazilian Funk Japan Ver.)",
+          "release_date": "2026-11-27",
+          "duration": "PT3M5S",
+          "youtube": "https://youtube.com/playlist?list=OLAK5uy_kAP7An_cUARRS3rS1sv7Km0J5ZFg0lWok",
+          "distribution": "https://linkco.re/BXRV5T8e?lang=en",
+          "distribution_ja": "https://linkco.re/BXRV5T8e?lang=ja",
+          "cover": "assets/cover-preview/midnight-alone-320.webp",
+          "genre": "Dark Brazilian Funk"
+        }
+      ],
+      "series": true
+    },
+    {
       "slug": "ibuki",
       "title": "MONTAGEM IBUKI (JAPAN Ver.)",
       "genre": "Brazilian Funk × Phonk",
@@ -11,9 +631,18 @@
       "cover": {
         "src": "assets/cover-preview/ibuki-320.webp",
         "variants": [
-          {"src": "assets/cover-preview/ibuki-320.webp", "width": 320},
-          {"src": "assets/cover-preview/ibuki-640.webp", "width": 640},
-          {"src": "assets/cover-preview/ibuki-960.webp", "width": 960}
+          {
+            "src": "assets/cover-preview/ibuki-320.webp",
+            "width": 320
+          },
+          {
+            "src": "assets/cover-preview/ibuki-640.webp",
+            "width": 640
+          },
+          {
+            "src": "assets/cover-preview/ibuki-960.webp",
+            "width": 960
+          }
         ],
         "width": 320,
         "height": 320
@@ -23,7 +652,16 @@
       "distribution_ja": "https://linkco.re/ea35tXmQ?lang=ja",
       "source_note": "https://note.com/dj_lyntra/n/n48c497368580",
       "source_note_date": "2026-06-19",
-      "related": {"title": "MONTAGEM AME", "paths": {"ja": "ame.html", "en": "ame-en.html", "ko": "ame.html", "pt": "ame-pt.html", "es": "ame-es.html"}},
+      "related": {
+        "title": "MONTAGEM AME",
+        "paths": {
+          "ja": "ame.html",
+          "en": "ame-en.html",
+          "ko": "ame.html",
+          "pt": "ame-pt.html",
+          "es": "ame-es.html"
+        }
+      },
       "translations": {
         "ja": {
           "summary": "日本の梅雨をテーマに、雨が新しい生命を育む姿を描いた一曲。静かな始まりと力強い低音が、暗さから希望への変化を伝える。",
