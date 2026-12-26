@@ -19,6 +19,7 @@ UI = {
     "pt": {"archive": "Mais histórias das faixas", "more": "Outras faixas →", "intro": "Conheça a inspiração e os detalhes de DJ LYNTRA. As histórias adicionadas mais recentemente aparecem primeiro.", "added": "História adicionada", "release": "Lançamento oficial", "read": "Ler a história da faixa →", "home": "Voltar à página oficial", "back": "Voltar à lista de histórias", "listen": "▶ Ouvir no YouTube", "stream": "Ouvir nas plataformas", "source": "Leia a história no note oficial ↗", "credits": "Fontes e contexto", "related": "História de uma faixa relacionada", "skip": "Ir ao conteúdo", "langs": "Selecionar idioma", "cover": " — capa oficial", "genre": "Gênero", "listmeta": "Conheça as histórias e os detalhes das faixas de DJ LYNTRA, começando pelas mais recentes."},
     "es": {"archive": "Más historias de las canciones", "more": "Otras canciones →", "intro": "Descubre la inspiración y los detalles de las canciones de DJ LYNTRA. Las historias añadidas más recientemente aparecen primero.", "added": "Historia añadida", "release": "Lanzamiento oficial", "read": "Leer la historia de la canción →", "home": "Volver a la página oficial", "back": "Volver a la lista de historias", "listen": "▶ Escuchar en YouTube", "stream": "Escuchar en plataformas", "source": "Lee el contexto en el note oficial ↗", "credits": "Fuentes y contexto", "related": "Historia de una canción relacionada", "skip": "Ir al contenido", "langs": "Elegir idioma", "cover": " — portada oficial", "genre": "Género", "listmeta": "Descubre las historias y detalles de las canciones de DJ LYNTRA, comenzando por las historias añadidas más recientemente."},
 }
+VERSION_HEADINGS = {"ja":"収録バージョン・聴き比べ", "en":"Versions to explore", "ko":"버전별 감상", "pt":"Versões para conhecer", "es":"Versiones para escuchar"}
 FIXED_TRACKS = {"ignis", "llama", "sobe", "ame"}
 TRANSLATION_KEYS = {"summary", "lead", "story_title", "story", "listening_title", "listening"}
 
@@ -88,6 +89,22 @@ def load_track_stories(path, root):
         if row.get("distribution_ja"):
             https_url(row["distribution_ja"], {"linkco.re", "tunecore.co.jp", "www.tunecore.co.jp"})
         https_url(row["source_note"], {"note.com"})
+        if row.get("series") and not row.get("versions"):
+            raise ValueError("Series must contain verified versions")
+        for version in row.get("versions", []):
+            if not isinstance(version["title"], str) or not version["title"].strip():
+                raise ValueError("Missing version title")
+            iso_day(version["release_date"])
+            https_url(version["youtube"], {"www.youtube.com", "youtube.com", "youtu.be"})
+            https_url(version["distribution"], {"linkco.re", "tunecore.co.jp", "www.tunecore.co.jp"})
+            if version.get("distribution_ja"):
+                https_url(version["distribution_ja"], {"linkco.re", "tunecore.co.jp", "www.tunecore.co.jp"})
+            if not re.fullmatch(r"PT(?:[0-9]+M)?[0-9]+S",version["duration"]):
+                raise ValueError("Missing version duration")
+            if version.get("cover"):
+                safe_local(version["cover"], root)
+                if not version["cover"].endswith(".webp"):
+                    raise ValueError("Version image must be WebP")
         if set(row["related"]["paths"]) != set(LANGUAGES):
             raise ValueError("Related track links must specify all languages")
         for p in row["related"]["paths"].values():
@@ -155,6 +172,24 @@ def page_shell(stem, lang, title, description, body, schema, image, footer_path,
 </html>
 '''
 
+def localized_title(row, lang):
+    return row["translations"][lang].get("display_title",row["title"])
+
+def release_markup(row):
+    dates = sorted({v["release_date"] for v in row["versions"]}) if row.get("series") else [row["release_date"]]
+    return " – ".join(f'<time datetime="{day}">{day}</time>' for day in (dates if len(dates)<3 else [dates[0],dates[-1]]))
+
+def version_markup(row,lang):
+    if not row.get("versions"):
+        return ""
+    u=UI[lang]
+    items=[]
+    for v in row["versions"]:
+        dist=v.get("distribution_ja",v["distribution"]) if lang=="ja" else v["distribution"]
+        image=f'<img src="{esc(v["cover"])}" width="100" height="100" loading="lazy" decoding="async" alt="{esc(v["title"]+u["cover"])}">' if v.get("cover") else ""
+        items.append(f'<div>{image}<h3>{esc(v["title"])}</h3><p class="dates">{esc(u["release"])}: <time datetime="{v["release_date"]}">{v["release_date"]}</time></p><div class="actions"><a class="cta main" href="{esc(v["youtube"])}">{esc(u["listen"])}</a><a class="cta" href="{esc(dist)}">{esc(u["stream"])}</a></div></div>')
+    return f'<section class="prose"><h2>{esc(VERSION_HEADINGS[lang])}</h2>{"".join(items)}</section>'
+
 def image_markup(row, lang, *, detail=False, lazy=False):
     cover = row["cover"]
     src = cover["variants"][1]["src"] if detail and len(cover["variants"]) > 1 else cover["src"]
@@ -162,7 +197,7 @@ def image_markup(row, lang, *, detail=False, lazy=False):
     sizes = "(max-width:700px) 90vw, 400px" if detail else "(max-width:480px) 86px, 144px"
     attrs = ' fetchpriority="high"' if detail else (' loading="lazy"' if lazy else "")
     cls = ' class="track-cover"' if detail else ""
-    return f'<img{cls} src="{esc(src)}" srcset="{esc(variants)}" sizes="{sizes}" width="{cover["width"]}" height="{cover["height"]}" alt="{esc(row["title"]+UI[lang]["cover"])}" decoding="async"{attrs}>'
+    return f'<img{cls} src="{esc(src)}" srcset="{esc(variants)}" sizes="{sizes}" width="{cover["width"]}" height="{cover["height"]}" alt="{esc(cover.get("alt_title",row["title"])+UI[lang]["cover"])}" decoding="async"{attrs}>'
 
 def render_archive(entries, lang):
     u = UI[lang]
@@ -175,11 +210,11 @@ def render_archive(entries, lang):
         cards.append(f'''<li><a class="story-card" href="{detail}">
 {image_markup(row,lang,lazy=position>1)}
 <div><p class="dates">{esc(u["added"])}: <time datetime="{row["added_on"]}">{row["added_on"]}</time></p>
-<h2>{esc(row["title"])}</h2><p class="genre">{esc(row["genre"])}</p>
+<h2>{esc(localized_title(row,lang))}</h2><p class="genre">{esc(row["genre"])}</p>
 <p class="summary">{esc(tr["summary"])}</p>
-<p class="dates">{esc(u["release"])}: <time datetime="{row["release_date"]}">{row["release_date"]}</time></p>
+<p class="dates">{esc(u["release"])}: {release_markup(row)}</p>
 <span class="more">{esc(u["read"])}</span></div></a></li>''')
-        items.append({"@type":"ListItem","position":position,"url":BASE+detail,"name":row["title"]})
+        items.append({"@type":"ListItem","position":position,"url":BASE+detail,"name":localized_title(row,lang)})
     body = f'''<section class="intro"><p class="tag" lang="en">DJ LYNTRA / TRACK STORIES</p>
 <h1>{esc(u["archive"])}</h1><p class="sub">{esc(u["intro"])}</p></section>
 <ol class="story-list">{"".join(cards)}</ol>'''
@@ -190,21 +225,35 @@ def render_detail(row, lang):
     u, tr = UI[lang], row["translations"][lang]
     distribution = row.get("distribution_ja",row["distribution"]) if lang == "ja" else row["distribution"]
     paragraphs = "".join("<p>"+esc(p)+"</p>" for p in tr["story"])
+    shown_title=localized_title(row,lang)
+    actions = "" if row.get("series") else f'<div class="actions"><a class="cta main" href="{esc(row["youtube"])}">{esc(u["listen"])}</a><a class="cta" href="{esc(distribution)}">{esc(u["stream"])}</a></div>'
+    distribution_source = "" if row.get("series") else f'<p><a href="{esc(distribution)}">TuneCore Japan ↗</a></p>' 
+    extra_versions = version_markup(row,lang)
     body = f'''<section class="detail-hero" aria-labelledby="title">
-<div><p class="tag" lang="en">DJ LYNTRA / TRACK STORY</p><h1 id="title">{esc(row["title"])}</h1>
+<div><p class="tag" lang="en">DJ LYNTRA / TRACK STORY</p><h1 id="title">{esc(shown_title)}</h1>
 <p class="lead">{esc(tr["lead"])}</p><p class="genre">{esc(row["genre"])}</p>
-<dl class="meta"><div><dt>{esc(u["release"])}</dt><dd><time datetime="{row["release_date"]}">{row["release_date"]}</time></dd></div>
+<dl class="meta"><div><dt>{esc(u["release"])}</dt><dd>{release_markup(row)}</dd></div>
 <div><dt>{esc(u["added"])}</dt><dd><time datetime="{row["added_on"]}">{row["added_on"]}</time></dd></div></dl>
-<div class="actions"><a class="cta main" href="{esc(row["youtube"])}">{esc(u["listen"])}</a><a class="cta" href="{esc(distribution)}">{esc(u["stream"])}</a></div></div>
+{actions}</div>
 {image_markup(row,lang,detail=True)}</section>
 <section class="prose"><p class="tag" lang="en">BEHIND THE TRACK</p><h2>{esc(tr["story_title"])}</h2>{paragraphs}</section>
 <section class="prose"><p class="tag" lang="en">LISTENING GUIDE</p><h2>{esc(tr["listening_title"])}</h2><p>{esc(tr["listening"])}</p></section>
+{extra_versions}
 <section class="prose source"><h2>{esc(u["credits"])}</h2><p><a href="{esc(row["source_note"])}">{esc(u["source"])}</a> · <time datetime="{row["source_note_date"]}">{row["source_note_date"]}</time></p>
-<p><a href="{esc(distribution)}">TuneCore Japan ↗</a></p>
+{distribution_source}
 <h3>{esc(u["related"])}</h3><p><a href="{esc(row["related"]["paths"][lang])}">{esc(row["related"]["title"])}</a></p></section>'''
-    title = row["title"]+" | "+tr["story_title"]+" | DJ LYNTRA"
+    title = shown_title+" | "+tr["story_title"]+" | DJ LYNTRA"
     canonical=BASE+filename(row["slug"],lang)
     schema={"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":canonical+"#page","name":title,"description":tr["summary"],"url":canonical,"inLanguage":lang,"datePublished":row["added_on"],"mainEntity":{"@id":BASE+filename(row["slug"],"ja")+"#recording"}},{"@type":"MusicRecording","@id":BASE+filename(row["slug"],"ja")+"#recording","name":row["title"],"genre":row["genre"],"datePublished":row["release_date"],"duration":row["duration"],"byArtist":{"@type":"MusicGroup","@id":BASE+"#dj-lyntra","name":"DJ LYNTRA","url":BASE},"image":BASE+row["cover"]["variants"][-1]["src"],"sameAs":[row["youtube"],row["distribution"]]}]}
+    if row.get("versions"):
+        recordings=[]
+        for i,v in enumerate(row["versions"],start=1):
+            recordings.append({"@type":"MusicRecording","@id":BASE+filename(row["slug"],"ja")+f"#version-{i}","name":v["title"],"genre":v.get("genre",row["genre"]),"datePublished":v["release_date"],"duration":v["duration"],"byArtist":{"@type":"MusicGroup","@id":BASE+"#dj-lyntra","name":"DJ LYNTRA","url":BASE},"sameAs":[v["youtube"],v["distribution"]],**({"image":BASE+v["cover"]} if v.get("cover") else {})})
+        if row.get("series"):
+            series_id=BASE+filename(row["slug"],"ja")+"#series"
+            schema["@graph"][0]["mainEntity"]={"@id":series_id}
+            schema["@graph"][1]={"@type":"CreativeWorkSeries","@id":series_id,"name":shown_title,"hasPart":[{"@id":rec["@id"]} for rec in recordings]}
+        schema["@graph"]+=recordings
     return page_shell(row["slug"],lang,title,tr["summary"],body,schema,row["cover"]["variants"][-1]["src"],filename("track-stories",lang),u["back"])
 
 def add_story_archive_link(page, lang):
