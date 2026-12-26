@@ -193,7 +193,12 @@ def version_markup(row,lang):
 def image_markup(row, lang, *, detail=False, lazy=False):
     cover = row["cover"]
     src = cover["variants"][1]["src"] if detail and len(cover["variants"]) > 1 else cover["src"]
-    variants = ", ".join(f'{item["src"]} {item["width"]}w' for item in cover["variants"])
+    # IBUKI's heavyweight 960px cover remains available for social metadata,
+    # but the detail hero is capped at 640px to reduce its initial image payload.
+    candidates = cover["variants"]
+    if detail and row["slug"] == "ibuki":
+        candidates = [item for item in candidates if item["width"] <= 640]
+    variants = ", ".join(f'{item["src"]} {item["width"]}w' for item in candidates)
     sizes = "(max-width:700px) 90vw, 400px" if detail else "(max-width:480px) 86px, 144px"
     attrs = ' fetchpriority="high"' if detail else (' loading="lazy"' if lazy else "")
     cls = ' class="track-cover"' if detail else ""
