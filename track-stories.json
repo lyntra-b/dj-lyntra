@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "slug": "ibuki",
+      "title": "MONTAGEM IBUKI (JAPAN Ver.)",
+      "genre": "Brazilian Funk × Phonk",
+      "added_on": "2026-12-26",
+      "release_date": "2026-07-10",
+      "duration": "PT3M4S",
+      "cover": {
+        "src": "assets/cover-preview/ibuki-320.webp",
+        "variants": [
+          {"src": "assets/cover-preview/ibuki-320.webp", "width": 320},
+          {"src": "assets/cover-preview/ibuki-640.webp", "width": 640},
+          {"src": "assets/cover-preview/ibuki-960.webp", "width": 960}
+        ],
+        "width": 320,
+        "height": 320
+      },
+      "youtube": "https://www.youtube.com/watch?v=PDcVCWgY1hQ",
+      "distribution": "https://linkco.re/ea35tXmQ?lang=en",
+      "distribution_ja": "https://linkco.re/ea35tXmQ?lang=ja",
+      "source_note": "https://note.com/dj_lyntra/n/n48c497368580",
+      "source_note_date": "2026-06-19",
+      "related": {"title": "MONTAGEM AME", "paths": {"ja": "ame.html", "en": "ame-en.html", "ko": "ame.html", "pt": "ame-pt.html", "es": "ame-es.html"}},
+      "translations": {
+        "ja": {
+          "summary": "日本の梅雨をテーマに、雨が新しい生命を育む姿を描いた一曲。静かな始まりと力強い低音が、暗さから希望への変化を伝える。",
+          "lead": "雨の向こうに、生命の息吹を。",
+          "story_title": "雨が育む、新しい始まり",
+          "story": [
+            "MONTAGEM AMEでは雨の夜の孤独を、MONTAGEM SORAでは雨上がりに見つけた小さな希望を描きました。MONTAGEM IBUKIはその先の景色を表現した楽曲です。降った雨が大地を潤し、新しい季節や生命を育てる姿を音にしています。",
+            "日本の梅雨には、曇り空や湿気による重さがある一方、水面に映る光や静けさの美しさもあります。こうした日本独特の季節感を海外のリスナーにも届けたいという思いが込められています。タイトルの「息吹」は、生命の力と新しい始まりを表します。"
+          ],
+          "listening_title": "この曲の聴きどころ",
+          "listening": "透明感のある日本語の女性ボーカル、深い808ベース、浮遊感のあるシンセ。穏やかな始まりから力強いドロップへ展開する音の変化に注目してみてください。"
+        },
+        "en": {
+          "summary": "Inspired by Japan's rainy season, this track portrays the new life that rain nourishes. Its quiet beginning and powerful bass move from darkness toward hope.",
+          "lead": "Beyond the rain, a breath of new life.",
+          "story_title": "A fresh beginning nourished by rain",
+          "story": [
+            "MONTAGEM AME explored the loneliness of a rainy night, and MONTAGEM SORA found a little hope after the rain. MONTAGEM IBUKI looks beyond those scenes to the way rain nourishes the earth, bringing new life and another season.",
+            "Japan's rainy season can feel heavy and overcast, yet it has a quiet beauty of its own, from light reflected in water to still moments. This track was conceived to share that seasonal feeling with listeners around the world. The Japanese title, ibuki, evokes a breath of life and a fresh start."
+          ],
+          "listening_title": "What to listen for",
+          "listening": "Listen for the airy Japanese female vocals, deep 808 bass and floating synth textures, and the transition from a gentle opening to a powerful drop."
+        },
+        "ko": {
+          "summary": "일본의 장마를 소재로 비가 새로운 생명을 키우는 모습을 그린 곡입니다. 고요한 시작과 강렬한 저음이 어둠에서 희망으로 향하는 변화를 전합니다.",
+          "lead": "비 너머, 새로운 생명의 숨결.",
+          "story_title": "비가 키워 내는 새로운 시작",
+          "story": [
+            "MONTAGEM AME가 비 내리는 밤의 외로움을, MONTAGEM SORA가 비가 그친 뒤 발견한 작은 희망을 담았다면, MONTAGEM IBUKI는 그다음 풍경을 그립니다. 비가 대지를 적시고 새로운 계절과 생명을 키우는 모습을 음악으로 표현했습니다.",
+            "일본의 장마는 흐린 하늘과 습기로 무겁게 느껴지기도 하지만, 물에 비치는 빛과 고요한 순간에는 나름의 아름다움이 있습니다. 일본 특유의 계절감을 세계의 청자에게 전하고자 만든 곡입니다. 일본어 제목 '이부키'에는 생명의 힘과 새로운 시작이라는 의미가 담겨 있습니다."
+          ],
+          "listening_title": "감상 포인트",
+          "listening": "맑고 몽환적인 일본어 여성 보컬과 깊은 808 베이스, 부유하는 듯한 신스 사운드에 귀 기울여 보세요. 고요한 도입부에서 강렬한 드롭으로 이어지는 변화가 인상적입니다."
+        },
+        "pt": {
+          "summary": "Inspirada na estação chuvosa japonesa, a faixa retrata a vida nova que a chuva alimenta. A abertura tranquila e o grave intenso conduzem da escuridão à esperança.",
+          "lead": "Além da chuva, um sopro de vida nova.",
+          "story_title": "Um novo começo nutrido pela chuva",
+          "story": [
+            "MONTAGEM AME retratou a solidão de uma noite chuvosa, enquanto MONTAGEM SORA encontrou uma pequena esperança após a chuva. MONTAGEM IBUKI imagina o que vem depois: a chuva que nutre a terra e dá vida a uma nova estação.",
+            "A estação chuvosa do Japão pode parecer pesada e cinzenta, mas também tem sua própria beleza serena, na luz refletida na água e nos momentos de silêncio. A faixa nasceu do desejo de compartilhar essa sensação com ouvintes do mundo inteiro. O título japonês, ibuki, evoca o sopro da vida e um novo começo."
+          ],
+          "listening_title": "O que ouvir na faixa",
+          "listening": "Repare nos vocais femininos japoneses de timbre etéreo, no baixo 808 profundo e nas texturas de sintetizador flutuantes. A introdução suave cresce até um drop cheio de energia."
+        },
+        "es": {
+          "summary": "Inspirada en la temporada de lluvias de Japón, la canción retrata la nueva vida que nutre la lluvia. El inicio sereno y los graves intensos llevan de la oscuridad a la esperanza.",
+          "lead": "Más allá de la lluvia, un soplo de vida nueva.",
+          "story_title": "Un nuevo comienzo alimentado por la lluvia",
+          "story": [
+            "MONTAGEM AME retrató la soledad de una noche lluviosa y MONTAGEM SORA descubrió una pequeña esperanza tras la lluvia. MONTAGEM IBUKI imagina lo que viene después: la lluvia que nutre la tierra y da vida a una nueva estación.",
+            "La temporada de lluvias japonesa puede sentirse pesada y gris, pero tiene una belleza serena propia, en la luz reflejada en el agua y en los momentos de quietud. La canción nace del deseo de compartir esa sensibilidad con oyentes de todo el mundo. El título japonés, ibuki, evoca el aliento de la vida y un nuevo comienzo."
+          ],
+          "listening_title": "Claves para escuchar la canción",
+          "listening": "Escucha las voces femeninas en japonés de timbre etéreo, los graves profundos del 808 y las texturas flotantes de sintetizador. Una introducción suave desemboca en un drop lleno de energía."
+        }
+      }
+    }
+  ]
+}
