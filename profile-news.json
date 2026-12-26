@@ -53,5 +53,27 @@
     "source_date": "2026-12-21",
     "source_url": "https://newsroom.spotify.com/2026-12-21/spotify-on-stage-tokyo/",
     "comment": "日本の楽曲は、想像以上に海外で聴かれているのですね。私たちDJ LYNTRAの音楽も海外のリスナーに届いています。国境を越えて音楽を届けられる時代になったことをうれしく思います。これからも、もっと多くの国の方々に聴いていただけたらうれしいですね。"
+  },
+  {
+    "profile": "rintra",
+    "date": "2026-12-26",
+    "category": "ai",
+    "headline": "OpenAI、編集可能な3Dアニメ制作技術を公開",
+    "summary": "OpenAIがGPT-Adaと3D制作ツールを使い、人物・背景・カメラなどを個別に編集できるアニメーションの研究プレビューを公開した。",
+    "source": "OpenAI",
+    "source_date": "2026-12-23",
+    "source_url": "https://openai.com/index/animating-worlds/",
+    "comment": "実際に映像を見ましたが、かなりすごい技術ですね。現在のアニメでも3D技術は活用されています。制作コストを抑え、短時間で作れるようになれば、日本のアニメがさらに世界へ広がる可能性があると思います。"
+  },
+  {
+    "profile": "dj",
+    "date": "2026-12-26",
+    "category": "ai",
+    "headline": "JASRAC、AI楽曲の検知機能を追加",
+    "summary": "JASRACの楽曲情報管理システムKENDRIXが、音源全体・ボーカル・伴奏についてAI生成の可能性をスコア表示する機能を追加した。",
+    "source": "JASRAC",
+    "source_date": "2026-12-23",
+    "source_url": "https://www.jasrac.or.jp/information/release/26/261223-2.html",
+    "comment": "正確に検知できるのであれば、こうした機能があってもいいと思います。AIで音楽制作の門戸が広がり、多くの人が楽曲を発表できるようになって、良い音楽も増えたと感じています。"
   }
 ]
