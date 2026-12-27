@@ -352,23 +352,29 @@
       "es": "Casco histórico y Festival de Kawagoe"
     },
     "description": {
-      "ja": "【作中に登場・作者の思い出】第21章で描く秋の川越まつり。伝統的な蔵造りの町を華やかな山車がゆく祭りです。作者にとっても、何度も訪れた懐かしい街。物語と実際の町の雰囲気を重ねてみてください。",
-      "en": "In the story and the author's memories: Chapter 21 features the autumn Kawagoe Festival, when ornate floats parade through streets lined with traditional storehouse-style buildings. RINKO has visited this beloved town many times. Discover the atmosphere that links the real town to the fictional scenes.",
-      "ko": "작품 속 장소·작가의 추억: 제21장에서 그려지는 가을의 가와고에 축제입니다. 전통적인 창고 양식 건물이 늘어선 거리로 화려한 축제 수레가 지나다닙니다. 작가가 여러 번 방문했던 그리운 도시이기도 합니다. 작품과 실제 거리의 분위기를 겹쳐 보세요.",
-      "pt": "Na história e nas memórias do autor: O capítulo 21 retrata o Festival de Kawagoe no outono, com carros alegóricos ornamentados pelas ruas de edifícios tradicionais. RINKO visitou muitas vezes esta cidade querida. Descubra a atmosfera que liga a cidade real às cenas da ficção.",
-      "es": "En la novela y en los recuerdos del autor: El capítulo 21 retrata el festival otoñal de Kawagoe, cuando carrozas ornamentadas recorren calles de edificios tradicionales. RINKO ha visitado numerosas veces esta ciudad tan querida. Descubra el ambiente que une la ciudad real con la ficción."
+      "ja": "【作中に登場・作者の思い出】第21章で描く秋の川越まつり。伝統的な蔵造りの町を華やかな山車がゆく祭りです。作者にとっても、何度も訪れた懐かしい街。物語と実際の町の雰囲気を重ねてみてください。第30章前編では、江戸時代から時を告げてきた川越の象徴「時の鐘」が再び登場します。",
+      "en": "In the story and the author's memories: Chapter 21 features the autumn Kawagoe Festival, when ornate floats parade through streets lined with traditional storehouse-style buildings. RINKO has visited this beloved town many times. Discover the atmosphere that links the real town to the fictional scenes. In Chapter 30, Part 1, the historic Bell of Time, a symbol of Kawagoe that dates to the Edo period, also appears.",
+      "ko": "작품 속 장소·작가의 추억: 제21장에서 그려지는 가을의 가와고에 축제입니다. 전통적인 창고 양식 건물이 늘어선 거리로 화려한 축제 수레가 지나다닙니다. 작가가 여러 번 방문했던 그리운 도시이기도 합니다. 작품과 실제 거리의 분위기를 겹쳐 보세요. 제30장 전편에는 에도 시대부터 시간을 알려 온 가와고에의 상징인 시계 종탑(도키노카네)도 등장합니다.",
+      "pt": "Na história e nas memórias do autor: O capítulo 21 retrata o Festival de Kawagoe no outono, com carros alegóricos ornamentados pelas ruas de edifícios tradicionais. RINKO visitou muitas vezes esta cidade querida. Descubra a atmosfera que liga a cidade real às cenas da ficção. O capítulo 30, parte 1, também apresenta a histórica Torre do Sino do Tempo, símbolo de Kawagoe desde o período Edo.",
+      "es": "En la novela y en los recuerdos del autor: El capítulo 21 retrata el festival otoñal de Kawagoe, cuando carrozas ornamentadas recorren calles de edificios tradicionales. RINKO ha visitado numerosas veces esta ciudad tan querida. Descubra el ambiente que une la ciudad real con la ficción. El capítulo 30, primera parte, también presenta la histórica Torre de la Campana del Tiempo, símbolo de Kawagoe desde el período Edo."
     },
     "chapter_numbers": [
-      21
+      21,
+      30
     ],
     "chapter_links": [
       {
         "number": 21,
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669008138504"
+      },
+      {
+        "number": 30,
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669460681761"
       }
     ],
     "sources": [
-      "https://www.kawagoematsuri.jp/about/about_history.html"
+      "https://www.kawagoematsuri.jp/about/about_history.html",
+      "https://www.city.kawagoe.saitama.jp/kanko/k-spots/1011557/1011562.html"
     ],
     "kind": "scene",
     "map": "https://www.google.com/maps/search/?api=1&query=%E5%B7%9D%E8%B6%8A%E4%B8%80%E7%95%AA%E8%A1%97%E5%95%86%E5%BA%97%E8%A1%97%20%E8%94%B5%E9%80%A0%E3%82%8A%E3%81%AE%E7%94%BA%E4%B8%A6%E3%81%BF%20%E5%9F%BC%E7%8E%89%E7%9C%8C%E5%B7%9D%E8%B6%8A%E5%B8%82"
