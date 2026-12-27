@@ -594,11 +594,18 @@
     "image": {
       "file": "assets/zero-class/food-matcha-soft.webp",
       "alt": {
-        "ja": "狭山茶ソフト（抹茶がけ）のイラスト",
-        "en": "Illustration of Sayama tea soft serve with matcha",
-        "ko": "사야마차 소프트아이스크림(말차 토핑) 삽화",
-        "pt": "Ilustração: Sorvete de Sayama com matcha",
-        "es": "Ilustración: Helado suave de Sayama con matcha"
+        "ja": "作者が撮影した、抹茶を山盛りにかけてもらった狭山茶ソフト",
+        "en": "The author’s photo of Sayama tea soft serve with an extra heap of matcha",
+        "ko": "작가가 직접 촬영한 말차 가루를 특별히 듬뿍 얹은 사야마차 소프트아이스크림",
+        "pt": "Foto do autor de sorvete de Sayama com uma porção extra generosa de matcha",
+        "es": "Foto del autor de un helado suave de Sayama con una cantidad extra y abundante de matcha"
+      },
+      "caption": {
+        "ja": "作者撮影の実物写真（背景のみAI加工）。作者が店員さんにお願いして特別に抹茶を山盛りにしていただいた例です。通常の提供量ではなく、同様の対応が受けられるとは限りません。",
+        "en": "Real photograph taken by the author (only the background was edited with AI). The author asked the staff for a special extra heap of matcha. This is not the usual serving amount, and the same request may not be accommodated.",
+        "ko": "작가가 직접 촬영한 실제 사진(배경만 AI로 편집). 작가가 직원에게 부탁해 특별히 말차 가루를 듬뿍 얹어 받은 예입니다. 일반적인 제공량이 아니며 같은 요청이 받아들여진다는 보장은 없습니다.",
+        "pt": "Fotografia real tirada pelo autor (somente o fundo foi editado com IA). A pedido do autor, a equipe colocou uma porção extra e generosa de matcha. Essa não é a quantidade normalmente servida, e o mesmo pedido pode não ser atendido.",
+        "es": "Fotografía real tomada por el autor (solo el fondo fue editado con IA). A petición del autor, el personal añadió una cantidad extra y abundante de matcha. No es la cantidad habitual y no se garantiza que se atienda la misma petición."
       }
     }
   },

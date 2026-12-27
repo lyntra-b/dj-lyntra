@@ -123,7 +123,8 @@ def figure(root, row, lang, default, alt):
     if img and img.get("alt"): alt=tr(img,"alt",lang)
     w,h=image_size(file)
     if w<1 or h<1: raise ValueError("Invalid illustration dimensions")
-    return f'<figure><a href="{e(name)}" aria-label="{e(alt)}"><img loading="lazy" decoding="async" src="{e(name)}" width="{w}" height="{h}" alt="{e(alt)}"></a><figcaption>{e(UI[lang]["artwork"])}</figcaption></figure>'
+    caption=tr(img,"caption",lang) if img and img.get("caption") else UI[lang]["artwork"]
+    return f'<figure><a href="{e(name)}" aria-label="{e(alt)}"><img loading="lazy" decoding="async" src="{e(name)}" width="{w}" height="{h}" alt="{e(alt)}"></a><figcaption>{e(caption)}</figcaption></figure>'
 
 def source_links(row, lang):
     items=[]
