@@ -50,7 +50,10 @@
 <link rel="stylesheet" href="music-story.css"/>
 <noscript><style>.reel .rail-tools{display:none!important}.reel.ready:not(.expanded) .rail-window{overflow:visible}.reel.ready:not(.expanded) .rail{grid-auto-flow:row;grid-template-columns:repeat(var(--count),minmax(0,1fr));grid-auto-columns:auto}</style></noscript>
 <style> .skip-link{position:fixed;top:.5rem;left:.5rem;z-index:10000;transform:translateY(-160%);padding:.75rem 1rem;background:#fff;color:#111;border:2px solid #111;border-radius:.25rem}.skip-link:focus{transform:translateY(0)}</style>
-</head>
+<style>#music .ignis-story-entry{flex:0 0 100%;margin:0;padding:10px 0 2px}
+#music .ignis-story-entry a{box-sizing:border-box;position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 11px;font-size:clamp(13px,2vw,15px);font-weight:500;line-height:1.25;letter-spacing:.02em;color:#ded9e1;text-decoration:none}
+#music .ignis-story-entry a::after{content:"";position:absolute;inset:7px 0;border:1px solid #4b4040;border-left-color:#9c664a;border-radius:3px;pointer-events:none}
+#music .ignis-story-entry a:is(:hover,:focus-visible){color:#fff;text-decoration:underline;text-underline-offset:3px}</style></head>
 <body id="top">
 <svg hidden="" xmlns="http://www.w3.org/2000/svg"><defs>
 <symbol id="out" viewbox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"></path></symbol>
@@ -68,10 +71,7 @@
 <main id="main-content" tabindex="-1">
 <section aria-label="DJ LYNTRA" class="hero">
 <h1><span class="visually-hidden">DJ LYNTRA 공식 사이트</span><picture><source media="(max-width:650px)" type="image/webp" srcset="assets/dj-fast-720.webp 720w, assets/dj-fast-1080.webp 1080w, assets/dj-fast-1440.webp 1440w" sizes="100vw"/><source media="(max-width:650px)" srcset="assets/dj.jpg"/><source type="image/webp" srcset="assets/city-fast-960.webp 960w, assets/city-fast-1440.webp 1440w, assets/city-fast-1774.webp 1774w" sizes="100vw"/><img alt="" fetchpriority="high" src="assets/city.jpg"/></picture></h1>
-<div class="call"><p>세상을 향한 소리.</p><div class="buttons">
-<a class="btn" href="https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668356849496"><svg><use href="#book"></use></svg>소설 읽기 (일본어)</a>
-<a class="btn" href="https://note.com/dj_lyntra"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14 3H4v18h16V9zM14 3v6h6M8 12h8M8 16h6"></path></svg>DJ LYNTRA 공식 note</a>
-<a class="btn" href="https://note.com/joyous_quince503"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14 3H4v18h16V9zM14 3v6h6M8 12h8M8 16h6"></path></svg>린코의 note</a></div></div>
+<div class="call"><p>세상을 향한 소리.</p></div>
 </section>
 <section class="wrap block" id="music">
 <div class="heading"><h2>음악<span class="visually-hidden">　DJ LYNTRA의 곡과 앨범</span></h2><a class="textlink" href="https://www.tunecore.co.jp/artists?id=1003748">TuneCore에서 전체 작품 보기<svg><use href="#out"></use></svg></a></div>
@@ -159,7 +159,7 @@
 <h3><a href="https://www.tunecore.co.jp/artists?id=1003748">ふわふわダンス（フランス版）</a></h3>
 <a aria-label="ふわふわダンス（フランス版）　전체 작품 보기" class="listen" href="https://www.tunecore.co.jp/artists?id=1003748">전체 작품 보기 <svg aria-hidden="true"><use href="#out"></use></svg></a></article>
 </div></div></div>
-<div class="music-path"><a class="textlink" href="music-ko.html">장르나 곡명으로 찾기 <svg><use href="#out"></use></svg></a>
+<div class="music-path"><p class="ignis-story-entry"><a href="ignis.html" hreflang="ja">MONTAGEM IGNIS (일본어)</a></p><a class="textlink" href="music-ko.html">장르나 곡명으로 찾기 <svg><use href="#out"></use></svg></a>
 <div hidden="" id="preview-tools"><button id="choose" type="button">앨범 커버 추가하여 미리보기</button><input accept="image/png,image/jpeg,image/webp,image/avif" hidden="" id="preview-files" multiple="" type="file"/><span id="preview-result" role="status"></span></div></div>
 <div class="platforms">
 <a href="https://open.spotify.com/artist/58doKgJcMmVCsstX6MuhrQ">Spotify <svg><use href="#out"></use></svg></a>
@@ -192,12 +192,85 @@
 </div></section>
 <a class="note" href="https://note.com/dj_lyntra/n/n23ab18d1b891"><b>공식 note</b><span>‘TUM TUM LATINA’에 아코디언이 울리는 밤 (일본어)</span><svg><use href="#out"></use></svg></a>
 </section>
+<section class="wrap block music-story" id="music-story" aria-labelledby="music-story-title">
+  <div class="music-story-hero">
+    <div>
+    <p class="music-story-kicker" lang="en">THE MUSIC OF DJ LYNTRA</p>
+    <h2 id="music-story-title">DJ LYNTRA의 음악</h2>
+      <p class="music-story-hero-sub">음악이 달라져도 일본 문화를 세계에 전하고 싶습니다.</p>
+    </div>
+    <div class="music-story-pair" aria-label="초기와 현재의 대표곡">
+      <a href="https://linkco.re/EtM4N0gY?lang=ja" aria-label="이 곡 듣기"><img src="djlyntra-music-guide-anime.webp" width="400" height="400" alt="" loading="lazy" decoding="async"><span>사랑의 롤리팝 캔디 ↗</span></a>
+      <a href="https://www.youtube.com/watch?v=eWt_8T6yVXM" aria-label="이 곡 듣기"><img src="djlyntra-music-guide-funk.webp" width="400" height="400" alt="" loading="lazy" decoding="async"><span>MONTAGEM IGNIS ↗</span></a>
+    </div>
+  </div>
+  <div class="music-story-header">
+    <p>처음에는 J-POP을 만들었습니다. 일본 애니메이션 문화의 매력을 음악에 담아 세계에 전하고 싶었습니다. 같은 곡도 언어가 바뀌면 목소리와 리듬이 달라집니다. 그 차이를 들려주고 싶어 여러 언어로 제작했습니다.</p>
+    <p>브라질리언 펑크에 집중하기 전에는 다양한 방향을 시도하며 혼란스러울 때도 있었습니다. 현재 브라질리언 펑크가 인기를 끌지만 언제 흐름이 바뀔지 모릅니다. 지금도 어떤 곡이 들리고 영상에서 어떤 소리가 쓰이는지 살펴봅니다.</p>
+    <p>초기 재킷에는 귀여운 애니메이션풍 소녀들이 등장했습니다. 최근 곡에는 일본의 어두운 패션을 입은 소녀도 등장합니다. 음악과 모습은 달라졌어도 일본 문화를 소리와 그림으로 전한다는 마음은 변하지 않았습니다.</p>
+    <p>유통 환경이 바뀌어 지금은 이 시리즈의 신작 발매를 보류하고 있습니다. 그래도 일본 애니메이션 팝을 좋아하는 분들에게 다시 음악을 전하고 싶습니다. 여기에서는 출발점과 그에서 확장된 음악을 소개합니다.</p>
+  </div>
+  <ul class="music-story-jumps" aria-label="음악 소개 목차">
+    <li><a href="#story-anime">다국어 애니메이션 팝</a></li>
+    <li><a href="#story-satire">세상을 노래하는 음악</a></li>
+    <li><a href="#story-funk">브라질리언 펑크와 퐁크</a></li>
+    <li><a href="#story-rock">유로비트와 록</a></li>
+  </ul>
+  <div class="music-story-grid">
+    <article class="music-story-card" id="story-anime">
+      <p class="music-story-kicker">01 / ANIME POP</p>
+      <h3>여러 언어로 전하는 애니메이션 팝</h3>
+      <a class="music-story-cover" href="https://linkco.re/EtM4N0gY?lang=ja"><img src="djlyntra-music-guide-anime.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><span><strong class="music-story-cover-title">사랑의 롤리팝 캔디</strong><span class="music-story-cover-action">이 곡 듣기 ↗</span></span></a>
+      <p>사랑의 롤리팝 캔디는 첫사랑의 달콤함과 설렘을 그린 애니메이션 팝입니다. 처음부터 여러 언어판을 계획하여 서로 다른 언어를 쓰는 사람들에게 일본 애니메이션 문화의 음악을 전하고자 했습니다.</p>
+      <p>그 무렵 TikTok에서 우리의 곡을 쓰는 영상이 등장했습니다. 여성 이용자들이 사용하는 것을 보며 이 방향으로 더 만들어 보자고 생각했습니다. 여러 곡을 발표하며 이용자도 늘어났습니다.</p>
+      <ul aria-label="이 곡 듣기">
+        <li><a href="https://linkco.re/EtM4N0gY?lang=ja">일본어판 듣기</a></li>
+        <li><a href="https://www.tunecore.co.jp/artists?id=1003748">DJ LYNTRA 음원 보기</a></li>
+      </ul>
+    </article>
+    <article class="music-story-card" id="story-satire">
+      <p class="music-story-kicker">02 / SOCIAL SATIRE</p>
+      <h3>뉴스를 춤출 수 있는 음악으로</h3>
+      <a class="music-story-cover" href="https://linkco.re/gfPgcSqZ?lang=ja"><img src="djlyntra-music-guide-satire.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><span><strong class="music-story-cover-title">Price Goes Up, Beat Goes Down</strong><span class="music-story-cover-action">이 곡 듣기 ↗</span></span></a>
+      <p>가격은 오르고 비트는 떨어집니다. Price Goes Up, Beat Goes Down은 물가 상승을 제목의 언어유희로 표현한 댄스곡입니다. 감세 야호는 뉴스를 들었을 때의 기쁨을 활기찬 팝 록으로 그렸습니다.</p>
+      <ul aria-label="이 곡 듣기">
+        <li><a href="https://linkco.re/gfPgcSqZ?lang=ja">Price Goes Up, Beat Goes Down</a></li>
+        <li><a href="https://linkco.re/3uFgEYS8/songs/4113996/lyrics?lang=ja">감세 야호</a></li>
+      </ul>
+    </article>
+    <article class="music-story-card" id="story-funk">
+      <p class="music-story-kicker">03 / BRAZILIAN FUNK &amp; PHONK</p>
+      <h3>목소리와 저음으로 풍경을 바꾸다</h3>
+      <a class="music-story-cover" href="https://www.youtube.com/watch?v=eWt_8T6yVXM"><img src="djlyntra-music-guide-funk.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><span><strong class="music-story-cover-title">MONTAGEM IGNIS</strong><span class="music-story-cover-action">이 곡 듣기 ↗</span></span></a>
+      <p>MONTAGEM IGNIS는 오페라 같은 목소리에서 강렬한 저음으로 이어지며 SOBE!는 짧은 포르투갈어 구호로 비트를 이끕니다. MONTAGEM AME, MONTAGEM IBUKI, SORA는 일본 애니메이션 속 장면을 떠올리며 댄스 비트에 풍경을 담았습니다.</p>
+      <p>AME는 일본어, 브라질, 인도네시아 버전으로 만들었습니다. 애니메이션 팝에서 펑크로 바뀌었지만 일본의 풍경을 여러 언어로 전하려는 출발점은 같습니다. 세 곡과 AME의 여러 언어판은 Rain &amp; Neon에서 이어 들을 수 있습니다.</p>
+      <ul aria-label="이 곡 듣기">
+        <li><a href="https://music.amazon.com/tracks/B0HS1F246H">IGNIS 일반 버전</a></li>
+        <li><a href="https://www.youtube.com/watch?v=1gGwiGsUNsg">IGNIS Slowed</a></li>
+        <li><a href="https://linkco.re/uBFRS6Hs?lang=en">SOBE!</a></li>
+        <li><a href="https://linkco.re/7NYH5ZP6?lang=ja">AME 일본어판</a></li>
+        <li><a href="https://www.youtube.com/playlist?list=PLISEvAPirS3k">AME·IBUKI·SORA 이어 듣기</a></li>
+      </ul>
+    </article>
+    <article class="music-story-card" id="story-rock">
+      <p class="music-story-kicker">04 / EUROBEAT &amp; ROCK</p>
+      <h3>같은 주제를 다른 음악으로</h3>
+      <a class="music-story-cover" href="https://linkco.re/X6pFe3Vs?lang=ja"><img src="djlyntra-music-guide-rock.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><span><strong class="music-story-cover-title">Just the Way You Are Tonight</strong><span class="music-story-cover-action">이 곡 듣기 ↗</span></span></a>
+      <p>AS YOU ARE TRILOGY는 있는 그대로 괜찮다는 주제를 서로 다른 장르로 표현한 3부작입니다. 제1장은 따뜻한 라틴 록, 제2장은 힘차게 나아가는 유로비트입니다. 같은 메시지도 소리가 바뀌면 전달되는 느낌이 달라집니다.</p>
+      <ul aria-label="이 곡 듣기">
+        <li><a href="https://linkco.re/QpV4tmPz?lang=ja">AS YOU ARE TRILOGY</a></li>
+        <li><a href="https://linkco.re/X6pFe3Vs?lang=ja">Just the Way You Are Tonight</a></li>
+      </ul>
+    </article>
+  </div>
+<nav class="music-story-track-links" id="track-stories" aria-label="곡 이야기 (기존 4곡은 일본어)"><strong>곡 이야기 (기존 4곡은 일본어)</strong><a href="ignis.html" hreflang="ja">MONTAGEM IGNIS</a><a href="llama.html" hreflang="ja">Llama del Guerrero</a><a href="sobe.html" hreflang="ja">SOBE!</a><a href="ame.html" hreflang="ja">MONTAGEM AME</a></nav>
+</section>
 <section class="wrap block" id="projects">
 <div class="heading"><h2>프로젝트<span class="visually-hidden">　소설과 AI 앱 개발</span></h2></div>
 <div class="novel" id="zero-class">
 <div aria-hidden="true" class="poster"><div class="zero">0</div><strong>ZERO<br/>CLASS</strong><small>ZERO CLASS</small></div>
 <div class="copy"><small>소설 / 린코</small><h3>ZERO CLASS（第0教室）</h3>
-<p>2040년대 사이타마. AI가 학생 한 명 한 명을 매일 평가하는 고등학교에서 기타사토 도시히사를 기다린 것은 단 한 명뿐인 학급이었다.</p>
+<p>2040년대 사이타마. AI가 학생 한 명 한 명을 매일 평가하는 고등학교에서 기타자토 도시히사를 기다린 것은 단 한 명뿐인 학급이었다.</p>
 <a class="textlink" href="https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668356849496">카쿠요무에서 제0장 읽기 (일본어)<svg><use href="#out"></use></svg></a></div></div>
 <div class="lab">
 <article id="ai-live"><small>YouTube / 개발 중</small><h3>AI 라이브 방송 앱</h3><p>투자 뉴스, 미확인 이상 현상(UAP), 고양이 숏폼 영상을 제작합니다. YouTube 라이브 방송에 AI를 활용하는 앱도 개발 중입니다.</p><a class="textlink" href="https://youtu.be/fyCEyMgckfs">YouTube에서 영상 보기<svg><use href="#youtube"></use></svg></a></article>
@@ -206,14 +279,15 @@
 </section>
 <section class="wrap block" id="about">
 <div class="heading"><h2>소개<span class="visually-hidden">　DJ LYNTRA 소개</span></h2></div>
-<div class="bio"><img alt="주황빛 음파가 있는 DJ LYNTRA 이미지" loading="lazy" src="assets/dj.jpg"/>
+<div class="bio"><img alt="TuneCore Japan 2026 기념 카드: DJ LYNTRA 연간 UGC 및 쇼트 영상 조회수 1,021만 회" loading="lazy" src="djlyntra-milestone.webp" width="757" height="757"/>
 <div><h3>이토시마의 음악 유닛 DJ LYNTRA</h3>
 <p>DJ LYNTRA는 일본 후쿠오카현 이토시마시를 거점으로 활동하는 2인조 음악 프로듀싱 유닛입니다. 일본의 작은 바닷가 도시에서 브라질리언 펑크(Brazilian Funk), 퐁크(Phonk), 몬타젱, 일본 애니메이션 팝(Japanese Anime Pop)을 30개국 이상에 전하고 있습니다.</p>
+<p>두 멤버는 음악 제작을 중심으로 활동하는 DJ LYNTRA와 린코입니다. DJ LYNTRA는 후쿠오카현 이토시마시에서 농업에 종사하며 음악을 제작합니다.</p>
 <p>LYNTRA는 AI 크리에이티브 디렉터 집단으로, 음악과 소설, 영상, 앱을 제작합니다.</p>
-<div class="reason" id="story"><small>창작을 계속하는 이유</small><h3>하반신 마비인 내가 AI와 함께 사회 복귀를 향해.</h3>
+<a class="textlink" href="dj-lyntra-profile-en.html" hreflang="en">DJ LYNTRA 프로필 (영어)<svg aria-hidden="true"><use href="#out"></use></svg></a><div class="reason" id="story"><small>창작을 계속하는 이유</small><h3>하반신 마비인 내가 AI와 함께 사회 복귀를 향해.</h3>
 <p>저는 LYNTRA의 멤버 린코입니다. 하반신 마비로 침대에서 생활하면서 AI를 활용해 사회 복귀에 도전하고 있습니다. 소설은 린코라는 이름으로 씁니다.</p>
 <p>AI의 도움으로 어디까지 사회에 복귀할 수 있을까? 음악을 만들고 소설을 쓰고 앱을 개발하며 그 답을 찾고 있습니다.</p>
-<a class="textlink" href="https://note.com/joyous_quince503/n/n176ae03128d9">린코의 note 글 읽기 (일본어)<svg><use href="#out"></use></svg></a></div></div>
+<a class="textlink" href="rintra-ko.html">작가 프로필<svg aria-hidden="true"><use href="#out"></use></svg></a><br/><a class="textlink" href="https://note.com/joyous_quince503/n/n176ae03128d9">린코의 note 글 읽기 (일본어)<svg><use href="#out"></use></svg></a><br/><a class="textlink" href="https://lyntra.hatenablog.com/">린코의 창작 블로그 읽기 (일본어)<svg aria-hidden="true"><use href="#out"></use></svg></a></div></div>
 </div>
 <section class="music-story roots-story" aria-labelledby="roots-title">
 <h3 id="roots-title">이토시마와 사이타마</h3>
@@ -242,7 +316,7 @@
 </div>
 <div class="contact" id="contact"><div><small>문의</small><h3>업무 및 음악 사용 문의</h3><p>크리에이터 여러분, 영상 제작에 DJ LYNTRA의 음악을 활용해 주세요.</p></div>
 <a class="textlink" href="mailto:djlyntra.official@gmail.com">djlyntra.official@gmail.com <svg><use href="#out"></use></svg></a></div>
-</section><div class="wrap"><nav class="music-story-track-links" aria-label="곡 이야기 (일본어)"><strong>곡 이야기 (일본어)</strong><a href="ignis.html" hreflang="ja">MONTAGEM IGNIS</a><a href="ame.html" hreflang="ja">MONTAGEM AME</a><a href="sobe.html" hreflang="ja">SOBE!</a><a href="llama.html" hreflang="ja">Llama del Guerrero</a></nav></div><section class="wrap block" id="latest-note" aria-labelledby="latest-note-title"><div class="heading"><h2 id="latest-note-title">note 최신 글</h2><small>일본어 기사</small></div>
+</section><div class="wrap"></div><section class="wrap block" id="latest-note" aria-labelledby="latest-note-title"><div class="heading"><h2 id="latest-note-title">note 최신 글</h2><small>일본어 기사</small></div>
 <div class="latest-note-grid"><article><h3>DJ LYNTRA</h3><!-- LATEST_DJ_START --><a href="https://note.com/dj_lyntra/n/n602f154e2c2c" lang="ja">鳴り止まない一年だった。──DJ LYNTRAの2026年</a><time datetime="2026-12-18">2026-12-18</time><!-- LATEST_DJ_END --></article><article><h3>麟虎 / RINKO</h3><!-- LATEST_RIN_START --><a href="https://note.com/joyous_quince503/n/nedaa3d61e214" lang="ja">吉見百穴の秘密</a><time datetime="2026-12-23">2026-12-23</time><!-- LATEST_RIN_END --></article></div>
 <a class="textlink" href="https://lyntra-b.github.io/">LYNTRA 포털에서 더 보기 ↗</a></section></main>
 <footer class="wrap"><span>© 2026 DJ LYNTRA</span><a href="#top">맨 위로<svg><use href="#up"></use></svg></a></footer>
