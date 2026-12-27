@@ -541,6 +541,13 @@
         "ko": "와타보쿠 커피 우유 삽화",
         "pt": "Ilustração: WATABOKU café com leite",
         "es": "Ilustración: Café con leche WATABOKU"
+      },
+      "caption": {
+        "ja": "AI生成イメージ（参考パッケージを簡略化したイラストで、実際の商品写真ではありません）",
+        "en": "AI-generated illustration inspired by the packaging, simplified; not an actual product photograph.",
+        "ko": "AI 생성 이미지(참고 포장을 단순화한 삽화이며 실제 제품 사진이 아닙니다).",
+        "pt": "Ilustração gerada por IA, inspirada na embalagem e simplificada; não é uma fotografia real do produto.",
+        "es": "Ilustración generada por IA, inspirada en el envase y simplificada; no es una fotografía real del producto."
       }
     }
   },
