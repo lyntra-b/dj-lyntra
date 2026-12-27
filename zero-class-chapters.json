@@ -748,5 +748,28 @@
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669460625332"
       }
     ]
+  },
+  {
+    "number": 30,
+    "title": {
+      "ja": "長瀞",
+      "en": "Nagatoro",
+      "ko": "나가토로",
+      "pt": "Nagatoro",
+      "es": "Nagatoro"
+    },
+    "summary": {
+      "ja": "三月半ば、利久は担任に呼ばれ、川越の時の鐘の下へ。秋とは異なる街の風景の中、これまでの出来事を見つめ直す会話が始まる。",
+      "en": "In mid-March, Toshihisa meets his homeroom teacher beneath Kawagoe’s historic Bell of Time. Against a streetscape changed since autumn, a conversation begins that looks back on what has happened.",
+      "ko": "3월 중순, 도시히사는 담임 교사의 부름을 받아 가와고에의 시계 종탑 아래로 향한다. 가을과는 달라진 거리 풍경 속에서 지금까지의 일을 되돌아보는 대화가 시작된다.",
+      "pt": "Em meados de março, Toshihisa encontra o professor responsável por sua turma sob a histórica Torre do Sino do Tempo, em Kawagoe. Entre paisagens diferentes das do outono, começa uma conversa sobre os acontecimentos passados.",
+      "es": "A mediados de marzo, Toshihisa se reúne con su tutor bajo la histórica Torre de la Campana del Tiempo, en Kawagoe. Entre paisajes distintos a los del otoño, comienza una conversación sobre lo que ha sucedido."
+    },
+    "links": [
+      {
+        "part": "first",
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669460681761"
+      }
+    ]
   }
 ]
