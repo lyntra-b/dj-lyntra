@@ -1,0 +1,669 @@
+[
+  {
+    "id": "cheesecake",
+    "name": {
+      "ja": "チーズズコット",
+      "en": "Cheese zuccotto",
+      "ko": "치즈 주코토",
+      "pt": "Zuccotto de queijo",
+      "es": "Zuccotto de queso"
+    },
+    "description": {
+      "ja": "鴻巣市の洋菓子店「梛の樹（なぎのき）」の、半円の月を思わせるドーム型スフレチーズケーキ。軽やかな生地とチーズの風味に、フルーツソースを合わせる楽しみもある。",
+      "en": "At the Naginoki patisserie in Konosu, this airy, dome-shaped soufflé cheesecake looks like half a moon. Its gentle cheese flavor pairs beautifully with fruit sauce.",
+      "ko": "고노스시의 양과자점 나기노키에서 만드는 반달처럼 둥근 돔형 수플레 치즈케이크. 가벼운 식감과 치즈 풍미에 과일 소스를 곁들이는 즐거움도 있다.",
+      "pt": "Da confeitaria Naginoki, em Konosu, este cheesecake suflê em forma de cúpula lembra meia-lua. A massa leve e o sabor de queijo combinam muito bem com molho de frutas.",
+      "es": "En la pastelería Naginoki de Konosu, este pastel de queso tipo suflé con forma de cúpula recuerda a media luna. Su textura ligera y su sabor a queso combinan muy bien con salsa de frutas."
+    },
+    "memory": {
+      "ja": "いただいたこのケーキは、ふわっとした食感とチーズの味わいだけでも楽しめる。私が特に好きなのは、フルーツソースをかけたときにおいしさがぐっと増すところだ。",
+      "en": "When I was given this cake, I enjoyed its fluffy texture and cheese flavor. What I especially love is how much more delicious it becomes with fruit sauce.",
+      "ko": "선물로 받은 이 케이크는 폭신한 식감과 치즈 맛만으로도 즐길 수 있다. 특히 과일 소스를 뿌렸을 때 한층 더 맛있어지는 점이 마음에 들었다.",
+      "pt": "Ganhei esse bolo de presente. A textura fofinha e o sabor de queijo já são agradáveis, mas o que mais gosto é de como ele fica ainda mais gostoso com molho de frutas.",
+      "es": "Me regalaron este pastel. Ya se disfruta por su textura esponjosa y su sabor a queso, pero lo que más me gusta es cómo mejora todavía más al añadirle salsa de frutas."
+    },
+    "shop": {
+      "ja": "創作洋菓子 梛の樹（鴻巣市中央）",
+      "en": "Naginoki Patisserie (Konosu)",
+      "ko": "나기노키 양과자점(고노스시)",
+      "pt": "Confeitaria Naginoki (Konosu)",
+      "es": "Pastelería Naginoki (Konosu)"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%89%B5%E4%BD%9C%E6%B4%8B%E8%8F%93%E5%AD%90%20%E6%A2%9B%E3%81%AE%E6%A8%B9%20%E9%B4%BB%E5%B7%A3%E5%B8%82%E4%B8%AD%E5%A4%AE1-29",
+    "sources": [
+      {
+        "label": {
+          "ja": "梛の樹 店舗情報",
+          "en": "Naginoki shop information",
+          "ko": "나기노키 매장 안내",
+          "pt": "Informações da Naginoki",
+          "es": "Información de Naginoki"
+        },
+        "url": "https://shop.cake-cake.net/naginoki/guide.phtml?cmd=otoiawase"
+      },
+      {
+        "label": {
+          "ja": "鴻巣市ふるさと納税・チーズズコット",
+          "en": "Konosu City product listing",
+          "ko": "고노스시 특산품 안내",
+          "pt": "Produto da cidade de Konosu",
+          "es": "Producto de la ciudad de Konosu"
+        },
+        "url": "https://item.rakuten.co.jp/f112178-kounosu/12551/"
+      }
+    ],
+    "chapter": {
+      "number": 20,
+      "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669008005369"
+    },
+    "image": {
+      "file": "assets/zero-class/food-cheesecake.webp",
+      "alt": {
+        "ja": "チーズズコットのイラスト",
+        "en": "Illustration of Cheese zuccotto",
+        "ko": "치즈 주코토 삽화",
+        "pt": "Ilustração: Zuccotto de queijo",
+        "es": "Ilustración: Zuccotto de queso"
+      }
+    }
+  },
+  {
+    "id": "yakisoba",
+    "name": {
+      "ja": "焼きそば",
+      "en": "Yakisoba",
+      "ko": "야키소바",
+      "pt": "Yakisoba",
+      "es": "Yakisoba"
+    },
+    "description": {
+      "ja": "鉄板で麺や野菜を炒め、ソースで味付けする身近な麺料理。行田や鴻巣市の吹上地域では、郷土料理のフライと一緒に親しまれてきた。",
+      "en": "Noodles and vegetables stir-fried on a hot griddle and seasoned with savory sauce. Around Gyoda and Fukiage in Konosu, it is often enjoyed alongside the local furai pancake.",
+      "ko": "철판에 면과 채소를 볶고 소스로 맛을 내는 친숙한 면 요리. 교다와 고노스시 후키아게 지역에서는 향토 음식인 후라이와 함께 사랑받아 왔다.",
+      "pt": "Macarrão e legumes salteados na chapa, temperados com molho saboroso. Em Gyoda e na região de Fukiage, em Konosu, é muito apreciado junto com o furai, uma panqueca local.",
+      "es": "Fideos y verduras salteados en la plancha, aderezados con una sabrosa salsa. En Gyoda y Fukiage, en Konosu, se disfruta junto con el furai, una tortita local."
+    },
+    "memory": {
+      "ja": "子どもの頃、家族と吹上の店でよく食べた。特別な料理ではない、ごく普通の焼きそばなのだが、今も懐かしく思い出す味だ。",
+      "en": "As a child, I often ate it with family at shops in Fukiage. It was just everyday yakisoba, nothing extravagant, but it is a taste I still remember fondly.",
+      "ko": "어린 시절 가족과 함께 후키아게의 가게에서 자주 먹었다. 특별할 것 없는 평범한 야키소바지만, 지금도 그 맛이 그립다.",
+      "pt": "Na infância, eu costumava comer yakisoba com a família em Fukiage. Era um prato simples, do dia a dia, mas até hoje lembro dele com carinho.",
+      "es": "De niño comía a menudo yakisoba con mi familia en Fukiage. Era un plato sencillo, de todos los días, pero aún recuerdo su sabor con cariño."
+    },
+    "shop": {
+      "ja": "フライ・焼きそばの店 仙道、山下（鴻巣市吹上地域）",
+      "en": "Sendō and Yamashita (Fukiage, Konosu)",
+      "ko": "센도, 야마시타(고노스시 후키아게)",
+      "pt": "Sendō e Yamashita (Fukiage, Konosu)",
+      "es": "Sendō y Yamashita (Fukiage, Konosu)"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=%E3%83%95%E3%83%A9%E3%82%A4%E3%82%84%E3%81%8D%E3%81%9D%E3%81%B0%E4%BB%99%E9%81%93%20%E9%B4%BB%E5%B7%A3%E5%B8%82%E9%8E%8C%E5%A1%9A1775-11",
+    "sources": [
+      {
+        "label": {
+          "ja": "こうのす広場・仙道",
+          "en": "Konosu local guide: Sendō",
+          "ko": "고노스 지역 안내: 센도",
+          "pt": "Guia local de Konosu: Sendō",
+          "es": "Guía local de Konosu: Sendō"
+        },
+        "url": "https://kounosu-portal.jp/article/lunch_kounosu/21715"
+      },
+      {
+        "label": {
+          "ja": "こうのす広場・山下",
+          "en": "Konosu local guide: Yamashita",
+          "ko": "고노스 지역 안내: 야마시타",
+          "pt": "Guia local de Konosu: Yamashita",
+          "es": "Guía local de Konosu: Yamashita"
+        },
+        "url": "https://kounosu-portal.jp/article/lunch_kounosu/21660"
+      }
+    ],
+    "chapter": {
+      "number": 21,
+      "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669008138504"
+    },
+    "image": {
+      "file": "assets/zero-class/food-yakisoba.webp",
+      "alt": {
+        "ja": "焼きそばのイラスト",
+        "en": "Illustration of Yakisoba",
+        "ko": "야키소바 삽화",
+        "pt": "Ilustração: Yakisoba",
+        "es": "Ilustración: Yakisoba"
+      }
+    }
+  },
+  {
+    "id": "fry",
+    "name": {
+      "ja": "フライ（行田の郷土料理）",
+      "en": "Furai (Gyoda griddle pancake)",
+      "ko": "후라이(교다의 철판 부침)",
+      "pt": "Furai (panqueca de Gyoda)",
+      "es": "Furai (tortita de Gyoda)"
+    },
+    "description": {
+      "ja": "名前はフライでも、揚げ物ではない。水で溶いた小麦粉を鉄板に薄く広げ、ネギや卵、肉などを入れて焼く。店ごとにソースや醤油だれ、青のりなどで仕上げる。",
+      "en": "Despite its name, furai is not deep-fried. A thin wheat-flour batter is cooked on a griddle with scallions, egg, meat or other fillings, then finished with sauce, soy-based seasoning or aonori seaweed depending on the shop.",
+      "ko": "후라이라는 이름과 달리 튀김이 아니다. 밀가루 반죽을 철판에 얇게 펼쳐 파·달걀·고기 등을 넣고 굽는다. 가게에 따라 소스나 간장 양념, 파래 가루 등으로 마무리한다.",
+      "pt": "Apesar do nome, o furai não é frito por imersão. Uma massa fina de farinha de trigo é preparada na chapa com cebolinha, ovo, carne ou outros ingredientes e finalizada com molho, shoyu ou alga aonori, conforme a casa.",
+      "es": "A pesar de su nombre, el furai no se fríe en abundante aceite. Se extiende una masa fina de harina de trigo en la plancha, con cebolleta, huevo, carne u otros ingredientes, y se termina con salsa, aderezo de soja o alga aonori según el local."
+    },
+    "memory": {
+      "ja": "子どもの頃に家族と通った仙道や山下を思い出す。薄くてもちっとした生地にソースがよく合う。お好み焼きよりもチヂミに近い感じがする。",
+      "en": "I remember visiting Sendō and Yamashita with my family as a child. The thin, chewy pancake goes well with its sauce. To me, its feel is closer to Korean jeon than to thick okonomiyaki.",
+      "ko": "어릴 때 가족과 다녔던 센도와 야마시타가 떠오른다. 얇고 쫀득한 반죽에 소스가 잘 어울린다. 내게는 두꺼운 오코노미야키보다 한국의 전에 가까운 느낌이다.",
+      "pt": "Lembro de ir com minha família ao Sendō e ao Yamashita quando criança. A massa fina e macia combina com o molho. Para mim, lembra mais o jeon coreano do que o okonomiyaki grosso.",
+      "es": "Recuerdo ir con mi familia a Sendō y Yamashita de niño. La masa fina y elástica combina muy bien con la salsa. A mí me recuerda más al jeon coreano que al okonomiyaki grueso."
+    },
+    "shop": {
+      "ja": "仙道、フライ・焼そばの店 山下（鴻巣市吹上地域）",
+      "en": "Sendō and Yamashita (Fukiage, Konosu)",
+      "ko": "센도, 야마시타(고노스시 후키아게)",
+      "pt": "Sendō e Yamashita (Fukiage, Konosu)",
+      "es": "Sendō y Yamashita (Fukiage, Konosu)"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=%E3%83%95%E3%83%A9%E3%82%A4%E3%83%BB%E7%84%BC%E3%81%9D%E3%81%B0%E3%81%AE%E5%BA%97%20%E5%B1%B1%E4%B8%8B%20%E9%B4%BB%E5%B7%A3%E5%B8%82%E4%B8%8B%E5%BF%8D1245-2",
+    "sources": [
+      {
+        "label": {
+          "ja": "行田市・フライ",
+          "en": "Gyoda City: furai",
+          "ko": "교다시: 후라이",
+          "pt": "Cidade de Gyoda: furai",
+          "es": "Ciudad de Gyoda: furai"
+        },
+        "url": "https://www.city.gyoda.lg.jp/kanko_bunka_sports/kanko_joho/gourmet/4823.html"
+      },
+      {
+        "label": {
+          "ja": "こうのす広場・仙道",
+          "en": "Konosu local guide: Sendō",
+          "ko": "고노스 지역 안내: 센도",
+          "pt": "Guia local de Konosu: Sendō",
+          "es": "Guía local de Konosu: Sendō"
+        },
+        "url": "https://kounosu-portal.jp/article/lunch_kounosu/21715"
+      },
+      {
+        "label": {
+          "ja": "こうのす広場・山下",
+          "en": "Konosu local guide: Yamashita",
+          "ko": "고노스 지역 안내: 야마시타",
+          "pt": "Guia local de Konosu: Yamashita",
+          "es": "Guía local de Konosu: Yamashita"
+        },
+        "url": "https://kounosu-portal.jp/article/lunch_kounosu/21660"
+      }
+    ],
+    "chapter": {
+      "number": 11,
+      "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668860005892"
+    },
+    "image": {
+      "file": "assets/zero-class/food-fry.webp",
+      "alt": {
+        "ja": "フライ（行田の郷土料理）のイラスト",
+        "en": "Illustration of Furai (Gyoda griddle pancake)",
+        "ko": "후라이(교다의 철판 부침) 삽화",
+        "pt": "Ilustração: Furai (panqueca de Gyoda)",
+        "es": "Ilustración: Furai (tortita de Gyoda)"
+      }
+    }
+  },
+  {
+    "id": "jelly-fry",
+    "name": {
+      "ja": "ゼリーフライ",
+      "en": "Zeri-furai (jelly fry)",
+      "ko": "제리후라이",
+      "pt": "Zeri-furai (bolinho de Gyoda)",
+      "es": "Zeri-furai (croqueta de Gyoda)"
+    },
+    "description": {
+      "ja": "おから（豆腐を作るときに出る大豆の繊維）、ジャガイモ、野菜を練り、衣を付けずに揚げてウスターソースなどで味付けする。小判の形から「銭フライ」と呼ばれ、それが変化したという説がある。",
+      "en": "This Gyoda specialty mixes okara (soybean pulp from tofu-making), potatoes and vegetables. The coin-shaped patties are fried without breadcrumbs and seasoned with Worcestershire-style sauce. One theory traces the name to zeni, meaning coin.",
+      "ko": "두부를 만들 때 생기는 콩비지와 감자, 채소를 섞어 둥글납작하게 빚고 튀김옷 없이 튀겨 우스터소스 등으로 맛을 낸다. 옛 동전 모양에서 이름이 유래했다는 설이 있다.",
+      "pt": "Especialidade de Gyoda feita com okara (polpa de soja que sobra da produção de tofu), batata e legumes. Os bolinhos em formato de moeda são fritos sem empanar e temperados com molho inglês. Uma teoria atribui o nome a zeni, que significa moeda.",
+      "es": "Especialidad de Gyoda elaborada con okara (pulpa de soja que queda al hacer tofu), patata y verduras. Se fríen piezas con forma de moneda sin empanar y se aderezan con salsa tipo Worcestershire. Una teoría relaciona su nombre con zeni, que significa moneda."
+    },
+    "memory": {
+      "ja": "子どもの頃、行田の水城公園の売店で食べた。1個50円ほどだった記憶があり、ウスターソースにどっぷり浸かった味が懐かしい。",
+      "en": "As a child, I ate these from a stall in Gyoda’s Suijō Park. I remember them costing around 50 yen each in those days, and I still recall their generous coating of Worcestershire-style sauce.",
+      "ko": "어릴 때 교다의 스이조 공원 매점에서 먹었다. 당시 한 개에 50엔 정도였던 기억이 나며, 우스터소스에 푹 적신 맛이 아직도 그립다.",
+      "pt": "Quando criança, eu comprava esses bolinhos em uma lanchonete do Parque Suijō, em Gyoda. Lembro que custavam cerca de 50 ienes naquela época e eram bem mergulhados em molho inglês.",
+      "es": "De niño los compraba en un puesto del parque Suijō de Gyoda. Recuerdo que costaban unos 50 yenes cada uno por entonces y que iban bien bañados en salsa Worcestershire."
+    },
+    "shop": {
+      "ja": "駒形屋（行田市本丸、現在の店舗は未訪問）",
+      "en": "Komagataya (Honmaru, Gyoda; current shop not yet visited by the author)",
+      "ko": "고마가타야(교다시 혼마루, 현재 매장은 작가가 아직 방문하지 않음)",
+      "pt": "Komagataya (Honmaru, Gyoda; o autor ainda não visitou o endereço atual)",
+      "es": "Komagataya (Honmaru, Gyoda; el autor aún no ha visitado el local actual)"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=%E3%82%BC%E3%83%AA%E3%83%BC%E3%83%95%E3%83%A9%E3%82%A4%20%E9%A7%92%E5%BD%A2%E5%B1%8B%20%E8%A1%8C%E7%94%B0%E5%B8%82%E6%9C%AC%E4%B8%B822-47",
+    "sources": [
+      {
+        "label": {
+          "ja": "農林水産省・ゼリーフライ",
+          "en": "MAFF: zeri-furai",
+          "ko": "일본 농림수산성: 제리후라이",
+          "pt": "Ministério da Agricultura do Japão: zeri-furai",
+          "es": "Ministerio de Agricultura de Japón: zeri-furai"
+        },
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/33_8_saitama.html"
+      },
+      {
+        "label": {
+          "ja": "彩北なび・駒形屋",
+          "en": "Local guide: Komagataya",
+          "ko": "지역 안내: 고마가타야",
+          "pt": "Guia regional: Komagataya",
+          "es": "Guía regional: Komagataya"
+        },
+        "url": "https://www.saihokunavi.net/shop/shop.shtml?s=236"
+      }
+    ],
+    "chapter": {
+      "number": 11,
+      "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668860005892"
+    },
+    "image": {
+      "file": "assets/zero-class/food-jelly-fry.webp",
+      "alt": {
+        "ja": "ゼリーフライのイラスト",
+        "en": "Illustration of Zeri-furai (jelly fry)",
+        "ko": "제리후라이 삽화",
+        "pt": "Ilustração: Zeri-furai (bolinho de Gyoda)",
+        "es": "Ilustración: Zeri-furai (croqueta de Gyoda)"
+      }
+    }
+  },
+  {
+    "id": "kazo-udon",
+    "name": {
+      "ja": "加須うどん",
+      "en": "Kazo udon",
+      "ko": "가조 우동",
+      "pt": "Udon de Kazo",
+      "es": "Udon de Kazo"
+    },
+    "description": {
+      "ja": "小麦の産地・加須で育った手打ちうどん。しっかりとしたコシが特徴で、冷たい麺を冷たいつゆで食べる「もりうどん」が基本の一つ。店によって温かい肉汁やごま味噌の冷汁も楽しめる。",
+      "en": "Handmade wheat noodles rooted in Kazo’s wheat-growing culture. They have a pleasantly firm bite; one classic way to enjoy them is cold, dipped in chilled broth. Some shops also serve warm meat broth or cold sesame-miso sauce.",
+      "ko": "밀 생산지인 가조에서 이어져 온 수타 우동. 탄탄하고 쫄깃한 면발이 특징이다. 찬 면을 찬 국물에 찍어 먹는 모리 우동이 대표적이며 따뜻한 고기 국물이나 참깨 된장 냉국물도 가게마다 즐길 수 있다.",
+      "pt": "Macarrão de trigo artesanal, ligado à tradição do cultivo de trigo em Kazo. Tem textura firme e elástica; uma forma clássica é servi-lo frio, mergulhado em caldo frio. Algumas casas oferecem caldo quente de carne ou molho frio de gergelim e missô.",
+      "es": "Fideos artesanales de trigo ligados a la tradición agrícola de Kazo. Son firmes y elásticos; una forma clásica de comerlos es fríos, mojados en caldo frío. Algunos establecimientos ofrecen caldo caliente de carne o salsa fría de sésamo y miso."
+    },
+    "memory": {
+      "ja": "友人や大切な人と、何度も加須のうどんを食べに行った。私が好きなのは、コシの強い麺をネギと肉の入った熱い醤油ベースのつけ汁で食べる味だ。",
+      "en": "I went out for Kazo udon many times with friends and people dear to me. I especially like firm noodles dipped into a hot, soy-based broth with scallions and meat.",
+      "ko": "친구나 소중한 사람들과 가조 우동을 여러 번 먹으러 갔다. 특히 쫄깃한 면을 파와 고기가 들어간 뜨거운 간장 베이스 국물에 찍어 먹는 맛을 좋아한다.",
+      "pt": "Já fui muitas vezes comer udon de Kazo com amigos e pessoas queridas. Gosto especialmente da massa firme mergulhada em um caldo quente à base de shoyu, com cebolinha e carne.",
+      "es": "Muchas veces fui a comer udon de Kazo con amigos y personas queridas. Me gustan sobre todo los fideos firmes mojados en un caldo caliente a base de soja, con cebolleta y carne."
+    },
+    "shop": {
+      "ja": "福中、子亀、久下屋脩兵衛、松の木（加須市）。別の系統の武蔵野うどんでは元祖田舎っぺうどんも候補。",
+      "en": "Fukunaka, Kogame, Kugeya Shūbē and Matsunoki (Kazo). Ganso Inakappe Udon is also a suggestion for the distinct Musashino udon style.",
+      "ko": "후쿠나카, 고가메, 구게야 슈베, 마쓰노키(가조시). 별개의 무사시노 우동 계열로는 원조 이나캇페 우동도 후보에 오른다.",
+      "pt": "Fukunaka, Kogame, Kugeya Shūbē e Matsunoki (Kazo). Ganso Inakappe Udon é também uma sugestão para o estilo distinto de udon Musashino.",
+      "es": "Fukunaka, Kogame, Kugeya Shūbē y Matsunoki (Kazo). Ganso Inakappe Udon es otra sugerencia, del estilo diferente de udon Musashino."
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%8A%A0%E9%A0%88%E3%81%86%E3%81%A9%E3%82%93%20%E5%8A%A0%E9%A0%88%E5%B8%82%20%E5%9F%BC%E7%8E%89%E7%9C%8C",
+    "sources": [
+      {
+        "label": {
+          "ja": "加須市・加須うどん",
+          "en": "Kazo City: udon",
+          "ko": "가조시: 가조 우동",
+          "pt": "Cidade de Kazo: udon",
+          "es": "Ciudad de Kazo: udon"
+        },
+        "url": "https://www.city.kazo.lg.jp/soshiki/shougyou_kankou/udon/5645.html"
+      },
+      {
+        "label": {
+          "ja": "加須うどん会",
+          "en": "Kazo Udon Association",
+          "ko": "가조 우동회",
+          "pt": "Associação de Udon de Kazo",
+          "es": "Asociación de Udon de Kazo"
+        },
+        "url": "https://kazo-udon.jpn.org/"
+      },
+      {
+        "label": {
+          "ja": "元祖田舎っぺうどん（武蔵野うどん）",
+          "en": "Ganso Inakappe Udon (Musashino style)",
+          "ko": "원조 이나캇페 우동(무사시노 우동)",
+          "pt": "Ganso Inakappe Udon (estilo Musashino)",
+          "es": "Ganso Inakappe Udon (estilo Musashino)"
+        },
+        "url": "https://inakappeudon.com/"
+      }
+    ],
+    "chapter": {
+      "number": 11,
+      "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668860005892"
+    },
+    "image": {
+      "file": "assets/zero-class/food-kazo-udon.webp",
+      "alt": {
+        "ja": "加須うどんのイラスト",
+        "en": "Illustration of Kazo udon",
+        "ko": "가조 우동 삽화",
+        "pt": "Ilustração: Udon de Kazo",
+        "es": "Ilustración: Udon de Kazo"
+      }
+    }
+  },
+  {
+    "id": "igamanju",
+    "name": {
+      "ja": "いがまんじゅう",
+      "en": "Iga-manju",
+      "ko": "이가만주",
+      "pt": "Iga-manjū",
+      "es": "Iga-manjū"
+    },
+    "description": {
+      "ja": "あん入りまんじゅうを赤飯で覆い、一緒に蒸した埼玉県北東部の伝統菓子。栗のイガに似た姿が名の由来といわれ、祝い事などにも親しまれてきた。",
+      "en": "A traditional northeastern Saitama sweet: a steamed bean-paste bun covered in sekihan, red glutinous rice. Its resemblance to a prickly chestnut husk is said to explain its name. It has long been served on festive occasions.",
+      "ko": "팥소 만주를 붉은 찹쌀밥인 세키한으로 감싸 함께 찐 사이타마현 북동부의 전통 과자. 밤송이와 닮은 모양에서 이름이 유래했다고 하며 축하 자리에서도 즐겨 왔다.",
+      "pt": "Doce tradicional do nordeste de Saitama: um manjū recheado com pasta de feijão doce, envolto em sekihan, arroz glutinoso avermelhado, e cozido no vapor. Diz-se que o nome vem da semelhança com a casca espinhosa da castanha. É apreciado em celebrações.",
+      "es": "Dulce tradicional del noreste de Saitama: un bollo manjū relleno de pasta dulce de judías, cubierto con sekihan, arroz glutinoso rojizo, y cocido al vapor. Se dice que su nombre alude al erizo de la castaña. Desde hace tiempo se sirve en celebraciones."
+    },
+    "memory": {
+      "ja": "初めて見ると赤飯のおにぎりかと思うけれど、中には甘いあんこが入っている。ごまの風味と赤飯の塩気、あんこの甘さの加減がいい。",
+      "en": "At first glance it looks like a rice ball made with sekihan, but sweet bean paste is hidden inside. I enjoy the balance of sesame aroma, salty rice and sweet filling.",
+      "ko": "처음 보면 붉은 찹쌀밥 주먹밥 같지만 안에는 달콤한 팥소가 들어 있다. 참깨 향과 밥의 짭조름함, 팥소의 단맛이 잘 어울린다.",
+      "pt": "À primeira vista, parece um bolinho de arroz sekihan, mas por dentro há pasta doce de feijão. Gosto do equilíbrio entre o aroma do gergelim, o sal do arroz e a doçura do recheio.",
+      "es": "A primera vista parece una bola de arroz sekihan, pero por dentro esconde pasta dulce de judías. Me gusta el equilibrio entre el aroma del sésamo, el punto salado del arroz y el dulzor del relleno."
+    },
+    "sources": [
+      {
+        "label": {
+          "ja": "農林水産省・いがまんじゅう",
+          "en": "MAFF: iga-manju",
+          "ko": "일본 농림수산성: 이가만주",
+          "pt": "Ministério da Agricultura do Japão: iga-manjū",
+          "es": "Ministerio de Agricultura de Japón: iga-manjū"
+        },
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/33_4_saitama.html"
+      }
+    ],
+    "chapter": {
+      "number": 11,
+      "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668860005892"
+    },
+    "image": {
+      "file": "assets/zero-class/food-igamanju.webp",
+      "alt": {
+        "ja": "いがまんじゅうのイラスト",
+        "en": "Illustration of Iga-manju",
+        "ko": "이가만주 삽화",
+        "pt": "Ilustração: Iga-manjū",
+        "es": "Ilustración: Iga-manjū"
+      }
+    }
+  },
+  {
+    "id": "gokabo",
+    "name": {
+      "ja": "五家宝（ごかぼう）",
+      "en": "Gokabō",
+      "ko": "고카보",
+      "pt": "Gokabō",
+      "es": "Gokabō"
+    },
+    "description": {
+      "ja": "もち米の粒を水あめなどでまとめ、きなこで包んだ埼玉の伝統菓子。加須の武蔵屋本店は1862年に不動ヶ岡不動尊の門前で創業し、手づくりの技を受け継いでいる。",
+      "en": "A traditional Saitama sweet made from glutinous rice grains bound with syrup and coated in roasted soybean flour (kinako). The Musashiya Honten shop in Kazo was founded in 1862 near the Fudōgaoka temple and continues its handmade craft.",
+      "ko": "찹쌀 알갱이를 물엿 등으로 뭉쳐 볶은 콩가루인 기나코를 입힌 사이타마의 전통 과자. 가조의 무사시야 본점은 1862년 후도가오카 부동존 앞에서 창업해 수제 기술을 이어 오고 있다.",
+      "pt": "Doce tradicional de Saitama feito de grãos de arroz glutinoso unidos com xarope e cobertos com farinha de soja torrada, o kinako. A Musashiya Honten, em Kazo, foi fundada em 1862 junto ao templo de Fudōgaoka e mantém a produção artesanal.",
+      "es": "Dulce tradicional de Saitama elaborado con granos de arroz glutinoso unidos con sirope y cubiertos de harina de soja tostada (kinako). Musashiya Honten, en Kazo, abrió en 1862 junto al templo de Fudōgaoka y conserva su elaboración artesanal."
+    },
+    "memory": {
+      "ja": "五家宝は熊谷でも知られているが、私は加須の武蔵屋本店でよく食べた。作りたては水あめが柔らかく、とろっとした食感がとてもおいしい。",
+      "en": "Gokabō is also associated with Kumagaya, but I often ate it at Musashiya Honten in Kazo. Freshly made, the syrup is still soft and gently gooey, which makes it especially delicious.",
+      "ko": "고카보는 구마가야에서도 유명하지만, 나는 가조의 무사시야 본점에서 자주 먹었다. 갓 만든 것은 물엿이 부드럽고 살짝 녹아드는 식감이 특히 맛있다.",
+      "pt": "Embora o gokabō também seja conhecido em Kumagaya, eu costumava comê-lo na Musashiya Honten de Kazo. Quando está fresquinho, o xarope fica macio, quase derretendo, e é uma delícia.",
+      "es": "Aunque el gokabō también es conocido en Kumagaya, yo solía comerlo en Musashiya Honten, en Kazo. Recién hecho, el sirope está blando y tiene una textura casi fundente que me encanta."
+    },
+    "shop": {
+      "ja": "武蔵屋本店（加須市不動岡）",
+      "en": "Musashiya Honten (Fudōoka, Kazo)",
+      "ko": "무사시야 본점(가조시 후도오카)",
+      "pt": "Musashiya Honten (Fudōoka, Kazo)",
+      "es": "Musashiya Honten (Fudōoka, Kazo)"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%AD%A6%E8%94%B5%E5%B1%8B%E6%9C%AC%E5%BA%97%20%E5%8A%A0%E9%A0%88%E5%B8%82%E4%B8%8D%E5%8B%95%E5%B2%A12%E4%B8%81%E7%9B%AE6%E7%95%AA44%E5%8F%B7",
+    "sources": [
+      {
+        "label": {
+          "ja": "武蔵屋本店・公式",
+          "en": "Musashiya Honten official site",
+          "ko": "무사시야 본점 공식 사이트",
+          "pt": "Site oficial da Musashiya Honten",
+          "es": "Web oficial de Musashiya Honten"
+        },
+        "url": "https://musashiyahonten.co.jp/"
+      },
+      {
+        "label": {
+          "ja": "武蔵屋本店・会社概要",
+          "en": "Musashiya Honten history",
+          "ko": "무사시야 본점의 역사",
+          "pt": "História da Musashiya Honten",
+          "es": "Historia de Musashiya Honten"
+        },
+        "url": "https://www.musashiyahonten.co.jp/company.html"
+      }
+    ],
+    "chapter": {
+      "number": 11,
+      "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668860005892"
+    },
+    "image": {
+      "file": "assets/zero-class/food-gokabo.webp",
+      "alt": {
+        "ja": "五家宝（ごかぼう）のイラスト",
+        "en": "Illustration of Gokabō",
+        "ko": "고카보 삽화",
+        "pt": "Ilustração: Gokabō",
+        "es": "Ilustración: Gokabō"
+      }
+    }
+  },
+  {
+    "id": "wataboku",
+    "name": {
+      "ja": "わたぼくコーヒー",
+      "en": "WATABOKU coffee milk",
+      "ko": "와타보쿠 커피 우유",
+      "pt": "WATABOKU café com leite",
+      "es": "Café con leche WATABOKU"
+    },
+    "description": {
+      "ja": "行田市に拠点を置く森乳業のコーヒー風味の乳飲料。学校給食用に考案されたコーヒーミルクをルーツに持つ「わたぼく」ブランドは1992年に誕生した。",
+      "en": "A coffee-flavored milk drink from Mori Milk, based in Gyoda. The WATABOKU brand was launched in 1992 and traces its roots to coffee milk developed for school lunches.",
+      "ko": "교다시에 본거지를 둔 모리유업의 커피 맛 유음료. 학교 급식용으로 개발된 커피 우유를 뿌리로 하는 와타보쿠 브랜드는 1992년에 탄생했다.",
+      "pt": "Bebida láctea com sabor de café da Mori Milk, sediada em Gyoda. A marca WATABOKU nasceu em 1992 e tem origem no café com leite desenvolvido para a merenda escolar.",
+      "es": "Bebida láctea con sabor a café de Mori Milk, con sede en Gyoda. La marca WATABOKU nació en 1992, a partir de una bebida de café con leche desarrollada para los comedores escolares."
+    },
+    "memory": {
+      "ja": "昔からよく飲んでいた。甘みはあるけれど甘すぎず、ミルクの味がしっかり濃い。あのまろやかな味が好きだ。",
+      "en": "I have enjoyed it for a long time. It is sweet but not overly so, with a rich milk flavor. I love that smoothness.",
+      "ko": "예전부터 즐겨 마셨다. 단맛은 있지만 지나치게 달지 않고 우유의 풍미가 진하다. 그 부드러운 맛을 좋아한다.",
+      "pt": "Tomo essa bebida há muito tempo. É doce sem exagero, com um sabor de leite bem encorpado. Gosto muito dessa suavidade.",
+      "es": "Llevo mucho tiempo disfrutando de esta bebida. Es dulce sin exceso, con un sabor intenso a leche. Me encanta esa suavidad."
+    },
+    "shop": {
+      "ja": "森乳業株式会社（行田市）",
+      "en": "Mori Milk (Gyoda)",
+      "ko": "모리유업(교다시)",
+      "pt": "Mori Milk (Gyoda)",
+      "es": "Mori Milk (Gyoda)"
+    },
+    "sources": [
+      {
+        "label": {
+          "ja": "森乳業・商品情報",
+          "en": "Mori Milk product information",
+          "ko": "모리유업 제품 안내",
+          "pt": "Informações do produto Mori Milk",
+          "es": "Información del producto Mori Milk"
+        },
+        "url": "https://www.morimilk.co.jp/item/c_watabokucoffee500"
+      },
+      {
+        "label": {
+          "ja": "わたぼく・ブランド紹介",
+          "en": "WATABOKU brand history",
+          "ko": "와타보쿠 브랜드 소개",
+          "pt": "História da marca WATABOKU",
+          "es": "Historia de la marca WATABOKU"
+        },
+        "url": "https://www.morimilk.co.jp/brand/"
+      }
+    ],
+    "chapter": {
+      "number": 11,
+      "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668860005892"
+    },
+    "image": {
+      "file": "assets/zero-class/food-wataboku.webp",
+      "alt": {
+        "ja": "わたぼくコーヒーのイラスト",
+        "en": "Illustration of WATABOKU coffee milk",
+        "ko": "와타보쿠 커피 우유 삽화",
+        "pt": "Ilustração: WATABOKU café com leite",
+        "es": "Ilustración: Café con leche WATABOKU"
+      }
+    }
+  },
+  {
+    "id": "matcha-soft",
+    "name": {
+      "ja": "狭山茶ソフト（抹茶がけ）",
+      "en": "Sayama tea soft serve with matcha",
+      "ko": "사야마차 소프트아이스크림(말차 토핑)",
+      "pt": "Sorvete de Sayama com matcha",
+      "es": "Helado suave de Sayama con matcha"
+    },
+    "description": {
+      "ja": "圏央道・狭山PA（外回り）で楽しめる、濃厚なバニラソフトに狭山産の抹茶を振りかけた一品。抹茶の苦みとバニラの甘さが重なる。",
+      "en": "A treat at the outward-loop Sayama PA on the Ken-O Expressway: rich vanilla soft serve dusted with locally grown Sayama matcha. The tea’s bitterness contrasts with the sweetness of the vanilla.",
+      "ko": "겐오도 사야마 휴게소(외순환 방향)에서 만나는 진한 바닐라 소프트아이스크림에 현지산 사야마 말차를 뿌린 디저트. 말차의 쌉쌀함과 바닐라의 단맛이 어우러진다.",
+      "pt": "No posto de descanso Sayama PA, na pista externa da via expressa Ken-O, há sorvete cremoso de baunilha polvilhado com matcha de Sayama. O amargor do chá equilibra a doçura da baunilha.",
+      "es": "En el área de descanso Sayama PA, en el sentido exterior de la autopista Ken-O, se puede probar helado suave de vainilla espolvoreado con matcha local de Sayama. El amargor del té contrasta con el dulzor de la vainilla."
+    },
+    "memory": {
+      "ja": "抹茶がたっぷりかかっていたので、一口目は気をつけていたつもりが、自分もむせてしまった。みんなで食べていたときの、ちょっと笑える思い出だ。",
+      "en": "There was so much matcha on top that, despite warning everyone to take care with the first bite, I ended up coughing too. It is a funny memory of eating together.",
+      "ko": "말차가 듬뿍 뿌려져 있어서 첫 입은 조심하라고 말해 놓고도 나까지 기침을 했다. 함께 먹던 때의 웃음 나는 추억이다.",
+      "pt": "Havia tanto matcha por cima que, mesmo avisando a todos para ter cuidado na primeira colherada, eu também acabei tossindo. Uma lembrança engraçada de quando comemos juntos.",
+      "es": "Llevaba tanto matcha que, aunque avisé a todos que tuvieran cuidado con el primer bocado, yo también acabé tosiendo. Es un recuerdo gracioso de cuando comimos juntos."
+    },
+    "shop": {
+      "ja": "狭山PA 外回り・SAYAMA TERRACE（狭山市）",
+      "en": "Sayama PA, outward loop: SAYAMA TERRACE (Sayama)",
+      "ko": "사야마 휴게소 외순환 방향 SAYAMA TERRACE(사야마시)",
+      "pt": "Sayama PA, pista externa: SAYAMA TERRACE (Sayama)",
+      "es": "Sayama PA, sentido exterior: SAYAMA TERRACE (Sayama)"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=%E7%8B%AD%E5%B1%B1%E3%83%91%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%A8%E3%83%AA%E3%82%A2%20%E5%A4%96%E5%9B%9E%E3%82%8A%20SAYAMA%20TERRACE%20%E7%8B%AD%E5%B1%B1%E5%B8%82%E7%AC%B9%E4%BA%95",
+    "sources": [
+      {
+        "label": {
+          "ja": "NEXCO東日本・狭山PA（外回り）",
+          "en": "NEXCO East: outward-loop Sayama PA",
+          "ko": "NEXCO 동일본: 사야마 휴게소(외순환)",
+          "pt": "NEXCO East: Sayama PA, pista externa",
+          "es": "NEXCO East: Sayama PA, sentido exterior"
+        },
+        "url": "https://www.driveplaza.com/sapa/214K/214K061/2/"
+      }
+    ],
+    "chapter": {
+      "number": 21,
+      "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669008138504"
+    },
+    "image": {
+      "file": "assets/zero-class/food-matcha-soft.webp",
+      "alt": {
+        "ja": "狭山茶ソフト（抹茶がけ）のイラスト",
+        "en": "Illustration of Sayama tea soft serve with matcha",
+        "ko": "사야마차 소프트아이스크림(말차 토핑) 삽화",
+        "pt": "Ilustração: Sorvete de Sayama com matcha",
+        "es": "Ilustración: Helado suave de Sayama con matcha"
+      }
+    }
+  },
+  {
+    "id": "eclair-pan",
+    "name": {
+      "ja": "エクレアパン",
+      "en": "Éclair bread",
+      "ko": "에클레어 빵",
+      "pt": "Pão éclair",
+      "es": "Pan éclair"
+    },
+    "description": {
+      "ja": "細長いコッペパンにチョコレートをかけ、生クリームを挟んだ菓子パン。加須市志多見の「まつむらパン店」は、むさしの村近くの地元のパン屋さんだ。",
+      "en": "A long, soft koppe roll coated in chocolate and filled with whipped cream. Matsumura Bakery in Shitami, Kazo, is a local bakery near the Musashi no Mura amusement park.",
+      "ko": "길쭉한 코페빵에 초콜릿을 입히고 생크림을 넣은 단과자빵. 가조시 시타미의 마쓰무라 빵집은 무사시노무라 유원지 근처의 동네 빵집이다.",
+      "pt": "Pão comprido e macio do tipo koppe, coberto de chocolate e recheado com creme batido. A padaria Matsumura, em Shitami, Kazo, fica perto do parque de diversões Musashi no Mura.",
+      "es": "Pan alargado y tierno de tipo koppe, cubierto de chocolate y relleno de nata montada. Matsumura Bakery, en Shitami, Kazo, es una panadería local situada cerca del parque de atracciones Musashi no Mura."
+    },
+    "memory": {
+      "ja": "昔、むさしの村にスケート場があった頃、友達と遊んだ帰りによく食べた。当時は100円くらいだったと思う。チョコレートと生クリームの組み合わせが懐かしい。",
+      "en": "When Musashi no Mura still had an ice-skating rink, I often ate this bread with friends on our way home. I remember it costing around 100 yen back then. The combination of chocolate and cream brings back those days.",
+      "ko": "무사시노무라에 스케이트장이 있던 시절, 친구들과 놀고 돌아오는 길에 자주 먹었다. 당시에는 100엔 정도였던 것 같다. 초콜릿과 생크림의 조합이 그립다.",
+      "pt": "Na época em que Musashi no Mura ainda tinha uma pista de patinação no gelo, eu costumava comer esse pão com amigos na volta para casa. Acho que custava cerca de 100 ienes. A combinação de chocolate e creme me traz boas lembranças.",
+      "es": "Cuando Musashi no Mura aún tenía una pista de hielo, solía comer este pan con amigos al volver a casa. Creo que por entonces costaba alrededor de 100 yenes. La combinación de chocolate y nata me trae recuerdos de aquellos días."
+    },
+    "shop": {
+      "ja": "まつむらパン店（加須市志多見）",
+      "en": "Matsumura Bakery (Shitami, Kazo)",
+      "ko": "마쓰무라 빵집(가조시 시타미)",
+      "pt": "Padaria Matsumura (Shitami, Kazo)",
+      "es": "Panadería Matsumura (Shitami, Kazo)"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=%E3%81%BE%E3%81%A4%E3%82%80%E3%82%89%E3%83%91%E3%83%B3%E5%BA%97%20%E5%8A%A0%E9%A0%88%E5%B8%82%E5%BF%97%E5%A4%9A%E8%A6%8B1547",
+    "sources": [
+      {
+        "label": {
+          "ja": "加須市・子ども広報かぞ 第1号",
+          "en": "Kazo City children’s newsletter, issue 1",
+          "ko": "가조시 어린이 소식지 제1호",
+          "pt": "Boletim infantil da cidade de Kazo, edição 1",
+          "es": "Boletín infantil de la ciudad de Kazo, número 1"
+        },
+        "url": "https://www.city.kazo.lg.jp/material/files/group/5/kodomokouhoukazo_vol1.pdf#page=2"
+      },
+      {
+        "label": {
+          "ja": "まつむらパン店の店舗情報",
+          "en": "Matsumura Bakery listing",
+          "ko": "마쓰무라 빵집 매장 안내",
+          "pt": "Informações da Padaria Matsumura",
+          "es": "Información de la Panadería Matsumura"
+        },
+        "url": "https://tabelog.com/saitama/A1104/A110403/11024371/"
+      }
+    ],
+    "image": {
+      "file": "assets/zero-class/food-eclair-pan.webp",
+      "alt": {
+        "ja": "エクレアパンのイラスト",
+        "en": "Illustration of Éclair bread",
+        "ko": "에클레어 빵 삽화",
+        "pt": "Ilustração: Pão éclair",
+        "es": "Ilustración: Pan éclair"
+      }
+    }
+  }
+]
