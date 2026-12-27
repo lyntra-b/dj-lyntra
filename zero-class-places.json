@@ -1,0 +1,400 @@
+[
+  {
+    "id": "pastoral-kazo",
+    "name": {
+      "ja": "パストラルかぞ（加須市）",
+      "en": "Pastoral Kazo Cultural and Learning Centre",
+      "ko": "파스토랄 가조 문화·학습센터",
+      "pt": "Centro Cultural e de Aprendizagem Pastoral Kazo",
+      "es": "Centro Cultural y de Aprendizaje Pastoral Kazo"
+    },
+    "description": {
+      "ja": "【校舎外観のモデル・作者の思い出】三角形のガラス屋根が印象的な実在の文化施設。作者は発表会でよく通い、この外観から物語の学校を着想しました。県立熊谷先端教育学園は架空の学校で、この施設とは異なります。",
+      "en": "School exterior inspiration and the author's memories: A real cultural centre with a striking triangular glass roof. RINKO often came here for performances and drew inspiration from the exterior for the fictional school. The Kumagaya Advanced Education Academy is fictional and is not this facility.",
+      "ko": "교사 외관의 모델·작가의 추억: 삼각형 유리 지붕이 인상적인 실제 문화 시설입니다. 작가는 발표회 때문에 자주 찾았던 이곳의 외관에서 작품 속 학교의 영감을 얻었습니다. 작품의 구마가야 첨단교육학원은 가상의 학교이며 이 시설과는 다릅니다.",
+      "pt": "Modelo da fachada escolar e memória do autor: Centro cultural real com um impressionante telhado triangular de vidro. RINKO frequentava o local para apresentações e inspirou-se em sua fachada para criar a escola fictícia. A Academia de Educação Avançada de Kumagaya é fictícia e não corresponde a este edifício.",
+      "es": "Modelo del exterior escolar y recuerdo del autor: Centro cultural real con un llamativo techo triangular de cristal. RINKO acudía con frecuencia a actuaciones y se inspiró en su exterior para la escuela ficticia. La Academia de Educación Avanzada de Kumagaya es imaginaria y no corresponde a este edificio."
+    },
+    "chapter_numbers": [
+      1
+    ],
+    "chapter_links": [
+      {
+        "number": 1,
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668391004533"
+      }
+    ],
+    "sources": [
+      "https://www.city.kazo.lg.jp/soshiki/citypromo/film/rokeisyon/20074.html",
+      "https://www.city.kazo.lg.jp/soshiki/shougai/bunkagakushu/pasutorarukazo/6603.html"
+    ],
+    "kind": "model",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%82%B9%E3%83%88%E3%83%A9%E3%83%AB%E3%81%8B%E3%81%9E%20%E5%9F%BC%E7%8E%89%E7%9C%8C%E5%8A%A0%E9%A0%88%E5%B8%82"
+  },
+  {
+    "id": "northern-saitama",
+    "name": {
+      "ja": "埼玉北部の田園風景",
+      "en": "Rural landscapes of northern Saitama",
+      "ko": "사이타마 북부의 전원 풍경",
+      "pt": "Paisagens rurais do norte de Saitama",
+      "es": "Paisajes rurales del norte de Saitama"
+    },
+    "description": {
+      "ja": "【風景の着想】地平線まで続くような田んぼと広い空。第1章の校舎の窓から見える風景には、作者の知る埼玉北部らしい田園のイメージを重ねました。架空の学校の所在地は設定上のもので、実在する場所への地図リンクは設けません。",
+      "en": "Landscape inspiration: Rice fields that seem to reach the horizon, beneath a wide sky. RINKO drew on the countryside of northern Saitama when imagining the view from the school in Chapter 1. The school's location is fictional and no real-world map pin is provided.",
+      "ko": "풍경의 착상: 지평선까지 이어지는 듯한 논과 넓은 하늘. 제1장 학교 창밖의 풍경에는 작가가 아는 사이타마 북부의 전원 이미지를 담았습니다. 가상의 학교 위치를 실제 지도로 표시하지 않습니다.",
+      "pt": "Inspiração da paisagem: Arrozais que parecem chegar até o horizonte sob um céu amplo. RINKO inspirou-se na paisagem rural do norte de Saitama ao imaginar a vista da escola no capítulo 1. A localização da escola é fictícia e não indicamos um ponto real no mapa.",
+      "es": "Inspiración paisajística: Arrozales que parecen alcanzar el horizonte bajo un cielo inmenso. RINKO se inspiró en el paisaje rural del norte de Saitama al imaginar la vista de la escuela en el capítulo 1. La ubicación de la escuela es ficticia y no se muestra un punto real en el mapa."
+    },
+    "chapter_numbers": [
+      1
+    ],
+    "chapter_links": [
+      {
+        "number": 1,
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668391004533"
+      }
+    ],
+    "sources": [],
+    "kind": "model"
+  },
+  {
+    "id": "kitamoto-station",
+    "name": {
+      "ja": "北本駅（北本市）",
+      "en": "Kitamoto Station",
+      "ko": "기타모토역",
+      "pt": "Estação de Kitamoto",
+      "es": "Estación de Kitamoto"
+    },
+    "description": {
+      "ja": "【作中に登場】第3章後編の寄り道の出発点となるJR高崎線の駅。列車や駅での何気ない会話にも、日常の埼玉が描かれます。作中の店舗は未来のフィクションです。",
+      "en": "In the story: A JR Takasaki Line station where the detour in the second half of Chapter 3 begins. Everyday conversations on the train and at the station bring Saitama to life. The shops depicted belong to the fictional future.",
+      "ko": "작품 속 장소: 제3장 후편의 작은 나들이가 시작되는 JR 다카사키선 역입니다. 전철과 역에서 나누는 일상 대화에는 사이타마의 풍경이 담겨 있습니다. 작품 속 매장은 미래를 배경으로 한 허구입니다.",
+      "pt": "Na história: Estação da linha JR Takasaki, ponto de partida do passeio na segunda parte do capítulo 3. Conversas no trem e na estação retratam o cotidiano de Saitama. As lojas retratadas fazem parte do futuro fictício.",
+      "es": "En la novela: Estación de la línea JR Takasaki donde comienza el paseo de la segunda parte del capítulo 3. Las conversaciones cotidianas en el tren y en la estación retratan Saitama. Los comercios que aparecen pertenecen al futuro ficticio."
+    },
+    "chapter_numbers": [
+      3
+    ],
+    "chapter_links": [
+      {
+        "number": 3,
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668553209087"
+      }
+    ],
+    "sources": [
+      "https://www.jreast.co.jp/estation/stations/590.html"
+    ],
+    "kind": "scene",
+    "map": "https://www.google.com/maps/search/?api=1&query=JR%20%E5%8C%97%E6%9C%AC%E9%A7%85%20%E5%9F%BC%E7%8E%89%E7%9C%8C"
+  },
+  {
+    "id": "denotame",
+    "name": {
+      "ja": "デーノタメ遺跡（北本市）",
+      "en": "Dēnotame archaeological site (Kitamoto)",
+      "ko": "데노타메 유적(기타모토시)",
+      "pt": "Sítio arqueológico de Dēnotame (Kitamoto)",
+      "es": "Yacimiento arqueológico de Dēnotame (Kitamoto)"
+    },
+    "description": {
+      "ja": "【作中に登場】第3章後編で利久と藍が足を運ぶ縄文時代の集落跡。水辺に保存された漆塗りの土器や植物の遺物から、かつての暮らしが見えてきます。実際の整備状況は北本市の案内をご確認ください。",
+      "en": "In the story: Riku and Ai visit this Jōmon settlement site in the second half of Chapter 3. Lacquered pottery and plant remains preserved in wet ground reveal traces of ancient life. See Kitamoto City's guidance for the current site arrangements.",
+      "ko": "작품 속 장소: 제3장 후편에서 리쿠와 아이가 찾아가는 조몬 시대의 취락 유적입니다. 습지에 보존된 옻칠 토기와 식물 유물에서 당시 생활의 단서를 볼 수 있습니다. 실제 정비 상황은 기타모토시의 안내를 확인해 주세요.",
+      "pt": "Na história: Riku e Ai visitam este antigo povoado do período Jōmon na segunda parte do capítulo 3. Cerâmicas laqueadas e vestígios vegetais preservados em solo úmido revelam a vida de outros tempos. Consulte as orientações da cidade de Kitamoto sobre as condições atuais do local.",
+      "es": "En la novela: Riku y Ai visitan este asentamiento del período Jōmon en la segunda parte del capítulo 3. La cerámica lacada y los restos vegetales conservados en terreno húmedo ofrecen pistas sobre la vida antigua. Consulte la información municipal de Kitamoto sobre el estado actual del lugar."
+    },
+    "chapter_numbers": [
+      3
+    ],
+    "chapter_links": [
+      {
+        "number": 3,
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668553209087"
+      }
+    ],
+    "sources": [
+      "https://www.city.kitamoto.lg.jp/kosodatebunka/bunka/1545809512142.html"
+    ],
+    "kind": "scene",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E3%83%87%E3%83%BC%E3%83%8E%E3%82%BF%E3%83%A1%E9%81%BA%E8%B7%A1%20%E5%9F%BC%E7%8E%89%E7%9C%8C%E5%8C%97%E6%9C%AC%E5%B8%82"
+  },
+  {
+    "id": "sakitama",
+    "name": {
+      "ja": "埼玉古墳群・稲荷山古墳（行田市）",
+      "en": "Sakitama Kofun Cluster and Inariyama Kofun (Gyōda)",
+      "ko": "사키타마 고분군·이나리야마 고분(교다시)",
+      "pt": "Conjunto de túmulos Sakitama e Inariyama (Gyōda)",
+      "es": "Conjunto de túmulos Sakitama e Inariyama (Gyōda)"
+    },
+    "description": {
+      "ja": "【作中の会話に登場】第3章後編の会話に出る古墳群。稲荷山古墳からは115文字の銘文をもつ国宝の鉄剣が出土しました。古墳群を含む公園で、埼玉の古代史に触れられます。第15章の埴輪の話にもつながります。",
+      "en": "Mentioned in dialogue: The ancient burial mounds come up in the second half of Chapter 3 and connect to the haniwa discussion in Chapter 15. The Inariyama mound yielded a nationally treasured iron sword inscribed with 115 characters. The park offers an introduction to the region's ancient history.",
+      "ko": "작품 속 대화에 등장: 제3장 후편에서 언급되는 고분군으로, 제15장의 하니와 이야기와도 이어집니다. 이나리야마 고분에서는 115자의 명문이 새겨진 국보 철검이 출토되었습니다. 고분군을 포함한 공원에서 사이타마의 고대사를 느낄 수 있습니다.",
+      "pt": "Mencionado no diálogo: Os antigos túmulos são citados na segunda parte do capítulo 3 e se ligam à conversa sobre os haniwa no capítulo 15. Do túmulo de Inariyama saiu uma espada de ferro, tesouro nacional, com 115 caracteres inscritos. O parque apresenta a história antiga da região.",
+      "es": "Mencionado en el diálogo: Estos antiguos túmulos aparecen en la conversación de la segunda parte del capítulo 3 y enlazan con los haniwa del capítulo 15. En Inariyama se halló una espada de hierro, tesoro nacional, con 115 caracteres inscritos. El parque permite conocer la historia antigua de la región."
+    },
+    "chapter_numbers": [
+      3,
+      15
+    ],
+    "chapter_links": [
+      {
+        "number": 3,
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668553209087"
+      },
+      {
+        "number": 15,
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669007128614"
+      }
+    ],
+    "sources": [
+      "https://sakitama-muse.spec.ed.jp/さきたま古墳公園",
+      "https://sakitama-muse.spec.ed.jp/埼玉古墳群紹介/稲荷山古墳"
+    ],
+    "kind": "mention",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E3%81%95%E3%81%8D%E3%81%9F%E3%81%BE%E5%8F%A4%E5%A2%B3%E5%85%AC%E5%9C%92%20%E5%9F%BC%E7%8E%89%E7%9C%8C%E8%A1%8C%E7%94%B0%E5%B8%82"
+  },
+  {
+    "id": "urawa",
+    "name": {
+      "ja": "浦和駅（さいたま市）",
+      "en": "Urawa Station (Saitama City)",
+      "ko": "우라와역(사이타마시)",
+      "pt": "Estação de Urawa (cidade de Saitama)",
+      "es": "Estación de Urawa (ciudad de Saitama)"
+    },
+    "description": {
+      "ja": "【作中に登場】第12章前編に登場する、県南部のJRの駅。駅での待ち合わせと、地元で親しまれているわたぼくコーヒーが印象的な場面です。",
+      "en": "In the story: A JR station in southern Saitama, seen in the first half of Chapter 12. A meeting at the station features locally loved Wataboku coffee.",
+      "ko": "작품 속 장소: 제12장 전편에 등장하는 사이타마현 남부의 JR 역입니다. 역에서의 만남에는 지역에서 친숙한 와타보쿠 커피가 등장합니다.",
+      "pt": "Na história: Estação da JR no sul de Saitama, que aparece na primeira parte do capítulo 12. No encontro na estação surge o café Wataboku, popular na região.",
+      "es": "En la novela: Estación de JR en el sur de Saitama que aparece en la primera parte del capítulo 12. En el encuentro en la estación aparece el café Wataboku, muy apreciado en la región."
+    },
+    "chapter_numbers": [
+      12
+    ],
+    "chapter_links": [
+      {
+        "number": 12,
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668860469930"
+      }
+    ],
+    "sources": [
+      "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=259"
+    ],
+    "kind": "scene",
+    "map": "https://www.google.com/maps/search/?api=1&query=JR%20%E6%B5%A6%E5%92%8C%E9%A7%85%20%E5%9F%BC%E7%8E%89%E7%9C%8C%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82"
+  },
+  {
+    "id": "fukiage",
+    "name": {
+      "ja": "吹上駅（鴻巣市）",
+      "en": "Fukiage Station",
+      "ko": "후키아게역",
+      "pt": "Estação de Fukiage",
+      "es": "Estación de Fukiage"
+    },
+    "description": {
+      "ja": "【作中に登場】第13章後編で待ち合わせの場所となるJR高崎線の駅。作者にも、幼いころにこの地域でフライや焼きそばを楽しんだ思い出があります。",
+      "en": "In the story: This JR Takasaki Line station is a meeting point in the second half of Chapter 13. RINKO also remembers enjoying local fry pancakes and yakisoba noodles in the area as a child.",
+      "ko": "작품 속 장소: 제13장 후편의 약속 장소로 나오는 JR 다카사키선 역입니다. 작가도 어린 시절 이 지역에서 지역 음식인 후라이와 야키소바를 즐겼던 기억이 있습니다.",
+      "pt": "Na história: Esta estação da linha JR Takasaki é ponto de encontro na segunda parte do capítulo 13. RINKO também se lembra de comer, na infância, a panqueca local chamada furai e o macarrão yakisoba nesta região.",
+      "es": "En la novela: Esta estación de la línea JR Takasaki sirve de punto de encuentro en la segunda parte del capítulo 13. RINKO también recuerda comer de niño en esta zona tortitas locales llamadas furai y fideos yakisoba."
+    },
+    "chapter_numbers": [
+      13
+    ],
+    "chapter_links": [
+      {
+        "number": 13,
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668860817316"
+      }
+    ],
+    "sources": [
+      "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=1351"
+    ],
+    "kind": "scene",
+    "map": "https://www.google.com/maps/search/?api=1&query=JR%20%E5%90%B9%E4%B8%8A%E9%A7%85%20%E5%9F%BC%E7%8E%89%E7%9C%8C%E9%B4%BB%E5%B7%A3%E5%B8%82"
+  },
+  {
+    "id": "oinezuka",
+    "name": {
+      "ja": "生出塚遺跡（鴻巣市）",
+      "en": "Oinezuka haniwa kiln site (Kōnosu)",
+      "ko": "오이네즈카 하니와 가마 유적(고노스시)",
+      "pt": "Sítio dos fornos de haniwa de Oinezuka (Kōnosu)",
+      "es": "Yacimiento de hornos de haniwa de Oinezuka (Kōnosu)"
+    },
+    "description": {
+      "ja": "【作中に登場】第15章で取り上げる、古墳時代の埴輪を焼いた窯跡。人や馬、水鳥などをかたどった埴輪が出土し、一部は国の重要文化財に指定されています。実物を見たい方はクレアこうのすの歴史民俗資料コーナーの案内へ。",
+      "en": "In the story: Chapter 15 explores the kilns where haniwa clay figures were fired during the Kofun period. Finds include people, horses and water birds; some are designated Important Cultural Properties. See the historical and folklore displays at CREA Kōnosu for visitor information.",
+      "ko": "작품 속 장소: 제15장에 소개되는 고분 시대의 하니와를 구웠던 가마 유적입니다. 사람, 말, 물새 등의 모양을 본뜬 하니와가 출토되었고 일부는 국가 중요문화재로 지정되었습니다. 실물을 보려면 크레아 고노스의 역사민속자료 전시 안내를 참고하세요.",
+      "pt": "Na história: O capítulo 15 aborda os fornos em que se produziam figuras de argila haniwa no período Kofun. Foram encontradas representações de pessoas, cavalos e aves aquáticas; algumas são Bens Culturais Importantes. Para ver as peças, consulte a seção histórica e folclórica do CREA Kōnosu.",
+      "es": "En la novela: El capítulo 15 trata de los hornos en los que se cocían las figuras de arcilla haniwa durante el período Kofun. Se encontraron figuras de personas, caballos y aves acuáticas; algunas son Bienes Culturales Importantes. Para ver las piezas, consulte la sección histórica y folclórica del CREA Kōnosu."
+    },
+    "chapter_numbers": [
+      15
+    ],
+    "chapter_links": [
+      {
+        "number": 15,
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669007128614"
+      }
+    ],
+    "sources": [
+      "https://www.city.kounosu.saitama.jp/site/kids/1010.html",
+      "https://www.city.kounosu.saitama.jp/site/konosu-education/2366.html"
+    ],
+    "kind": "scene",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E7%94%9F%E5%87%BA%E5%A1%9A%E5%9F%B4%E8%BC%AA%E7%AA%AF%E8%B7%A1%20%E5%9F%BC%E7%8E%89%E7%9C%8C%E9%B4%BB%E5%B7%A3%E5%B8%82"
+  },
+  {
+    "id": "arakawa",
+    "name": {
+      "ja": "荒川・御成橋周辺（鴻巣市・吉見町）",
+      "en": "Arakawa River, near Onari Bridge (Kōnosu / Yoshimi)",
+      "ko": "아라카와강·오나리교 주변(고노스시·요시미마치)",
+      "pt": "Rio Arakawa, perto da ponte Onari (Kōnosu / Yoshimi)",
+      "es": "Río Arakawa, cerca del puente Onari (Kōnosu / Yoshimi)"
+    },
+    "description": {
+      "ja": "【作中に登場】第15章の舞台となる荒川。御成橋周辺では、普段の水面だけでなく河川敷を含む両堤防間の距離が2,537mあり、日本一の川幅とされています。視界いっぱいに広がる空と堤防が印象的な土地です。",
+      "en": "In the story: The Arakawa River provides the setting in Chapter 15. Near Onari Bridge the distance between the two levees, including the floodplain rather than just the ordinary water surface, is 2,537 metres—the widest river corridor in Japan. Open skies and sweeping levees define the landscape.",
+      "ko": "작품 속 장소: 제15장의 배경인 아라카와강입니다. 오나리교 주변에서는 평소 물이 흐르는 폭뿐 아니라 둔치를 포함한 양쪽 제방 간 거리가 2,537m로, 일본에서 가장 넓은 하천 폭으로 알려져 있습니다. 넓은 하늘과 제방이 인상적입니다.",
+      "pt": "Na história: O rio Arakawa é cenário do capítulo 15. Perto da ponte Onari, a distância entre os dois diques, incluindo a planície de inundação em vez de apenas a superfície usual da água, é de 2.537 metros, considerada a maior largura fluvial do Japão. O céu aberto e os diques marcam a paisagem.",
+      "es": "En la novela: El río Arakawa es escenario del capítulo 15. Cerca del puente Onari, la distancia entre los diques, contando la llanura de inundación y no solo la superficie habitual del agua, es de 2.537 metros: el corredor fluvial más ancho de Japón. El cielo abierto y los diques definen este paisaje."
+    },
+    "chapter_numbers": [
+      15
+    ],
+    "chapter_links": [
+      {
+        "number": 15,
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669007128614"
+      }
+    ],
+    "sources": [
+      "https://www.city.kounosu.saitama.jp/page/2976.html"
+    ],
+    "kind": "scene",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%BE%A1%E6%88%90%E6%A9%8B%20%E8%8D%92%E5%B7%9D%20%E5%9F%BC%E7%8E%89%E7%9C%8C%E9%B4%BB%E5%B7%A3%E5%B8%82"
+  },
+  {
+    "id": "yoshimi",
+    "name": {
+      "ja": "吉見総合運動公園（吉見町）",
+      "en": "Yoshimi General Sports Park",
+      "ko": "요시미 종합운동공원",
+      "pt": "Parque Esportivo de Yoshimi",
+      "es": "Parque Deportivo de Yoshimi"
+    },
+    "description": {
+      "ja": "【風景のモデル・作者の思い出】荒川の河川敷を活かした広大な公園。作者の麟虎は、かつてここで散歩を楽しみました。第15章の土手を思い描く際の参考にした、懐かしい風景です。物語の中で公園名が明示されているわけではありません。",
+      "en": "Landscape inspiration and the author's memories: This spacious park makes use of the Arakawa floodplain. RINKO used to enjoy walks here. Its familiar scenery helped shape the levee imagined in Chapter 15; the park itself is not named in the story.",
+      "ko": "풍경의 모델·작가의 추억: 아라카와강의 둔치를 활용한 넓은 공원입니다. 작가 린코가 예전에 산책을 즐겼던 곳으로, 제15장의 제방 풍경을 떠올리는 데 참고했습니다. 작품에 공원 이름이 직접 나오는 것은 아닙니다.",
+      "pt": "Inspiração paisagística e memória do autor: Este amplo parque aproveita a planície do Arakawa. RINKO gostava de caminhar por aqui. A paisagem familiar inspirou o dique imaginado no capítulo 15; o parque não é citado pelo nome na história.",
+      "es": "Inspiración paisajística y recuerdo del autor: Este amplio parque aprovecha la llanura del Arakawa. A RINKO le gustaba pasear por aquí. Su paisaje familiar inspiró el dique del capítulo 15; el parque no se menciona por su nombre en la novela."
+    },
+    "chapter_numbers": [
+      15
+    ],
+    "chapter_links": [
+      {
+        "number": 15,
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669007128614"
+      }
+    ],
+    "sources": [
+      "https://www.parks.or.jp/yoshimi/guide/008/008637.html"
+    ],
+    "kind": "model",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%90%89%E8%A6%8B%E7%B7%8F%E5%90%88%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92%20%E5%9F%BC%E7%8E%89%E7%9C%8C%E5%90%89%E8%A6%8B%E7%94%BA"
+  },
+  {
+    "id": "kazo-pool",
+    "name": {
+      "ja": "加須の屋外プール（作中の舞台）",
+      "en": "An outdoor swimming pool in Kazo (fictional setting)",
+      "ko": "가조의 야외 수영장(작품 속 배경)",
+      "pt": "Piscina ao ar livre em Kazo (cenário da ficção)",
+      "es": "Piscina al aire libre en Kazo (escenario de ficción)"
+    },
+    "description": {
+      "ja": "【作中に登場】第20章後編に登場する、加須の大きな屋外プール。実在のどの施設をモデルにしたかは未確認のため、施設名・地図は掲載していません。",
+      "en": "In the story: A large outdoor swimming pool in Kazo appears in the second half of Chapter 20. The specific real-life inspiration has not been confirmed, so no facility name or map pin is provided.",
+      "ko": "작품 속 장소: 제20장 후편에 등장하는 가조의 대형 야외 수영장입니다. 실제 어느 시설을 모델로 했는지 확인되지 않아 시설명과 지도는 표시하지 않습니다.",
+      "pt": "Na história: Uma grande piscina ao ar livre em Kazo aparece na segunda parte do capítulo 20. O local real que serviu de inspiração não foi confirmado, por isso não indicamos nome nem localização no mapa.",
+      "es": "En la novela: Una gran piscina al aire libre de Kazo aparece en la segunda parte del capítulo 20. Aún no se ha confirmado qué instalación real sirvió de inspiración, por lo que no se indica ningún nombre ni ubicación en el mapa."
+    },
+    "chapter_numbers": [
+      20
+    ],
+    "chapter_links": [
+      {
+        "number": 20,
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669008005369"
+      }
+    ],
+    "sources": [],
+    "kind": "scene"
+  },
+  {
+    "id": "kawagoe",
+    "name": {
+      "ja": "川越の蔵造りの町並み・川越まつり（川越市）",
+      "en": "Kawagoe's historic streets and festival",
+      "ko": "가와고에의 전통 거리와 가와고에 축제",
+      "pt": "Ruas históricas e Festival de Kawagoe",
+      "es": "Casco histórico y Festival de Kawagoe"
+    },
+    "description": {
+      "ja": "【作中に登場・作者の思い出】第21章で描く秋の川越まつり。伝統的な蔵造りの町を華やかな山車がゆく祭りです。作者にとっても、何度も訪れた懐かしい街。物語と実際の町の雰囲気を重ねてみてください。",
+      "en": "In the story and the author's memories: Chapter 21 features the autumn Kawagoe Festival, when ornate floats parade through streets lined with traditional storehouse-style buildings. RINKO has visited this beloved town many times. Discover the atmosphere that links the real town to the fictional scenes.",
+      "ko": "작품 속 장소·작가의 추억: 제21장에서 그려지는 가을의 가와고에 축제입니다. 전통적인 창고 양식 건물이 늘어선 거리로 화려한 축제 수레가 지나다닙니다. 작가가 여러 번 방문했던 그리운 도시이기도 합니다. 작품과 실제 거리의 분위기를 겹쳐 보세요.",
+      "pt": "Na história e nas memórias do autor: O capítulo 21 retrata o Festival de Kawagoe no outono, com carros alegóricos ornamentados pelas ruas de edifícios tradicionais. RINKO visitou muitas vezes esta cidade querida. Descubra a atmosfera que liga a cidade real às cenas da ficção.",
+      "es": "En la novela y en los recuerdos del autor: El capítulo 21 retrata el festival otoñal de Kawagoe, cuando carrozas ornamentadas recorren calles de edificios tradicionales. RINKO ha visitado numerosas veces esta ciudad tan querida. Descubra el ambiente que une la ciudad real con la ficción."
+    },
+    "chapter_numbers": [
+      21
+    ],
+    "chapter_links": [
+      {
+        "number": 21,
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669008138504"
+      }
+    ],
+    "sources": [
+      "https://www.kawagoematsuri.jp/about/about_history.html"
+    ],
+    "kind": "scene",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%B7%9D%E8%B6%8A%E4%B8%80%E7%95%AA%E8%A1%97%E5%95%86%E5%BA%97%E8%A1%97%20%E8%94%B5%E9%80%A0%E3%82%8A%E3%81%AE%E7%94%BA%E4%B8%A6%E3%81%BF%20%E5%9F%BC%E7%8E%89%E7%9C%8C%E5%B7%9D%E8%B6%8A%E5%B8%82"
+  },
+  {
+    "id": "kamiya",
+    "name": {
+      "ja": "上谷総合公園（鴻巣市）",
+      "en": "Kamiya General Park (Kōnosu)",
+      "ko": "가미야 종합공원(고노스시)",
+      "pt": "Parque Geral de Kamiya (Kōnosu)",
+      "es": "Parque General de Kamiya (Kōnosu)"
+    },
+    "description": {
+      "ja": "【作者の思い出・地域紹介】かつての鴻巣市民プールがあった場所の一角は、現在の上谷総合公園スケートパークになっています。時代とともに姿を変える地域の風景です。作中のプールとは別の場所です。",
+      "en": "Author's memories and regional context: Part of the former Kōnosu municipal swimming pool site is now the skatepark in Kamiya General Park. This is a local landscape that has changed over time. It is not the pool depicted in the novel.",
+      "ko": "작가의 추억·지역 소개: 옛 고노스 시민 수영장 부지의 일부에는 현재 가미야 종합공원 스케이트 파크가 들어서 있습니다. 세월과 함께 모습을 바꾼 지역 풍경입니다. 작품 속 수영장과는 다른 곳입니다.",
+      "pt": "Memórias do autor e contexto local: Parte do terreno da antiga piscina municipal de Kōnosu abriga hoje a pista de skate do Parque Geral de Kamiya. É uma paisagem local que mudou com o tempo, distinta da piscina retratada na ficção.",
+      "es": "Recuerdos del autor y contexto local: Parte del terreno de la antigua piscina municipal de Kōnosu alberga hoy la pista de patinaje del Parque General de Kamiya. Es un paisaje que ha cambiado con el tiempo y no es la piscina que aparece en la novela."
+    },
+    "chapter_numbers": [],
+    "chapter_links": [],
+    "sources": [
+      "https://www.city.kounosu.saitama.jp/site/konosu-education/2199.html"
+    ],
+    "kind": "memory",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8A%E8%B0%B7%E7%B7%8F%E5%90%88%E5%85%AC%E5%9C%92%20%E5%9F%BC%E7%8E%89%E7%9C%8C%E9%B4%BB%E5%B7%A3%E5%B8%82"
+  }
+]

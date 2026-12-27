@@ -12,6 +12,7 @@ from pathlib import Path
 from news_archive import generate_news, update_sitemap
 from popular_tracks import load_popular_tracks, render_popular_tracks
 from track_stories import generate_track_stories
+from zero_class_world import generate_zero_class
 
 BASE = "https://lyntra-b.github.io/dj-lyntra/"
 ACCOUNTS = {"DJ": "dj_lyntra", "RIN": "joyous_quince503"}
@@ -68,7 +69,7 @@ def build():
     entries = {key: latest(account) for key, account in ACCOUNTS.items()}
     out.mkdir()
     for p in root.iterdir():
-        if p.is_file() and not p.is_symlink() and p.suffix.lower() in EXTENSIONS and not p.name.startswith(".") and p.name not in {"profile-news.json", "popular-tracks.json", "track-stories.json"}:
+        if p.is_file() and not p.is_symlink() and p.suffix.lower() in EXTENSIONS and not p.name.startswith(".") and p.name not in {"profile-news.json", "popular-tracks.json", "track-stories.json", "zero-class-chapters.json", "zero-class-foods.json", "zero-class-places.json"}:
             shutil.copy2(p, out / p.name)
     for dirname in ("assets", "jackets"):
         for p in (root / dirname).rglob("*"):
@@ -88,6 +89,7 @@ def build():
         p.write_text(page, encoding="utf-8")
     news_locations = generate_news(root / "profile-news.json", out)
     story_locations = generate_track_stories(root / "track-stories.json", root, out)
+    world_locations = generate_zero_class(root, out)
     for filename in ("sitemap.xml", "robots.txt"):
         data = (root / filename).read_text(encoding="utf-8")
         data = re.sub(r"\A---\s*\n.*?\n---\s*\n", "", data, count=1, flags=re.S)
@@ -95,7 +97,7 @@ def build():
         if "{{" in data or "{%" in data:
             raise ValueError("Unrendered template: " + filename)
         if filename == "sitemap.xml":
-            data = update_sitemap(data, BASE, {**news_locations, **story_locations})
+            data = update_sitemap(data, BASE, {**news_locations, **story_locations, **world_locations})
             doc = ET.fromstring(data)
             for node in doc.findall("{http://www.sitemaps.org/schemas/sitemap/0.9}url/{http://www.sitemaps.org/schemas/sitemap/0.9}loc"):
                 if not node.text or not node.text.startswith(BASE):
