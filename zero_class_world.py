@@ -20,27 +20,27 @@ UI = {
     chapters_desc="公開済み各章の見どころを、結末や謎の答えを明かさずに紹介します。興味を持った章からカクヨムの本文へ。",
     foods_desc="物語の舞台、埼玉で親しまれてきた味と、作者・麟虎の食の思い出。料理の紹介と実際の体験をお届けします。",
     places_desc="埼玉を舞台にしたZERO CLASSの世界を、実在する土地や景色とともにたどります。現実の場所と物語の設定は区別して紹介します。",
-    author="作者のホームページ", read="カクヨムで読む", start="第0章から読む", published="公開済みの章", upcoming="これから公開する章", future="公開後に紹介を追加予定", chapter="第{}章", readpart="本文を読む", first="前編を読む", second="後編を読む", jp="小説の本文・PV・漫画は日本語です。他言語の読者はブラウザの翻訳機能を利用できます。", skip="本文へ移動", language="言語を選択", media="映像と漫画", trailer="作品PVを見る", trailer_note="PVの制作ノート", manga="漫画の試作", artwork="AI制作のイメージイラスト", memory="作者の食の記憶", shop="お店・地域", map="Google マップで場所を見る", source="参考情報", source_link="参照先", related="関連する公開済みの章", top="ページの先頭に戻る", fiction="近未来学園SF・サイバーサスペンス", more="物語をさらに楽しむ"),
+    author="作者のホームページ", read="カクヨムで読む", start="第0章から読む", published="公開済みの章", upcoming="これから公開する章", future="公開後に紹介を追加予定", chapter="第{}章", readpart="本文を読む", first="前編を読む", second="後編を読む", jp="小説の本文は日本語です。本文はブラウザの翻訳機能で読むこともできます。PV・漫画内の文字は自動翻訳されない場合があります。", skip="本文へ移動", language="言語を選択", media="映像と漫画", trailer="作品PVを見る", trailer_note="PVの制作ノート", manga="漫画の試作", artwork="AI制作のイメージイラスト", memory="作者の食の記憶", shop="お店・地域", map="Google マップで場所を見る", source="参考情報", source_link="参照先", related="関連する公開済みの章", top="ページの先頭に戻る", fiction="近未来学園SF・サイバーサスペンス", more="物語をさらに楽しむ"),
  "en": dict(world="The world of ZERO CLASS",chapters="Chapter guide",foods="Flavours and memories of Saitama",places="Explore the setting in Saitama",
     chapters_desc="Discover the highlights of released chapters without revealing their endings or the answers to their mysteries. Follow the links to the full Japanese novel on Kakuyomu.",
     foods_desc="Explore the familiar flavours of Saitama, the novel's setting, through food illustrations and author RINKO's own memories.",
     places_desc="Explore the world of ZERO CLASS through the real landscapes and places of Saitama. The fictional setting is distinguished from real locations.",
-    author="Author's homepage",read="Read on Kakuyomu",start="Read from Chapter 0",published="Released chapters",upcoming="Upcoming chapters",future="Guides will be added after release",chapter="Chapter {}",readpart="Read chapter",first="Read Part 1",second="Read Part 2",jp="The novel, trailer and manga are in Japanese. Readers can use their browser's translation feature for the novel.",skip="Skip to content",language="Select language",media="Trailer and manga",trailer="Watch the trailer",trailer_note="Behind the trailer",manga="Manga preview",artwork="AI-generated illustration",memory="The author's food memories",shop="Shop or area",map="View location on Google Maps",source="References",source_link="Reference",related="Related released chapters",top="Back to top",fiction="Near-future school SF / Cyber suspense",more="Explore further"),
+    author="Author's homepage",read="Read on Kakuyomu",start="Read from Chapter 0",published="Released chapters",upcoming="Upcoming chapters",future="Guides will be added after release",chapter="Chapter {}",readpart="Read chapter",first="Read Part 1",second="Read Part 2",jp="The novel is in Japanese. Browser translation may help with the text, but may not translate words in the trailer or manga images.",skip="Skip to content",language="Select language",media="Trailer and manga",trailer="Watch the trailer",trailer_note="Behind the trailer",manga="Manga preview",artwork="AI-generated illustration",memory="The author's food memories",shop="Shop or area",map="View location on Google Maps",source="References",source_link="Reference",related="Related released chapters",top="Back to top",fiction="Near-future school SF / Cyber suspense",more="Explore further"),
  "ko": dict(world="ZERO CLASS의 세계",chapters="챕터 가이드",foods="사이타마의 맛과 추억",places="사이타마의 무대를 걷다",
     chapters_desc="공개된 각 장의 볼거리를 결말이나 비밀을 밝히지 않고 소개합니다. 관심 있는 장의 본문은 가쿠요무에서 읽을 수 있습니다.",
     foods_desc="작품의 무대인 사이타마에서 사랑받아 온 음식과 작가 린코의 추억을 소개합니다.",
     places_desc="실제 사이타마의 장소와 풍경을 통해 ZERO CLASS의 세계를 둘러봅니다. 현실의 장소와 소설의 설정을 구분해 소개합니다.",
-    author="작가 홈페이지",read="가쿠요무에서 읽기",start="제0장부터 읽기",published="공개된 장",upcoming="공개 예정인 장",future="공개 후 소개가 추가됩니다",chapter="제{}장",readpart="본문 읽기",first="전편 읽기",second="후편 읽기",jp="소설 본문과 PV, 만화는 일본어입니다. 소설은 브라우저 번역 기능을 활용할 수 있습니다.",skip="본문으로 이동",language="언어 선택",media="영상과 만화",trailer="PV 보기",trailer_note="PV 제작 노트",manga="만화 미리보기",artwork="AI 제작 이미지",memory="작가의 음식 추억",shop="가게 및 지역",map="Google 지도에서 보기",source="참고 자료",source_link="참고 링크",related="관련 공개 장",top="맨 위로",fiction="근미래 학원 SF · 사이버 서스펜스",more="더 알아보기"),
+    author="작가 홈페이지",read="가쿠요무에서 읽기",start="제0장부터 읽기",published="공개된 장",upcoming="공개 예정인 장",future="공개 후 소개가 추가됩니다",chapter="제{}장",readpart="본문 읽기",first="전편 읽기",second="후편 읽기",jp="소설 본문은 일본어입니다. 브라우저 번역 기능으로 본문을 읽을 수 있지만 PV나 만화 이미지 속 글자는 자동 번역되지 않을 수 있습니다.",skip="본문으로 이동",language="언어 선택",media="영상과 만화",trailer="PV 보기",trailer_note="PV 제작 노트",manga="만화 미리보기",artwork="AI 제작 이미지",memory="작가의 음식 추억",shop="가게 및 지역",map="Google 지도에서 보기",source="참고 자료",source_link="참고 링크",related="관련 공개 장",top="맨 위로",fiction="근미래 학원 SF · 사이버 서스펜스",more="더 알아보기"),
  "pt": dict(world="O mundo de ZERO CLASS",chapters="Guia dos capítulos",foods="Sabores e memórias de Saitama",places="Conheça os cenários de Saitama",
     chapters_desc="Conheça os capítulos publicados sem revelar seus desfechos nem as respostas aos mistérios. Leia o romance completo em japonês no Kakuyomu.",
     foods_desc="Conheça os sabores de Saitama, cenário do romance, com ilustrações de pratos e memórias do autor RINKO.",
     places_desc="Explore o universo de ZERO CLASS por meio dos lugares e paisagens reais de Saitama. Os cenários fictícios são diferenciados dos locais reais.",
-    author="Página do autor",read="Leia no Kakuyomu",start="Leia desde o capítulo 0",published="Capítulos publicados",upcoming="Próximos capítulos",future="Guias serão adicionados após a publicação",chapter="Capítulo {}",readpart="Ler capítulo",first="Ler parte 1",second="Ler parte 2",jp="O romance, o vídeo e o mangá estão em japonês. Para ler o romance, utilize a tradução do navegador.",skip="Ir ao conteúdo",language="Selecione o idioma",media="Vídeo e mangá",trailer="Assistir ao trailer",trailer_note="Bastidores do trailer",manga="Prévia do mangá",artwork="Ilustração gerada por IA",memory="Memórias gastronômicas do autor",shop="Loja ou região",map="Ver no Google Maps",source="Referências",source_link="Referência",related="Capítulos publicados relacionados",top="Voltar ao topo",fiction="Ficção científica escolar de futuro próximo / Suspense cibernético",more="Explore mais"),
+    author="Página do autor",read="Leia no Kakuyomu",start="Leia desde o capítulo 0",published="Capítulos publicados",upcoming="Próximos capítulos",future="Guias serão adicionados após a publicação",chapter="Capítulo {}",readpart="Ler capítulo",first="Ler parte 1",second="Ler parte 2",jp="O romance está em japonês. A tradução do navegador pode ajudar com o texto, mas talvez não traduza palavras no vídeo ou nas imagens do mangá.",skip="Ir ao conteúdo",language="Selecione o idioma",media="Vídeo e mangá",trailer="Assistir ao trailer",trailer_note="Bastidores do trailer",manga="Prévia do mangá",artwork="Ilustração gerada por IA",memory="Memórias gastronômicas do autor",shop="Loja ou região",map="Ver no Google Maps",source="Referências",source_link="Referência",related="Capítulos publicados relacionados",top="Voltar ao topo",fiction="Ficção científica escolar de futuro próximo / Suspense cibernético",more="Explore mais"),
  "es": dict(world="El mundo de ZERO CLASS",chapters="Guía de capítulos",foods="Sabores y recuerdos de Saitama",places="Explora los escenarios de Saitama",
     chapters_desc="Descubre los capítulos publicados sin revelar sus desenlaces ni las respuestas a los misterios. Lee la novela íntegra en japonés en Kakuyomu.",
     foods_desc="Conoce los sabores de Saitama, el escenario de la novela, a través de ilustraciones y recuerdos del autor RINKO.",
     places_desc="Explora el mundo de ZERO CLASS a través de lugares y paisajes reales de Saitama. Diferenciamos los escenarios ficticios de los lugares reales.",
-    author="Página del autor",read="Leer en Kakuyomu",start="Leer desde el capítulo 0",published="Capítulos publicados",upcoming="Próximos capítulos",future="Las guías se añadirán tras la publicación",chapter="Capítulo {}",readpart="Leer capítulo",first="Leer parte 1",second="Leer parte 2",jp="La novela, el vídeo y el manga están en japonés. Para leer la novela, puedes utilizar la traducción del navegador.",skip="Saltar al contenido",language="Elegir idioma",media="Vídeo y manga",trailer="Ver el tráiler",trailer_note="Detrás del tráiler",manga="Avance del manga",artwork="Ilustración generada por IA",memory="Recuerdos gastronómicos del autor",shop="Tienda o región",map="Ver ubicación en Google Maps",source="Referencias",source_link="Referencia",related="Capítulos publicados relacionados",top="Volver al inicio",fiction="Ciencia ficción escolar de futuro próximo / Suspense cibernético",more="Explora más"),
+    author="Página del autor",read="Leer en Kakuyomu",start="Leer desde el capítulo 0",published="Capítulos publicados",upcoming="Próximos capítulos",future="Las guías se añadirán tras la publicación",chapter="Capítulo {}",readpart="Leer capítulo",first="Leer parte 1",second="Leer parte 2",jp="La novela está en japonés. La traducción del navegador puede ayudar con el texto, pero quizá no traduzca las palabras del vídeo o de las imágenes del manga.",skip="Saltar al contenido",language="Elegir idioma",media="Vídeo y manga",trailer="Ver el tráiler",trailer_note="Detrás del tráiler",manga="Avance del manga",artwork="Ilustración generada por IA",memory="Recuerdos gastronómicos del autor",shop="Tienda o región",map="Ver ubicación en Google Maps",source="Referencias",source_link="Referencia",related="Capítulos publicados relacionados",top="Volver al inicio",fiction="Ciencia ficción escolar de futuro próximo / Suspense cibernético",more="Explora más"),
 }
 
 def e(value):
@@ -178,7 +178,30 @@ def chapter_range(lang, first, last):
     }
     return ranges[lang]
 
-def chapters(root,rows,lang):
+RELATED_LABELS={
+ "ja":{"foods":"関連する食文化","places":"関連する舞台・着想","model":"（モデル）","mention":"（作中で言及）"},
+ "en":{"foods":"Related food culture","places":"Related places and inspiration","model":" (model)","mention":" (mentioned)"},
+ "ko":{"foods":"관련 음식 문화","places":"관련 장소와 영감","model":" (모델)","mention":" (작품 속 언급)"},
+ "pt":{"foods":"Cultura gastronômica relacionada","places":"Locais e inspirações relacionados","model":" (modelo)","mention":" (mencionado)"},
+ "es":{"foods":"Cultura gastronómica relacionada","places":"Lugares e inspiraciones relacionados","model":" (modelo)","mention":" (mencionado)"},
+}
+def chapter_related(number,lang,data):
+    labels=RELATED_LABELS[lang]
+    blocks=[]
+    for theme in ("foods","places"):
+        links=[]
+        for item in data.get(theme,[]):
+            nums=list(item.get("chapter_numbers",[]))
+            if item.get("chapter"): nums.append(item["chapter"]["number"])
+            if number not in nums or item.get("kind")=="memory":continue
+            title=tr(item,"name",lang)+labels.get(item.get("kind",""),"")
+            href=path(theme,lang)+"#"+item["id"]
+            links.append(f'<li>{anchor(href,title)}</li>')
+        if links:
+            blocks.append(f'<div class="chapter-related-group"><strong>{e(labels[theme])}</strong><ul>{"".join(links)}</ul></div>')
+    return '<aside class="chapter-related">'+"".join(blocks)+'</aside>' if blocks else ''
+
+def chapters(root,rows,lang,data=None):
     u=UI[lang]
     rows=sorted(rows,key=lambda r:r["number"])
     released={r["number"] for r in rows}
@@ -194,7 +217,8 @@ def chapters(root,rows,lang):
             actions.append(anchor(read_link(l["url"]),label+" ↗",aria_label=u["chapter"].format(n)+" "+title+" "+label))
         actions="".join(actions)
         picture=figure(root,row,lang,f"assets/zero-class/chapter-{n:02d}.webp",title)
-        card=f'<article class="chapter-card{" has-image" if picture else ""}" id="chapter-{n}">{picture}<div class="chapter-copy"><p class="number">{e(u["chapter"].format(n))}</p><h4>{e(title)}</h4><p>{e(desc)}</p><div class="episode-links">{actions}</div></div></article>'
+        related=chapter_related(n,lang,data or {})
+        card=f'<article class="chapter-card{" has-image" if picture else ""}" id="chapter-{n}">{picture}<div class="chapter-copy"><p class="number">{e(u["chapter"].format(n))}</p><h4>{e(title)}</h4><p>{e(desc)}</p><div class="episode-links">{actions}</div>{related}</div></article>'
         groups.setdefault(n//10,[]).append((n,card))
     nums=''.join(f'<li>{e(u["chapter"].format(n))}</li>' for n in range(41) if n not in released)
     nav=[]; lists=[]
@@ -285,7 +309,7 @@ def generate_zero_class(root,out):
     locations={}
     for theme in STEMS:
         for lang in LANG:
-            body=chapters(root,data[theme],lang) if theme=="chapters" else cards(root,data[theme],lang,theme,published)
+            body=chapters(root,data[theme],lang,data) if theme=="chapters" else cards(root,data[theme],lang,theme,published)
             filename=path(theme,lang)
             (out/filename).write_text(page(root,theme,lang,body),encoding="utf-8")
             locations[filename]=None
