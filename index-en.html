@@ -50,7 +50,10 @@
 <link rel="stylesheet" href="music-story.css"/>
 <noscript><style>.reel .rail-tools{display:none!important}.reel.ready:not(.expanded) .rail-window{overflow:visible}.reel.ready:not(.expanded) .rail{grid-auto-flow:row;grid-template-columns:repeat(var(--count),minmax(0,1fr));grid-auto-columns:auto}</style></noscript>
 <style> .skip-link{position:fixed;top:.5rem;left:.5rem;z-index:10000;transform:translateY(-160%);padding:.75rem 1rem;background:#fff;color:#111;border:2px solid #111;border-radius:.25rem}.skip-link:focus{transform:translateY(0)}</style>
-</head>
+<style>#music .ignis-story-entry{flex:0 0 100%;margin:0;padding:10px 0 2px}
+#music .ignis-story-entry a{box-sizing:border-box;position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 11px;font-size:clamp(13px,2vw,15px);font-weight:500;line-height:1.25;letter-spacing:.02em;color:#ded9e1;text-decoration:none}
+#music .ignis-story-entry a::after{content:"";position:absolute;inset:7px 0;border:1px solid #4b4040;border-left-color:#9c664a;border-radius:3px;pointer-events:none}
+#music .ignis-story-entry a:is(:hover,:focus-visible){color:#fff;text-decoration:underline;text-underline-offset:3px}</style></head>
 <body id="top">
 <svg hidden="" xmlns="http://www.w3.org/2000/svg"><defs>
 <symbol id="out" viewbox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"></path></symbol>
@@ -68,10 +71,7 @@
 <main id="main-content" tabindex="-1">
 <section aria-label="DJ LYNTRA" class="hero">
 <h1><span class="visually-hidden">DJ LYNTRA official site — music from Japan</span><picture><source media="(max-width:650px)" type="image/webp" srcset="assets/dj-fast-720.webp 720w, assets/dj-fast-1080.webp 1080w, assets/dj-fast-1440.webp 1440w" sizes="100vw"/><source media="(max-width:650px)" srcset="assets/dj.jpg"/><source type="image/webp" srcset="assets/city-fast-960.webp 960w, assets/city-fast-1440.webp 1440w, assets/city-fast-1774.webp 1774w" sizes="100vw"/><img alt="" fetchpriority="high" src="assets/city.jpg"/></picture></h1>
-<div class="call"><p>Sound for the world.</p><div class="buttons">
-<a class="btn" href="https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668356849496"><svg><use href="#book"></use></svg>Read the novel (Japanese)</a>
-<a class="btn" href="https://note.com/dj_lyntra"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14 3H4v18h16V9zM14 3v6h6M8 12h8M8 16h6"></path></svg>DJ LYNTRA official note</a>
-<a class="btn" href="https://note.com/joyous_quince503"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14 3H4v18h16V9zM14 3v6h6M8 12h8M8 16h6"></path></svg>RINKO’s note</a></div></div>
+<div class="call"><p>Sound for the world.</p></div>
 </section>
 <section class="wrap block" id="music">
 <div class="heading"><h2>Music<span class="visually-hidden">　DJ LYNTRA songs and albums</span></h2><a class="textlink" href="https://www.tunecore.co.jp/artists?id=1003748">Explore all releases on TuneCore<svg><use href="#out"></use></svg></a></div>
@@ -159,7 +159,7 @@
 <h3><a href="https://www.tunecore.co.jp/artists?id=1003748">ふわふわダンス（フランス版）</a></h3>
 <a aria-label="ふわふわダンス（フランス版）　Explore all releases" class="listen" href="https://www.tunecore.co.jp/artists?id=1003748">Explore all releases <svg aria-hidden="true"><use href="#out"></use></svg></a></article>
 </div></div></div>
-<div class="music-path"><a class="textlink" href="music-en.html">Browse music by genre or title <svg><use href="#out"></use></svg></a>
+<div class="music-path"><p class="ignis-story-entry"><a href="ignis-en.html" hreflang="en">MONTAGEM IGNIS</a></p><a class="textlink" href="music-en.html">Browse music by genre or title <svg><use href="#out"></use></svg></a>
 <div hidden="" id="preview-tools"><button id="choose" type="button">Add a cover to preview</button><input accept="image/png,image/jpeg,image/webp,image/avif" hidden="" id="preview-files" multiple="" type="file"/><span id="preview-result" role="status"></span></div></div>
 <div class="platforms">
 <a href="https://open.spotify.com/artist/58doKgJcMmVCsstX6MuhrQ">Spotify <svg><use href="#out"></use></svg></a>
@@ -192,12 +192,85 @@
 </div></section>
 <a class="note" href="https://note.com/dj_lyntra/n/n23ab18d1b891"><b>Official note</b><span>An accordion night in “TUM TUM LATINA” (Japanese)</span><svg><use href="#out"></use></svg></a>
 </section>
+<section class="wrap block music-story" id="music-story" aria-labelledby="music-story-title">
+  <div class="music-story-hero">
+    <div>
+    <p class="music-story-kicker" lang="en">THE MUSIC OF DJ LYNTRA</p>
+    <h2 id="music-story-title">The music of DJ LYNTRA</h2>
+      <p class="music-story-hero-sub">Our sound may change, but we want to share Japanese culture with the world.</p>
+    </div>
+    <div class="music-story-pair" aria-label="Early and current representative tracks">
+      <a href="https://linkco.re/EtM4N0gY?lang=ja" aria-label="Listen to this track"><img src="djlyntra-music-guide-anime.webp" width="400" height="400" alt="" loading="lazy" decoding="async"><span>Love Lollipop Candy ↗</span></a>
+      <a href="https://www.youtube.com/watch?v=eWt_8T6yVXM" aria-label="Listen to this track"><img src="djlyntra-music-guide-funk.webp" width="400" height="400" alt="" loading="lazy" decoding="async"><span>MONTAGEM IGNIS ↗</span></a>
+    </div>
+  </div>
+  <div class="music-story-header">
+    <p>We began with J-pop, wanting to share the appeal of Japanese anime culture through music. When the language changes, the voice and rhythm of the same song change too. We made music in several languages so listeners could discover those differences.</p>
+    <p>Before focusing on Brazilian funk, we explored many directions, sometimes feeling that we had lost our way. Brazilian funk has momentum today, but trends may change. We still pay attention to which songs people listen to and which sounds they use in videos.</p>
+    <p>Early covers featured cute anime-style girls. Some recent tracks feature girls dressed in darker Japanese fashion. The sound and look have evolved, but our wish to share Japanese culture through music and images has not changed.</p>
+    <p>As the distribution environment changed, we have paused new releases in this series for now. We still hope to share more Japanese anime pop with those who enjoy it. Here are our beginnings and the music that grew from them.</p>
+  </div>
+  <ul class="music-story-jumps" aria-label="Music guide contents">
+    <li><a href="#story-anime">Multilingual anime pop</a></li>
+    <li><a href="#story-satire">Songs about society</a></li>
+    <li><a href="#story-funk">Brazilian funk and phonk</a></li>
+    <li><a href="#story-rock">Eurobeat and rock</a></li>
+  </ul>
+  <div class="music-story-grid">
+    <article class="music-story-card" id="story-anime">
+      <p class="music-story-kicker">01 / ANIME POP</p>
+      <h3>Anime pop in many languages</h3>
+      <a class="music-story-cover" href="https://linkco.re/EtM4N0gY?lang=ja"><img src="djlyntra-music-guide-anime.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><span><strong class="music-story-cover-title">Love Lollipop Candy</strong><span class="music-story-cover-action">Listen to this track ↗</span></span></a>
+      <p>Love Lollipop Candy depicts the sweetness and excitement of first love. From the beginning, we planned versions in several languages, hoping that people who speak different languages would discover Japanese anime-inspired music.</p>
+      <p>Around then, people started making TikTok videos with our tracks. Seeing women use our songs encouraged us to explore that direction further. As we released more music, more people used it.</p>
+      <ul aria-label="Listen to this track">
+        <li><a href="https://linkco.re/EtM4N0gY?lang=ja">Listen to the Japanese version</a></li>
+        <li><a href="https://www.tunecore.co.jp/artists?id=1003748">Explore DJ LYNTRA releases</a></li>
+      </ul>
+    </article>
+    <article class="music-story-card" id="story-satire">
+      <p class="music-story-kicker">02 / SOCIAL SATIRE</p>
+      <h3>Turning news into dance music</h3>
+      <a class="music-story-cover" href="https://linkco.re/gfPgcSqZ?lang=ja"><img src="djlyntra-music-guide-satire.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><span><strong class="music-story-cover-title">Price Goes Up, Beat Goes Down</strong><span class="music-story-cover-action">Listen to this track ↗</span></span></a>
+      <p>Prices go up, but the beat drops. Price Goes Up, Beat Goes Down turns the experience of rising prices into a dance track with a playful title. Tax Cut Hooray expresses the joy of hearing the news in energetic pop rock.</p>
+      <ul aria-label="Listen to this track">
+        <li><a href="https://linkco.re/gfPgcSqZ?lang=ja">Price Goes Up, Beat Goes Down</a></li>
+        <li><a href="https://linkco.re/3uFgEYS8/songs/4113996/lyrics?lang=ja">Tax Cut Hooray</a></li>
+      </ul>
+    </article>
+    <article class="music-story-card" id="story-funk">
+      <p class="music-story-kicker">03 / BRAZILIAN FUNK &amp; PHONK</p>
+      <h3>Changing the scenery through voices and bass</h3>
+      <a class="music-story-cover" href="https://www.youtube.com/watch?v=eWt_8T6yVXM"><img src="djlyntra-music-guide-funk.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><span><strong class="music-story-cover-title">MONTAGEM IGNIS</strong><span class="music-story-cover-action">Listen to this track ↗</span></span></a>
+      <p>MONTAGEM IGNIS moves from operatic voices to heavy bass. In SOBE!, short Portuguese calls drive the beat. MONTAGEM AME, MONTAGEM IBUKI and SORA evoke scenes that could come from Japanese animation, letting the dance beat bring a landscape to mind.</p>
+      <p>We created Japanese, Brazilian and Indonesian versions of AME. Although our music evolved from anime pop into funk, our original wish to share Japanese scenery in many languages remains. The tracks and the AME language versions can be heard together in Rain &amp; Neon.</p>
+      <ul aria-label="Listen to this track">
+        <li><a href="https://music.amazon.com/tracks/B0HS1F246H">IGNIS original version</a></li>
+        <li><a href="https://www.youtube.com/watch?v=1gGwiGsUNsg">IGNIS Slowed</a></li>
+        <li><a href="https://linkco.re/uBFRS6Hs?lang=en">SOBE!</a></li>
+        <li><a href="https://linkco.re/7NYH5ZP6?lang=ja">AME Japanese version</a></li>
+        <li><a href="https://www.youtube.com/playlist?list=PLISEvAPirS3k">Listen to AME, IBUKI and SORA</a></li>
+      </ul>
+    </article>
+    <article class="music-story-card" id="story-rock">
+      <p class="music-story-kicker">04 / EUROBEAT &amp; ROCK</p>
+      <h3>The same theme, a different sound</h3>
+      <a class="music-story-cover" href="https://linkco.re/X6pFe3Vs?lang=ja"><img src="djlyntra-music-guide-rock.webp" width="400" height="400" loading="lazy" decoding="async" alt=""><span><strong class="music-story-cover-title">Just the Way You Are Tonight</strong><span class="music-story-cover-action">Listen to this track ↗</span></span></a>
+      <p>AS YOU ARE TRILOGY explores “you are fine as you are” through different genres. Chapter 1 uses warm Latin rock and Chapter 2 energetic eurobeat. The same message can reach people differently through a different sound.</p>
+      <ul aria-label="Listen to this track">
+        <li><a href="https://linkco.re/QpV4tmPz?lang=ja">AS YOU ARE TRILOGY</a></li>
+        <li><a href="https://linkco.re/X6pFe3Vs?lang=ja">Just the Way You Are Tonight</a></li>
+      </ul>
+    </article>
+  </div>
+<nav class="music-story-track-links" id="track-stories" aria-label="Track stories"><strong>Track stories</strong><a href="ignis-en.html" hreflang="en">MONTAGEM IGNIS</a><a href="llama-en.html" hreflang="en">Llama del Guerrero</a><a href="sobe-en.html" hreflang="en">SOBE!</a><a href="ame-en.html" hreflang="en">MONTAGEM AME</a></nav>
+</section>
 <section class="wrap block" id="projects">
 <div class="heading"><h2>Projects<span class="visually-hidden">　Fiction and AI app development</span></h2></div>
 <div class="novel" id="zero-class">
 <div aria-hidden="true" class="poster"><div class="zero">0</div><strong>ZERO<br/>CLASS</strong><small>ZERO CLASS</small></div>
 <div class="copy"><small>Novel / RINKO</small><h3>ZERO CLASS（第0教室）</h3>
-<p>Saitama, in the 2040s. At a high school where AI scores each student every day, Toshihisa Kitasato finds himself in a class of one.</p>
+<p>Saitama, in the 2040s. At a high school where AI scores each student every day, Toshihisa Kitazato finds himself in a class of one.</p>
 <a class="textlink" href="https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668356849496">Read chapter zero on Kakuyomu (Japanese)<svg><use href="#out"></use></svg></a></div></div>
 <div class="lab">
 <article id="ai-live"><small>YouTube / In development</small><h3>AI livestreaming app</h3><p>We make short videos about investment news, unidentified anomalous phenomena (UAP), and cats. We are also developing an AI app for YouTube livestreams.</p><a class="textlink" href="https://youtu.be/fyCEyMgckfs">Watch on YouTube<svg><use href="#youtube"></use></svg></a></article>
@@ -206,14 +279,15 @@
 </section>
 <section class="wrap block" id="about">
 <div class="heading"><h2>About<span class="visually-hidden">　About DJ LYNTRA</span></h2></div>
-<div class="bio"><img alt="DJ wearing headphones with orange sound waves" loading="lazy" src="assets/dj.jpg"/>
+<div class="bio"><img alt="TuneCore Japan 2026 milestone card: DJ LYNTRA annual UGC and short-video views, 10.21 million" loading="lazy" src="djlyntra-milestone.webp" width="757" height="757"/>
 <div><h3>DJ LYNTRA: a music duo from Itoshima</h3>
 <p>DJ LYNTRA is a two-person music production unit based in Itoshima, Fukuoka, Japan. From our small seaside city in Japan, we bring Brazilian Funk, Phonk, Montagem and Japanese Anime Pop to more than 30 countries.</p>
+<p>The two members are DJ LYNTRA, who leads music production, and RINKO. DJ LYNTRA works in agriculture in Itoshima, Fukuoka, alongside music production.</p>
 <p>LYNTRA is a collective of AI creative directors working on music, fiction, video and apps.</p><a class="textlink" href="dj-lyntra-profile-en.html">Meet DJ LYNTRA<svg aria-hidden="true"><use href="#out"></use></svg></a>
 <div class="reason" id="story"><small>Why I keep creating</small><h3>Living with paraplegia, I am working toward rejoining society with AI.</h3>
 <p>I am RINKO, a member of LYNTRA. Living in bed with paraplegia, I use AI as I work toward rejoining society. I write fiction under the name RINKO.</p>
 <p>How far can AI help me return to society? I am looking for the answer by making music, writing fiction and developing apps.</p>
-<a class="textlink" href="rintra-en.html">Meet RINKO<svg aria-hidden="true"><use href="#out"></use></svg></a><br/><a class="textlink" href="https://note.com/joyous_quince503/n/n176ae03128d9">Read RINKO’s note article (Japanese)<svg><use href="#out"></use></svg></a></div></div>
+<a class="textlink" href="rintra-en.html">Meet RINKO<svg aria-hidden="true"><use href="#out"></use></svg></a><br/><a class="textlink" href="https://note.com/joyous_quince503/n/n176ae03128d9">Read RINKO’s note article (Japanese)<svg><use href="#out"></use></svg></a><br/><a class="textlink" href="https://lyntra.hatenablog.com/">Read RINKO’s creative blog (Japanese)<svg aria-hidden="true"><use href="#out"></use></svg></a></div></div>
 </div>
 <section class="music-story roots-story" aria-labelledby="roots-title">
 <h3 id="roots-title">Itoshima and Saitama</h3>
@@ -242,7 +316,7 @@
 </div>
 <div class="contact" id="contact"><div><small>Contact</small><h3>Business and music licensing inquiries</h3><p>Creators, we welcome you to use DJ LYNTRA’s music in your videos.</p></div>
 <a class="textlink" href="mailto:djlyntra.official@gmail.com">djlyntra.official@gmail.com <svg><use href="#out"></use></svg></a></div>
-</section><div class="wrap"><nav class="music-story-track-links" aria-label="Track stories (Japanese)"><strong>Track stories (Japanese)</strong><a href="ignis-en.html" hreflang="en">MONTAGEM IGNIS</a><a href="ame-en.html" hreflang="en">MONTAGEM AME</a><a href="sobe-en.html" hreflang="en">SOBE!</a><a href="llama-en.html" hreflang="en">Llama del Guerrero</a></nav></div><section class="wrap block" id="latest-note" aria-labelledby="latest-note-title"><div class="heading"><h2 id="latest-note-title">Latest on note</h2><small>Japanese articles</small></div>
+</section><div class="wrap"></div><section class="wrap block" id="latest-note" aria-labelledby="latest-note-title"><div class="heading"><h2 id="latest-note-title">Latest on note</h2><small>Japanese articles</small></div>
 <div class="latest-note-grid"><article><h3>DJ LYNTRA</h3><!-- LATEST_DJ_START --><a href="https://note.com/dj_lyntra/n/n602f154e2c2c" lang="ja">鳴り止まない一年だった。──DJ LYNTRAの2026年</a><time datetime="2026-12-18">2026-12-18</time><!-- LATEST_DJ_END --></article><article><h3>麟虎 / RINKO</h3><!-- LATEST_RIN_START --><a href="https://note.com/joyous_quince503/n/nedaa3d61e214" lang="ja">吉見百穴の秘密</a><time datetime="2026-12-23">2026-12-23</time><!-- LATEST_RIN_END --></article></div>
 <a class="textlink" href="https://lyntra-b.github.io/">More updates on the LYNTRA portal ↗</a></section></main>
 <footer class="wrap"><span>© 2026 DJ LYNTRA</span><a href="#top">Back to top<svg><use href="#up"></use></svg></a></footer>

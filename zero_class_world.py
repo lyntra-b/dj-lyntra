@@ -50,7 +50,7 @@ def path(theme, lang):
     return STEMS[theme] + ("" if lang == "ja" else "-" + lang) + ".html"
 
 def profile(lang):
-    return "rintra.html" if lang == "ja" else "rintra-en.html"
+    return "rintra.html" if lang == "ja" else "rintra-" + lang + ".html"
 
 def tr(row, key, lang):
     value = row[key]
@@ -314,7 +314,7 @@ def page(root,theme,lang,body):
 
 def add_profile_links(out):
     marker='<article class="card feature novel-feature v4-feature">'
-    for lang in ("ja","en"):
+    for lang in LANG:
         file=out/profile(lang)
         page=file.read_text(encoding="utf-8")
         if page.count(marker)!=1:
