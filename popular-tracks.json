@@ -1,16 +1,7 @@
 {
-  "period_start": "2025-12-23",
-  "period_end": "2026-12-22",
+  "period_start": "2025-12-27",
+  "period_end": "2026-12-26",
   "tracks": [
-    {
-      "video_id": "QvKQOGVJnYU",
-      "title": "MONTAGEM AME",
-      "variant": "brasil",
-      "image": "popular-QvKQOGVJnYU.webp",
-      "width": 640,
-      "height": 360,
-      "small_image": "assets/popular-QvKQOGVJnYU-320.webp"
-    },
     {
       "video_id": "eWt_8T6yVXM",
       "title": "MONTAGEM IGNIS",
@@ -19,6 +10,15 @@
       "width": 640,
       "height": 360,
       "small_image": "assets/popular-eWt_8T6yVXM-320.webp"
+    },
+    {
+      "video_id": "QvKQOGVJnYU",
+      "title": "MONTAGEM AME",
+      "variant": "brasil",
+      "image": "popular-QvKQOGVJnYU.webp",
+      "width": 640,
+      "height": 360,
+      "small_image": "assets/popular-QvKQOGVJnYU-320.webp"
     },
     {
       "video_id": "1gGwiGsUNsg",
