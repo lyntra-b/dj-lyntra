@@ -65,7 +65,20 @@
         "pt": "Ilustração: Zuccotto de queijo",
         "es": "Ilustración: Zuccotto de queso"
       }
-    }
+    },
+    "shop_links": [
+      {
+        "label": {
+          "ja": "梛の樹",
+          "en": "Naginoki",
+          "ko": "나기노키",
+          "pt": "Naginoki",
+          "es": "Naginoki"
+        },
+        "url": "https://shop.cake-cake.net/naginoki/",
+        "kind": "official"
+      }
+    ]
   },
   {
     "id": "yakisoba",
@@ -133,7 +146,31 @@
         "pt": "Ilustração: Yakisoba",
         "es": "Ilustración: Yakisoba"
       }
-    }
+    },
+    "shop_links": [
+      {
+        "label": {
+          "ja": "仙道",
+          "en": "Sendō",
+          "ko": "센도",
+          "pt": "Sendō",
+          "es": "Sendō"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=%E4%BB%99%E9%81%93%E3%83%95%E3%83%A9%E3%82%A4%20%E9%B4%BB%E5%B7%A3%E5%B8%82%E9%8E%8C%E5%A1%9A1775-11",
+        "kind": "map"
+      },
+      {
+        "label": {
+          "ja": "山下",
+          "en": "Yamashita",
+          "ko": "야마시타",
+          "pt": "Yamashita",
+          "es": "Yamashita"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%95%E3%83%A9%E3%82%A4%E3%83%BB%E7%84%BC%E3%81%9D%E3%81%B0%E3%81%AE%E5%BA%97%20%E5%B1%B1%E4%B8%8B%20%E9%B4%BB%E5%B7%A3%E5%B8%82%E4%B8%8B%E5%BF%8D1245-2",
+        "kind": "map"
+      }
+    ]
   },
   {
     "id": "fry",
@@ -211,7 +248,31 @@
         "pt": "Ilustração: Furai (panqueca de Gyoda)",
         "es": "Ilustración: Furai (tortita de Gyoda)"
       }
-    }
+    },
+    "shop_links": [
+      {
+        "label": {
+          "ja": "仙道",
+          "en": "Sendō",
+          "ko": "센도",
+          "pt": "Sendō",
+          "es": "Sendō"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=%E4%BB%99%E9%81%93%E3%83%95%E3%83%A9%E3%82%A4%20%E9%B4%BB%E5%B7%A3%E5%B8%82%E9%8E%8C%E5%A1%9A1775-11",
+        "kind": "map"
+      },
+      {
+        "label": {
+          "ja": "山下",
+          "en": "Yamashita",
+          "ko": "야마시타",
+          "pt": "Yamashita",
+          "es": "Yamashita"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=%E3%83%95%E3%83%A9%E3%82%A4%E3%83%BB%E7%84%BC%E3%81%9D%E3%81%B0%E3%81%AE%E5%BA%97%20%E5%B1%B1%E4%B8%8B%20%E9%B4%BB%E5%B7%A3%E5%B8%82%E4%B8%8B%E5%BF%8D1245-2",
+        "kind": "map"
+      }
+    ]
   },
   {
     "id": "jelly-fry",
@@ -279,7 +340,20 @@
         "pt": "Ilustração: Zeri-furai (bolinho de Gyoda)",
         "es": "Ilustración: Zeri-furai (croqueta de Gyoda)"
       }
-    }
+    },
+    "shop_links": [
+      {
+        "label": {
+          "ja": "駒形屋",
+          "en": "Komagataya",
+          "ko": "고마가타야",
+          "pt": "Komagataya",
+          "es": "Komagataya"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=%E9%A7%92%E5%BD%A2%E5%B1%8B%20%E8%A1%8C%E7%94%B0%E5%B8%82%E6%9C%AC%E4%B8%B822-47",
+        "kind": "map"
+      }
+    ]
   },
   {
     "id": "kazo-udon",
@@ -357,7 +431,64 @@
         "pt": "Ilustração: Udon de Kazo",
         "es": "Ilustración: Udon de Kazo"
       }
-    }
+    },
+    "shop_links": [
+      {
+        "label": {
+          "ja": "福中",
+          "en": "Fukunaka",
+          "ko": "후쿠나카",
+          "pt": "Fukunaka",
+          "es": "Fukunaka"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E4%B8%AD%20%E5%8A%A0%E9%A0%88%E5%B8%82%E4%B8%8D%E5%8B%95%E5%B2%A12-9-84",
+        "kind": "map"
+      },
+      {
+        "label": {
+          "ja": "子亀",
+          "en": "Kogame",
+          "ko": "고가메",
+          "pt": "Kogame",
+          "es": "Kogame"
+        },
+        "url": "https://www.kogame-udon.jp/",
+        "kind": "official"
+      },
+      {
+        "label": {
+          "ja": "久下屋脩兵衛",
+          "en": "Kugeya Shūbē",
+          "ko": "구게야 슈베",
+          "pt": "Kugeya Shūbē",
+          "es": "Kugeya Shūbē"
+        },
+        "url": "https://kugeya-s.com/",
+        "kind": "official"
+      },
+      {
+        "label": {
+          "ja": "松の木",
+          "en": "Matsunoki",
+          "ko": "마쓰노키",
+          "pt": "Matsunoki",
+          "es": "Matsunoki"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%E3%81%AE%E6%9C%A8%20%E5%8A%A0%E9%A0%88%E5%B8%82%E5%BF%97%E5%A4%9A%E8%A6%8B806-2",
+        "kind": "map"
+      },
+      {
+        "label": {
+          "ja": "元祖田舎っぺうどん",
+          "en": "Ganso Inakappe Udon",
+          "ko": "원조 이나캇페 우동",
+          "pt": "Ganso Inakappe Udon",
+          "es": "Ganso Inakappe Udon"
+        },
+        "url": "https://inakappeudon.com/",
+        "kind": "official"
+      }
+    ]
   },
   {
     "id": "igamanju",
@@ -369,11 +500,11 @@
       "es": "Iga-manjū"
     },
     "description": {
-      "ja": "あん入りまんじゅうを赤飯で覆い、一緒に蒸した埼玉県北東部の伝統菓子。栗のイガに似た姿が名の由来といわれ、祝い事などにも親しまれてきた。",
-      "en": "A traditional northeastern Saitama sweet: a steamed bean-paste bun covered in sekihan, red glutinous rice. Its resemblance to a prickly chestnut husk is said to explain its name. It has long been served on festive occasions.",
-      "ko": "팥소 만주를 붉은 찹쌀밥인 세키한으로 감싸 함께 찐 사이타마현 북동부의 전통 과자. 밤송이와 닮은 모양에서 이름이 유래했다고 하며 축하 자리에서도 즐겨 왔다.",
-      "pt": "Doce tradicional do nordeste de Saitama: um manjū recheado com pasta de feijão doce, envolto em sekihan, arroz glutinoso avermelhado, e cozido no vapor. Diz-se que o nome vem da semelhança com a casca espinhosa da castanha. É apreciado em celebrações.",
-      "es": "Dulce tradicional del noreste de Saitama: un bollo manjū relleno de pasta dulce de judías, cubierto con sekihan, arroz glutinoso rojizo, y cocido al vapor. Se dice que su nombre alude al erizo de la castaña. Desde hace tiempo se sirve en celebraciones."
+      "ja": "あん入りまんじゅうを赤飯で覆い、一緒に蒸した埼玉県北東部の伝統菓子。栗のイガに似た姿が名の由来といわれ、祝い事などにも親しまれてきた。鴻巣市の田嶋製菓では金ごまを使ったいがまんじゅうが紹介されています。",
+      "en": "A traditional northeastern Saitama sweet: a steamed bean-paste bun covered in sekihan, red glutinous rice. Its resemblance to a prickly chestnut husk is said to explain its name. It has long been served on festive occasions. The city of Konosu introduces Tajima Seika’s iga-manju, made with golden sesame.",
+      "ko": "팥소 만주를 붉은 찹쌀밥인 세키한으로 감싸 함께 찐 사이타마현 북동부의 전통 과자. 밤송이와 닮은 모양에서 이름이 유래했다고 하며 축하 자리에서도 즐겨 왔다. 고노스시는 다지마 제과의 황금 참깨를 사용한 이가만주를 소개하고 있습니다.",
+      "pt": "Doce tradicional do nordeste de Saitama: um manjū recheado com pasta de feijão doce, envolto em sekihan, arroz glutinoso avermelhado, e cozido no vapor. Diz-se que o nome vem da semelhança com a casca espinhosa da castanha. É apreciado em celebrações. A cidade de Konosu apresenta o iga-manjū da Tajima Seika, feito com gergelim dourado.",
+      "es": "Dulce tradicional del noreste de Saitama: un bollo manjū relleno de pasta dulce de judías, cubierto con sekihan, arroz glutinoso rojizo, y cocido al vapor. Se dice que su nombre alude al erizo de la castaña. Desde hace tiempo se sirve en celebraciones. La ciudad de Konosu presenta el iga-manjū de Tajima Seika, elaborado con sésamo dorado."
     },
     "memory": {
       "ja": "初めて見ると赤飯のおにぎりかと思うけれど、中には甘いあんこが入っている。ごまの風味と赤飯の塩気、あんこの甘さの加減がいい。",
@@ -392,6 +523,26 @@
           "es": "Ministerio de Agricultura de Japón: iga-manjū"
         },
         "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/33_4_saitama.html"
+      },
+      {
+        "label": {
+          "ja": "鴻巣市・田嶋製菓の紹介",
+          "en": "Konosu City: Tajima Seika",
+          "ko": "고노스시: 다지마 제과 소개",
+          "pt": "Cidade de Konosu: Tajima Seika",
+          "es": "Ciudad de Konosu: Tajima Seika"
+        },
+        "url": "https://www.city.kounosu.saitama.jp/site/mayor/35998.html"
+      },
+      {
+        "label": {
+          "ja": "鴻巣市・いがまんじゅう",
+          "en": "Konosu City: iga-manju",
+          "ko": "고노스시: 이가만주",
+          "pt": "Cidade de Konosu: iga-manjū",
+          "es": "Ciudad de Konosu: iga-manjū"
+        },
+        "url": "https://www.city.kounosu.saitama.jp/page/1459.html"
       }
     ],
     "chapter": {
@@ -407,7 +558,28 @@
         "pt": "Ilustração: Iga-manjū",
         "es": "Ilustración: Iga-manjū"
       }
-    }
+    },
+    "shop": {
+      "ja": "田嶋製菓（鴻巣市北根1639・旧川里地区）",
+      "en": "Tajima Seika (1639 Kitane, Konosu, former Kawasato district)",
+      "ko": "다지마 제과(고노스시 기타네 1639, 옛 가와사토 지역)",
+      "pt": "Tajima Seika (1639 Kitane, Konosu, antiga região de Kawasato)",
+      "es": "Tajima Seika (1639 Kitane, Konosu, antigua zona de Kawasato)"
+    },
+    "map": "https://www.google.com/maps/search/?api=1&query=%E7%94%B0%E5%B6%8B%E8%A3%BD%E8%8F%93%20%E9%B4%BB%E5%B7%A3%E5%B8%82%E5%8C%97%E6%A0%B91639",
+    "shop_links": [
+      {
+        "label": {
+          "ja": "田嶋製菓",
+          "en": "Tajima Seika",
+          "ko": "다지마 제과",
+          "pt": "Tajima Seika",
+          "es": "Tajima Seika"
+        },
+        "url": "https://tajimaseika.com/igamanjyu/",
+        "kind": "official"
+      }
+    ]
   },
   {
     "id": "gokabo",
@@ -475,7 +647,20 @@
         "pt": "Ilustração: Gokabō",
         "es": "Ilustración: Gokabō"
       }
-    }
+    },
+    "shop_links": [
+      {
+        "label": {
+          "ja": "武蔵屋本店",
+          "en": "Musashiya Honten",
+          "ko": "무사시야 본점",
+          "pt": "Musashiya Honten",
+          "es": "Musashiya Honten"
+        },
+        "url": "https://musashiyahonten.co.jp/",
+        "kind": "official"
+      }
+    ]
   },
   {
     "id": "wataboku",
@@ -549,7 +734,20 @@
         "pt": "Ilustração gerada por IA, inspirada na embalagem e simplificada; não é uma fotografia real do produto.",
         "es": "Ilustración generada por IA, inspirada en el envase y simplificada; no es una fotografía real del producto."
       }
-    }
+    },
+    "shop_links": [
+      {
+        "label": {
+          "ja": "森乳業株式会社",
+          "en": "Mori Milk",
+          "ko": "모리유업",
+          "pt": "Mori Milk",
+          "es": "Mori Milk"
+        },
+        "url": "https://www.morimilk.co.jp/item/l_coffeemilk",
+        "kind": "product"
+      }
+    ]
   },
   {
     "id": "matcha-soft",
@@ -608,13 +806,26 @@
         "es": "Foto del autor de un helado suave de Sayama con una cantidad extra y abundante de matcha"
       },
       "caption": {
-        "ja": "作者撮影の実物写真（背景のみAI加工）。作者が店員さんにお願いして特別に抹茶を山盛りにしていただいた例です。通常の提供量ではなく、同様の対応が受けられるとは限りません。",
-        "en": "Real photograph taken by the author (only the background was edited with AI). The author asked the staff for a special extra heap of matcha. This is not the usual serving amount, and the same request may not be accommodated.",
-        "ko": "작가가 직접 촬영한 실제 사진(배경만 AI로 편집). 작가가 직원에게 부탁해 특별히 말차 가루를 듬뿍 얹어 받은 예입니다. 일반적인 제공량이 아니며 같은 요청이 받아들여진다는 보장은 없습니다.",
-        "pt": "Fotografia real tirada pelo autor (somente o fundo foi editado com IA). A pedido do autor, a equipe colocou uma porção extra e generosa de matcha. Essa não é a quantidade normalmente servida, e o mesmo pedido pode não ser atendido.",
-        "es": "Fotografía real tomada por el autor (solo el fondo fue editado con IA). A petición del autor, el personal añadió una cantidad extra y abundante de matcha. No es la cantidad habitual y no se garantiza que se atienda la misma petición."
+        "ja": "作者撮影の実物写真（背景のみAI加工）。作者が店員さんにお願いして特別に抹茶を山盛りにしていただいた例です。通常の提供量ではなく、同様の対応が受けられるとは限りません。皆さんも100回くらい通えば、作ってくれるかもしれませんね^^",
+        "en": "Real photograph taken by the author (only the background was edited with AI). The author asked the staff for a special extra heap of matcha. This is not the usual serving amount, and the same request may not be accommodated. Maybe if you visit about 100 times, they might make one for you too ^^",
+        "ko": "작가가 직접 촬영한 실제 사진(배경만 AI로 편집). 작가가 직원에게 부탁해 특별히 말차 가루를 듬뿍 얹어 받은 예입니다. 일반적인 제공량이 아니며 같은 요청이 받아들여진다는 보장은 없습니다. 여러분도 100번쯤 가 보면 이렇게 만들어 줄지도 모르겠네요^^",
+        "pt": "Fotografia real tirada pelo autor (somente o fundo foi editado com IA). A pedido do autor, a equipe colocou uma porção extra e generosa de matcha. Essa não é a quantidade normalmente servida, e o mesmo pedido pode não ser atendido. Quem sabe, depois de umas 100 visitas, façam um assim para vocês também ^^",
+        "es": "Fotografía real tomada por el autor (solo el fondo fue editado con IA). A petición del autor, el personal añadió una cantidad extra y abundante de matcha. No es la cantidad habitual y no se garantiza que se atienda la misma petición. Quién sabe, después de unas 100 visitas, quizá les preparen uno así también ^^"
       }
-    }
+    },
+    "shop_links": [
+      {
+        "label": {
+          "ja": "狭山PA 外回り・SAYAMA TERRACE",
+          "en": "Sayama PA, outward loop: SAYAMA TERRACE",
+          "ko": "사야마 휴게소 외순환 방향 SAYAMA TERRACE",
+          "pt": "Sayama PA, pista externa: SAYAMA TERRACE",
+          "es": "Sayama PA, sentido exterior: SAYAMA TERRACE"
+        },
+        "url": "https://www.driveplaza.com/sapa/214K/214K061/2/",
+        "kind": "official"
+      }
+    ]
   },
   {
     "id": "eclair-pan",
@@ -678,6 +889,19 @@
         "pt": "Ilustração: Pão éclair",
         "es": "Ilustración: Pan éclair"
       }
-    }
+    },
+    "shop_links": [
+      {
+        "label": {
+          "ja": "まつむらパン店",
+          "en": "Matsumura Bakery",
+          "ko": "마쓰무라 빵집",
+          "pt": "Padaria Matsumura",
+          "es": "Panadería Matsumura"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=%E3%81%BE%E3%81%A4%E3%82%80%E3%82%89%E3%83%91%E3%83%B3%E5%BA%97%20%E5%8A%A0%E9%A0%88%E5%B8%82%E5%BF%97%E5%A4%9A%E8%A6%8B1547",
+        "kind": "map"
+      }
+    ]
   }
 ]
