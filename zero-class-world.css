@@ -4,3 +4,5 @@
 .range-return{display:flex;justify-content:flex-end;margin-top:6px}.range-return a{display:inline-flex;align-items:center;min-height:44px;font-size:14px;color:var(--accent);text-decoration:underline;text-underline-offset:.22em}
 
 .chapter-related{margin-top:8px;padding-top:9px;border-top:1px solid var(--line)}.chapter-related-group strong{display:block;color:var(--muted);font-size:13px;font-weight:650}.chapter-related-group ul{list-style:none;margin:1px 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:0 17px}.chapter-related-group li{min-width:0;max-width:100%}.chapter-related-group a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;font-size:14px;color:var(--accent);text-decoration:underline;text-underline-offset:.2em;overflow-wrap:anywhere}
+
+.shop-name-link{display:inline-block;min-height:44px;line-height:44px;color:var(--accent);font-weight:650;text-decoration:underline;text-underline-offset:.18em;overflow-wrap:anywhere;max-width:100%}

@@ -233,6 +233,31 @@ def chapters(root,rows,lang,data=None):
 <nav aria-label="{e(u["published"])}" class="chapter-index">{"".join(nav)}</nav>{"".join(lists)}</section>
 <section class="section" aria-labelledby="zc-upcoming"><h2 id="zc-upcoming">{e(u["upcoming"])}</h2><p>{e(u["future"])}</p><ul class="future-grid">{nums}</ul></section>'''
 
+SHOP_LINK_LABELS={
+ "ja":{"official":"公式サイト","map":"Google マップ","directory":"掲載店舗情報","product":"メーカー公式商品ページ"},
+ "en":{"official":"Official website","map":"Google Maps","directory":"Shop directory","product":"Official product page"},
+ "ko":{"official":"공식 웹사이트","map":"Google 지도","directory":"매장 안내","product":"제조사 공식 제품 페이지"},
+ "pt":{"official":"Site oficial","map":"Google Maps","directory":"Informações da loja","product":"Página oficial do produto"},
+ "es":{"official":"Sitio oficial","map":"Google Maps","directory":"Información de la tienda","product":"Página oficial del producto"},
+}
+def render_shop(row,lang):
+    text=tr(row,"shop",lang)
+    links=[]
+    for item in row.get("shop_links",[]):
+        label=tr(item,"label",lang)
+        if text.count(label)!=1:raise ValueError("Shop label must match once: "+label)
+        kind=SHOP_LINK_LABELS[lang][item["kind"]]
+        href=url(item["url"])
+        a=f'<a class="shop-name-link" href="{e(href)}" title="{e(kind)}" aria-label="{e(label)} — {e(kind)}">{e(label)}</a>'
+        start=text.index(label)
+        links.append((start,start+len(label),a))
+    result=[];last=0
+    for start,end,a in sorted(links):
+        if start<last:raise ValueError("Overlapping shop links")
+        result.extend((e(text[last:start]),a));last=end
+    result.append(e(text[last:]))
+    return "".join(result)
+
 def cards(root, rows, lang, theme, published):
     u=UI[lang]; cards=[]
     kinds={
@@ -250,7 +275,7 @@ def cards(root, rows, lang, theme, published):
         if theme=="foods":
             extra=f'<div class="memory"><h3>{e(u["memory"])}</h3><p>{e(tr(row,"memory",lang))}</p></div>'
         if row.get("shop"):
-            extra+=f'<p class="shop"><strong>{e(u["shop"])}</strong><br>{e(tr(row,"shop",lang))}</p>'
+            extra+=f'<p class="shop"><strong>{e(u["shop"])}</strong><br>{render_shop(row,lang)}</p>'
         maps=row.get("map")
         if maps:
             extra+=anchor(url(maps,{"www.google.com","maps.google.com","maps.app.goo.gl","google.com"}),u["map"]+" ↗",button=True)
