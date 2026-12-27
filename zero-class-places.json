@@ -69,19 +69,24 @@
       "es": "Estación de Kitamoto"
     },
     "description": {
-      "ja": "【作中に登場】第3章後編の寄り道の出発点となるJR高崎線の駅。列車や駅での何気ない会話にも、日常の埼玉が描かれます。作中の店舗は未来のフィクションです。",
-      "en": "In the story: A JR Takasaki Line station where the detour in the second half of Chapter 3 begins. Everyday conversations on the train and at the station bring Saitama to life. The shops depicted belong to the fictional future.",
-      "ko": "작품 속 장소: 제3장 후편의 작은 나들이가 시작되는 JR 다카사키선 역입니다. 전철과 역에서 나누는 일상 대화에는 사이타마의 풍경이 담겨 있습니다. 작품 속 매장은 미래를 배경으로 한 허구입니다.",
-      "pt": "Na história: Estação da linha JR Takasaki, ponto de partida do passeio na segunda parte do capítulo 3. Conversas no trem e na estação retratam o cotidiano de Saitama. As lojas retratadas fazem parte do futuro fictício.",
-      "es": "En la novela: Estación de la línea JR Takasaki donde comienza el paseo de la segunda parte del capítulo 3. Las conversaciones cotidianas en el tren y en la estación retratan Saitama. Los comercios que aparecen pertenecen al futuro ficticio."
+      "ja": "【作中に登場】第3章後編の寄り道の出発点となるJR高崎線の駅。列車や駅での何気ない会話にも、日常の埼玉が描かれます。作中の店舗は未来のフィクションです。第30章後編にも、仲間と再会する場所として登場します。",
+      "en": "In the story: A JR Takasaki Line station where the detour in the second half of Chapter 3 begins. Everyday conversations on the train and at the station bring Saitama to life. The shops depicted belong to the fictional future. It is also the meeting place in Chapter 30, Part 2.",
+      "ko": "작품 속 장소: 제3장 후편의 작은 나들이가 시작되는 JR 다카사키선 역입니다. 전철과 역에서 나누는 일상 대화에는 사이타마의 풍경이 담겨 있습니다. 작품 속 매장은 미래를 배경으로 한 허구입니다. 제30장 후편에서도 친구들과 다시 만나는 장소로 등장합니다.",
+      "pt": "Na história: Estação da linha JR Takasaki, ponto de partida do passeio na segunda parte do capítulo 3. Conversas no trem e na estação retratam o cotidiano de Saitama. As lojas retratadas fazem parte do futuro fictício. Também é o lugar do reencontro na segunda parte do capítulo 30.",
+      "es": "En la novela: Estación de la línea JR Takasaki donde comienza el paseo de la segunda parte del capítulo 3. Las conversaciones cotidianas en el tren y en la estación retratan Saitama. Los comercios que aparecen pertenecen al futuro ficticio. También es el lugar del reencuentro en la segunda parte del capítulo 30."
     },
     "chapter_numbers": [
-      3
+      3,
+      30
     ],
     "chapter_links": [
       {
         "number": 3,
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668553209087"
+      },
+      {
+        "number": 30,
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669460734659"
       }
     ],
     "sources": [
@@ -378,6 +383,38 @@
     ],
     "kind": "scene",
     "map": "https://www.google.com/maps/search/?api=1&query=%E5%B7%9D%E8%B6%8A%E4%B8%80%E7%95%AA%E8%A1%97%E5%95%86%E5%BA%97%E8%A1%97%20%E8%94%B5%E9%80%A0%E3%82%8A%E3%81%AE%E7%94%BA%E4%B8%A6%E3%81%BF%20%E5%9F%BC%E7%8E%89%E7%9C%8C%E5%B7%9D%E8%B6%8A%E5%B8%82"
+  },
+  {
+    "id": "nagatoro",
+    "name": {
+      "ja": "長瀞・岩畳（長瀞町）",
+      "en": "Nagatoro and the Iwadatami rock terraces",
+      "ko": "나가토로·이와다타미 암석 지대",
+      "pt": "Nagatoro e os terraços rochosos de Iwadatami",
+      "es": "Nagatoro y las terrazas rocosas de Iwadatami"
+    },
+    "description": {
+      "ja": "【作中の会話に登場】第30章後編で、仲間たちが秋に訪れたい場所として長瀞を挙げます。岩畳は荒川沿いに結晶片岩が畳のように広がる風景で、長瀞は国の名勝・天然記念物に指定されています。この章では旅の約束の中に登場する場所です。",
+      "en": "Mentioned in dialogue: In Chapter 30, Part 2, the friends name Nagatoro as somewhere they hope to visit in autumn. At Iwadatami, flat expanses of crystalline schist line the Arakawa River. Nagatoro is a nationally designated Place of Scenic Beauty and Natural Monument. In this chapter, it appears in their plans for a trip, rather than as a place they have already visited.",
+      "ko": "작품 속 대화에 등장: 제30장 후편에서 친구들은 가을에 가 보고 싶은 곳으로 나가토로를 이야기한다. 이와다타미는 아라카와 강을 따라 결정편암이 다다미처럼 펼쳐진 풍경이며, 나가토로는 일본의 국가 지정 명승이자 천연기념물이다. 이 장에서는 앞으로의 여행 약속 속에 등장한다.",
+      "pt": "Mencionado no diálogo: Na segunda parte do capítulo 30, os amigos falam de Nagatoro como um lugar que desejam visitar no outono. Em Iwadatami, rochas de xisto cristalino se estendem como um tapete junto ao rio Arakawa. Nagatoro é reconhecido nacionalmente no Japão como local de beleza cênica e monumento natural. Neste capítulo, aparece nos planos para uma viagem futura.",
+      "es": "Mencionado en el diálogo: En la segunda parte del capítulo 30, los amigos hablan de Nagatoro como un lugar que desean visitar en otoño. En Iwadatami, las rocas de esquisto cristalino se extienden como un tapiz junto al río Arakawa. Nagatoro está declarado lugar de belleza paisajística y monumento natural de Japón. En este capítulo aparece como destino de un viaje futuro."
+    },
+    "chapter_numbers": [
+      30
+    ],
+    "chapter_links": [
+      {
+        "number": 30,
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669460734659"
+      }
+    ],
+    "sources": [
+      "https://www.town.nagatoro.saitama.jp/nagatoro-2/nagatoro/",
+      "https://www.nagatoro.gr.jp/nagatorols/locationpoint/%E5%B2%A9%E7%95%B3/"
+    ],
+    "kind": "mention",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E9%95%B7%E7%80%9E%E5%B2%A9%E7%95%B3%20%E5%9F%BC%E7%8E%89%E7%9C%8C%E9%95%B7%E7%80%9E%E7%94%BA"
   },
   {
     "id": "kamiya",

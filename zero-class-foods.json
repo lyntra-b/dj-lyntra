@@ -714,10 +714,6 @@
         "url": "https://www.morimilk.co.jp/brand/"
       }
     ],
-    "chapter": {
-      "number": 11,
-      "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668860005892"
-    },
     "image": {
       "file": "assets/zero-class/food-wataboku.webp",
       "alt": {
@@ -746,6 +742,20 @@
         },
         "url": "https://www.morimilk.co.jp/item/l_coffeemilk",
         "kind": "product"
+      }
+    ],
+    "chapter_numbers": [
+      11,
+      30
+    ],
+    "chapter_links": [
+      {
+        "number": 11,
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668860005892"
+      },
+      {
+        "number": 30,
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669460734659"
       }
     ]
   },
