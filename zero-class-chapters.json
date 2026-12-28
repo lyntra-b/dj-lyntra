@@ -47,7 +47,17 @@
         "part": "second",
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668549954938"
       }
-    ]
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-01.webp",
+      "alt": {
+        "ja": "教室の端末を操作する北里利久",
+        "en": "Toshihisa Kitazato using a classroom terminal",
+        "ko": "교실 단말기를 조작하는 기타자토 도시히사",
+        "pt": "Toshihisa Kitazato usando um terminal na sala de aula",
+        "es": "Toshihisa Kitazato usando un terminal del aula"
+      }
+    }
   },
   {
     "number": 2,
@@ -201,7 +211,17 @@
         "part": "second",
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668641735266"
       }
-    ]
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-07.webp",
+      "alt": {
+        "ja": "夕暮れの窓辺に立つ北里利久",
+        "en": "Toshihisa Kitazato standing by a window at dusk",
+        "ko": "해 질 무렵 창가에 서 있는 기타자토 도시히사",
+        "pt": "Toshihisa Kitazato junto à janela ao entardecer",
+        "es": "Toshihisa Kitazato junto a la ventana al atardecer"
+      }
+    }
   },
   {
     "number": 8,
@@ -224,7 +244,17 @@
         "part": "single",
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668641842927"
       }
-    ]
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-08.webp",
+      "alt": {
+        "ja": "教室の入口に立つ新井勇と振り返る北里利久",
+        "en": "Isamu Arai at the classroom door as Toshihisa Kitazato turns toward him",
+        "ko": "교실 입구에 선 아라이 이사무와 뒤돌아보는 기타자토 도시히사",
+        "pt": "Isamu Arai à entrada da sala, enquanto Toshihisa Kitazato se vira para ele",
+        "es": "Isamu Arai en la entrada del aula mientras Toshihisa Kitazato se vuelve hacia él"
+      }
+    }
   },
   {
     "number": 9,
@@ -251,7 +281,17 @@
         "part": "second",
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668642093880"
       }
-    ]
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-09.webp",
+      "alt": {
+        "ja": "第0教室で一台のパソコンを囲む五人の生徒",
+        "en": "Five students gathered around a computer in Class Zero",
+        "ko": "제0교실에서 컴퓨터 한 대를 둘러싼 다섯 학생",
+        "pt": "Cinco alunos reunidos em torno de um computador na Sala Zero",
+        "es": "Cinco estudiantes reunidos alrededor de un ordenador en el Aula Cero"
+      }
+    }
   },
   {
     "number": 10,
@@ -274,7 +314,17 @@
         "part": "single",
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668642209000"
       }
-    ]
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-10.webp",
+      "alt": {
+        "ja": "第0教室の入口に立つ制服姿の女子生徒",
+        "en": "A student in uniform standing at the entrance to Class Zero",
+        "ko": "제0교실 입구에 서 있는 교복 차림의 여학생",
+        "pt": "Uma aluna de uniforme à entrada da Sala Zero",
+        "es": "Una alumna de uniforme en la entrada del Aula Cero"
+      }
+    }
   },
   {
     "number": 11,
@@ -328,7 +378,17 @@
         "part": "second",
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822668860625962"
       }
-    ]
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-12.webp",
+      "alt": {
+        "ja": "パソコンの作業机のそばでドライバーを手にする白石藍",
+        "en": "Ai Shiraishi holding a screwdriver beside a computer workbench",
+        "ko": "컴퓨터 작업대 옆에서 드라이버를 든 시라이시 아이",
+        "pt": "Ai Shiraishi com uma chave de fenda junto à bancada do computador",
+        "es": "Ai Shiraishi con un destornillador junto al banco de trabajo del ordenador"
+      }
+    }
   },
   {
     "number": 13,
