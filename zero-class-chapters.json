@@ -595,7 +595,17 @@
         "part": "second",
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669007886762"
       }
-    ]
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-19.webp",
+      "alt": {
+        "ja": "校長室でノートを示す森田。窓の外に田んぼが広がる",
+        "en": "Morita shows a notebook in the principal's office, with rice fields visible through the window",
+        "ko": "교장실에서 노트를 보여 주는 모리타. 창밖으로 논이 펼쳐져 있다",
+        "pt": "Morita mostra um caderno na sala do diretor, com arrozais visíveis pela janela",
+        "es": "Morita muestra un cuaderno en el despacho del director, con arrozales visibles por la ventana"
+      }
+    }
   },
   {
     "number": 20,
