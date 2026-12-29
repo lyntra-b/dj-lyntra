@@ -525,7 +525,17 @@
         "part": "single",
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669007614261"
       }
-    ]
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-17.webp",
+      "alt": {
+        "ja": "雨のコスモスアリーナふきあげの2階で、左腕を吊った新井と北里が並んで走る",
+        "en": "Arai, with his left arm in a sling, runs beside Kitazato on the second floor of Cosmos Arena Fukiage on a rainy day",
+        "ko": "비가 내리는 날 코스모스 아레나 후키아게 2층에서 왼팔을 슬링에 고정한 아라이와 기타자토가 나란히 달린다",
+        "pt": "Em um dia chuvoso, Arai, com o braço esquerdo na tipoia, corre ao lado de Kitazato no segundo andar da Cosmos Arena Fukiage",
+        "es": "En un día lluvioso, Arai, con el brazo izquierdo en cabestrillo, corre junto a Kitazato en la segunda planta del Cosmos Arena Fukiage"
+      }
+    }
   },
   {
     "number": 18,
