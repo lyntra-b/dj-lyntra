@@ -558,7 +558,17 @@
         "part": "single",
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669007714899"
       }
-    ]
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-18.webp",
+      "alt": {
+        "ja": "北里利久の左手首をそっと握り、投稿を止める白石藍",
+        "en": "Ai Shiraishi gently takes hold of Kitazato's left wrist to stop him from posting",
+        "ko": "기타자토의 왼쪽 손목을 부드럽게 잡아 게시를 막는 시라이시 아이",
+        "pt": "Ai Shiraishi segura delicadamente o pulso esquerdo de Kitazato para impedi-lo de publicar",
+        "es": "Ai Shiraishi sujeta suavemente la muñeca izquierda de Kitazato para impedir que publique"
+      }
+    }
   },
   {
     "number": 19,
