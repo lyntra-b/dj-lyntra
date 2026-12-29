@@ -465,7 +465,17 @@
         "part": "single",
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669007128614"
       }
-    ]
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-15.webp",
+      "alt": {
+        "ja": "夕暮れの荒川の土手で、北里利久の手に指先をそっと重ねる白石藍",
+        "en": "Ai Shiraishi gently rests her fingertips against Kitazato's hand on the Arakawa riverbank at sunset",
+        "ko": "해 질 무렵 아라카와 둑에서 기타자토의 손에 손끝을 살며시 얹는 시라이시 아이",
+        "pt": "Ai Shiraishi toca suavemente a mão de Kitazato com as pontas dos dedos, na margem do rio Arakawa ao entardecer",
+        "es": "Ai Shiraishi apoya suavemente las yemas de los dedos sobre la mano de Kitazato, en la ribera del río Arakawa al atardecer"
+      }
+    }
   },
   {
     "number": 16,
