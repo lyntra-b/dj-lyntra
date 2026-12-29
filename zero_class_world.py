@@ -46,6 +46,22 @@ UI = {
 def e(value):
     return html.escape(str(value), quote=True)
 
+PART_LABELS={
+ "ja":("前編 第0〜19章","後編 第20〜40章"),
+ "en":("Part I · Chapters 0–19","Part II · Chapters 20–40"),
+ "ko":("전편 · 제0~19장","후편 · 제20~40장"),
+ "pt":("Parte I · Capítulos 0–19","Parte II · Capítulos 20–40"),
+ "es":("Parte I · Capítulos 0–19","Parte II · Capítulos 20–40"),
+}
+def chapter_path(lang,part=1):
+    return "zero-class-chapters"+("-part2" if part==2 else "")+("" if lang=="ja" else "-"+lang)+".html"
+def part_nav(lang,part):
+    links=[]
+    for n,label in enumerate(PART_LABELS[lang],1):
+        active=' aria-current="page"' if n==part else ''
+        links.append(f'<a class="button" href="{chapter_path(lang,n)}"{active}>{e(label)}</a>')
+    return '<nav class="chapter-parts" aria-label="'+e(UI[lang]["chapters"])+'">'+''.join(links)+'</nav>'
+
 def path(theme, lang):
     return STEMS[theme] + ("" if lang == "ja" else "-" + lang) + ".html"
 
@@ -144,7 +160,7 @@ def chapter_refs(row,lang,published):
     links=[];seen=set()
     for n in nums:
         if n in published and n not in seen:
-            links.append(anchor(path("chapters",lang)+"#chapter-"+str(n),UI[lang]["chapter"].format(n)))
+            links.append(anchor(chapter_path(lang,2 if n>=20 else 1)+"#chapter-"+str(n),UI[lang]["chapter"].format(n)))
             seen.add(n)
     # External episode links (including a documented part) if supplied.
     episode_links=list(row.get("chapter_links",[]))
@@ -202,12 +218,14 @@ def chapter_related(number,lang,data):
             blocks.append(f'<div class="chapter-related-group"><strong>{e(labels[theme])}</strong><ul>{"".join(links)}</ul></div>')
     return '<aside class="chapter-related">'+"".join(blocks)+'</aside>' if blocks else ''
 
-def chapters(root,rows,lang,data=None):
+def chapters(root,rows,lang,data=None,part=1):
     u=UI[lang]
     rows=sorted(rows,key=lambda r:r["number"])
     released={r["number"] for r in rows}
+    members=range(0,20) if part==1 else range(20,41)
     groups={}
     for row in rows:
+        if row["number"] not in members: continue
         n=row["number"]
         title=tr(row,"title",lang)
         desc=tr(row,"summary",lang)
@@ -221,7 +239,7 @@ def chapters(root,rows,lang,data=None):
         related=chapter_related(n,lang,data or {})
         card=f'<article class="chapter-card{" has-image" if picture else ""}" id="chapter-{n}">{picture}<div class="chapter-copy"><p class="number">{e(u["chapter"].format(n))}</p><h4>{e(title)}</h4><p>{e(desc)}</p><div class="episode-links">{actions}</div>{related}</div></article>'
         groups.setdefault(n//10,[]).append((n,card))
-    nums=''.join(f'<li>{e(u["chapter"].format(n))}</li>' for n in range(41) if n not in released)
+    nums=''.join(f'<li>{e(u["chapter"].format(n))}</li>' for n in members if n not in released)
     nav=[]; lists=[]
     for key, items in groups.items():
         label=chapter_range(lang,items[0][0],items[-1][0])
@@ -229,9 +247,25 @@ def chapters(root,rows,lang,data=None):
         nav.append(anchor("#"+ident,label))
         lists.append(f'<section class="chapter-range" aria-labelledby="{ident}"><h3 id="{ident}">{e(label)}</h3><div class="chapter-list">{"".join(card for _,card in items)}</div><div class="range-return">{anchor("#zc-published",u["published"]+" ↑")}</div></section>')
     if nums: nav.append(anchor("#zc-upcoming",u["upcoming"]))
-    return f'''{media(root,lang)}<section class="section" aria-labelledby="zc-published"><h2 id="zc-published">{e(u["published"])}</h2>
+    future=f'<section class="section" aria-labelledby="zc-upcoming"><h2 id="zc-upcoming">{e(u["upcoming"])}</h2><p>{e(u["future"])}</p><ul class="future-grid">{nums}</ul></section>' if nums else ''
+    compatibility=''
+    if part==1:
+        # Keep all prior public fragments usable, without duplicating summaries or images.
+        moved=[f"chapter-{n}" for n in sorted(released) if n>=20]
+        moved += [f"zc-range-{n}" for n in (20,30,40) if any(n<=v<n+10 for v in released)]
+        if any(n not in released for n in range(20,41)) and not nums: moved+=["zc-upcoming"]
+        target=chapter_path(lang,2)
+        items=[]
+        for x in moved:
+            label=u["chapter"].format(int(x.split("-")[-1])) if x.startswith("chapter-") else PART_LABELS[lang][1]
+            items.append(f'<li id="{x}">{anchor(target+"#"+x,label+" →")}</li>')
+        compatibility=f'<section class="section chapter-legacy"><h2>{e(PART_LABELS[lang][1])}</h2><ul>{"".join(items)}</ul></section>'
+        # Optional fragment transfer; the real anchor links above work without JavaScript.
+        compatibility+=f'<script>(()=>{{const h=location.hash.slice(1);const moved={json.dumps(moved)};if(moved.includes(h))location.replace({json.dumps(target)}+"#"+h);}})();</script>'
+    return f'''{media(root,lang) if part==1 else ""}<section class="section" aria-labelledby="zc-published"><h2 id="zc-published">{e(u["published"])}</h2>
 <nav aria-label="{e(u["published"])}" class="chapter-index">{"".join(nav)}</nav>{"".join(lists)}</section>
-<section class="section" aria-labelledby="zc-upcoming"><h2 id="zc-upcoming">{e(u["upcoming"])}</h2><p>{e(u["future"])}</p><ul class="future-grid">{nums}</ul></section>'''
+{future}{compatibility}{anchor(chapter_path(lang,1)+"#zc-media",u["media"]+" →",button=True) if part==2 else ""}{part_nav(lang,part)}'''
+
 
 SHOP_LINK_LABELS={
  "ja":{"official":"公式サイト","map":"Google マップ","directory":"掲載店舗情報","product":"メーカー公式商品ページ"},
@@ -288,16 +322,16 @@ def theme_nav(theme,lang):
     u=UI[lang]
     return '<nav class="themes" aria-label="'+e(u["world"])+'">'+''.join(f'<a href="{path(t,lang)}"'+(' aria-current="page"' if t==theme else '')+f'>{e(u[t])}</a>' for t in STEMS)+'</nav>'
 
-def page(root,theme,lang,body):
-    u=UI[lang]; canonical=BASE+path(theme,lang)
+def page(root,theme,lang,body,part=1):
+    u=UI[lang]; page_path=lambda code: chapter_path(code,part) if theme=="chapters" else path(theme,code); canonical=BASE+page_path(lang)
     official={"ja":"ZERO CLASS（第0教室）","en":"ZERO CLASS (Class Zero)","ko":"ZERO CLASS (제0교실)","pt":"ZERO CLASS (Sala Zero)","es":"ZERO CLASS (Aula Cero)"}[lang]
     author="麟虎（リンコ）" if lang=="ja" else "RINKO"
-    title=official+" | "+u[theme]+" | "+author
-    desc=official+" · "+u[theme+"_desc"]
+    title=official+" | "+u[theme]+(" · "+PART_LABELS[lang][part-1] if theme=="chapters" else "")+" | "+author
+    desc=official+" · "+(PART_LABELS[lang][part-1]+" · " if theme=="chapters" else "")+u[theme+"_desc"]
     jump=anchor("#zc-published",u["published"]+" ↓",button=True) if theme=="chapters" else ""
-    alternate="\n".join(f'<link rel="alternate" hreflang="{code}" href="{BASE}{path(theme,code)}">' for code in LANG)
-    alternate+=f'\n<link rel="alternate" hreflang="x-default" href="{BASE}{path(theme,"ja")}">'
-    languages=''.join(f'<a href="{path(theme,code)}" hreflang="{code}" lang="{code}"'+(' aria-current="page"' if code==lang else '')+f'>{e(label)}</a>' for code,label in LANG.items())
+    alternate="\n".join(f'<link rel="alternate" hreflang="{code}" href="{BASE}{page_path(code)}">' for code in LANG)
+    alternate+=f'\n<link rel="alternate" hreflang="x-default" href="{BASE}{page_path("ja")}">'
+    languages=''.join(f'<a href="{page_path(code)}" hreflang="{code}" lang="{code}"'+(' aria-current="page"' if code==lang else '')+f'>{e(label)}</a>' for code,label in LANG.items())
     schema={"@context":"https://schema.org","@type":"WebPage","name":title,"url":canonical,"description":desc,"inLanguage":lang,"about":{"@type":"Book","name":"ZERO CLASS（第0教室）","url":WORK,"author":{"@id":BASE+"#rintora"}}}
     ld=json.dumps(schema,ensure_ascii=False).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
     return f'''<!doctype html>
@@ -307,7 +341,7 @@ def page(root,theme,lang,body):
 <meta property="og:type" content="website"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{BASE}rintra-zero-class-landscape.webp"><meta property="og:image:width" content="1600"><meta property="og:image:height" content="900"><meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="zero-class-world.css"><script type="application/ld+json">{ld}</script></head>
 <body id="top"><a class="skip" href="#main">{e(u["skip"])}</a><div class="wrap"><header><a class="brand" href="{profile(lang)}#works">{e(u["author"])} ←</a><nav class="languages" aria-label="{e(u["language"])}">{languages}</nav></header>
-<div class="hero"><p class="kicker">ZERO CLASS / RINKO</p><h1>{e(u[theme])}</h1><p class="sub">{e(u["world"])} · {e(u["fiction"])}</p><p class="lead">{e(desc)}</p><div class="actions">{anchor(FIRST,u["start"]+" ↗",button=True)} {anchor(WORK,u["read"]+" ↗",button=True)} {jump}</div></div>
+<div class="hero"><p class="kicker">ZERO CLASS / RINKO</p><h1>{e(u[theme])}</h1><p class="sub">{e(u["world"])} · {e(u["fiction"])}</p><p class="lead">{e(desc)}</p>{part_nav(lang,part) if theme=="chapters" else ""}<div class="actions">{anchor(FIRST,u["start"]+" ↗",button=True)} {anchor(WORK,u["read"]+" ↗",button=True)} {jump}</div></div>
 {theme_nav(theme,lang)}
 <main id="main">{body}<section class="section"><h2>{e(u["more"])}</h2>{theme_nav(theme,lang)}<p class="note">{e(u["jp"])}</p></section></main>
 <footer>{anchor(profile(lang)+"#works",u["author"]+" ←")}{anchor("#top",u["top"]+" ↑")}<span>© RINKO / ZERO CLASS</span></footer></div></body></html>'''
@@ -339,6 +373,11 @@ def generate_zero_class(root,out):
             filename=path(theme,lang)
             (out/filename).write_text(page(root,theme,lang,body),encoding="utf-8")
             locations[filename]=None
+            if theme=="chapters":
+                filename=chapter_path(lang,2)
+                body=chapters(root,data[theme],lang,data,part=2)
+                (out/filename).write_text(page(root,theme,lang,body,part=2),encoding="utf-8")
+                locations[filename]=None
     add_profile_links(out)
     print(f"ZERO CLASS: {len(locations)} pages; {len(published)} released chapters, {len(data['foods'])} foods, {len(data['places'])} places")
     return locations
