@@ -696,7 +696,17 @@
         "part": "second",
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669008307606"
       }
-    ]
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-22.webp",
+      "alt": {
+        "ja": "第0教室の教卓に立つ日向先生と、課題に向き合う六人の生徒",
+        "en": "Mr. Hinata stands at the lectern in Class Zero as six students face their assignment",
+        "ko": "제0교실 교탁 앞에 선 히나타 선생님과 과제에 임하는 여섯 학생",
+        "pt": "O professor Hinata está junto à mesa na Sala Zero, enquanto seis alunos se dedicam à tarefa",
+        "es": "El profesor Hinata está junto a la mesa del aula Cero mientras seis alumnos afrontan su tarea"
+      }
+    }
   },
   {
     "number": 23,
@@ -719,7 +729,17 @@
         "part": "single",
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669008348549"
       }
-    ]
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-23.webp",
+      "alt": {
+        "ja": "夜の部屋で寄り添い、画面を見つめる北里利久と白石藍",
+        "en": "Kitazato and Ai Shiraishi sit close together in a room at night, looking at a screen",
+        "ko": "밤의 방에서 나란히 앉아 화면을 바라보는 기타자토와 시라이시 아이",
+        "pt": "Kitazato e Ai Shiraishi sentados lado a lado em um quarto à noite, olhando para uma tela",
+        "es": "Kitazato y Ai Shiraishi sentados juntos en una habitación de noche, mirando una pantalla"
+      }
+    }
   },
   {
     "number": 24,
@@ -742,7 +762,17 @@
         "part": "single",
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669456827417"
       }
-    ]
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-24.webp",
+      "alt": {
+        "ja": "夕暮れの校舎の廊下で向き合う日向先生と北里利久",
+        "en": "Mr. Hinata and Kitazato face one another in the school corridor at dusk",
+        "ko": "해 질 무렵 학교 복도에서 마주 선 히나타 선생님과 기타자토",
+        "pt": "O professor Hinata e Kitazato frente a frente no corredor da escola ao entardecer",
+        "es": "El profesor Hinata y Kitazato frente a frente en el pasillo del colegio al atardecer"
+      }
+    }
   },
   {
     "number": 25,
@@ -765,7 +795,17 @@
         "part": "single",
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669456918633"
       }
-    ]
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-25.webp",
+      "alt": {
+        "ja": "第0教室で北里利久と向き合う白石藍を、仲間たちが見守る",
+        "en": "Ai Shiraishi faces Kitazato in Class Zero as their friends watch",
+        "ko": "제0교실에서 기타자토와 마주 선 시라이시 아이를 친구들이 지켜본다",
+        "pt": "Ai Shiraishi diante de Kitazato na Sala Zero, sob o olhar dos amigos",
+        "es": "Ai Shiraishi frente a Kitazato en el Aula Cero, ante la mirada de sus amigos"
+      }
+    }
   },
   {
     "number": 26,
@@ -788,7 +828,17 @@
         "part": "single",
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669456998108"
       }
-    ]
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-26.webp",
+      "alt": {
+        "ja": "秋の校舎の窓の向こうに見える、廊下を急ぐ六人の大人",
+        "en": "Six adults hurry along a school corridor, seen through the windows on an autumn day",
+        "ko": "가을날 학교 창문 너머로 보이는 복도를 서두르는 여섯 명의 어른",
+        "pt": "Seis adultos apressam-se pelo corredor da escola, vistos pelas janelas num dia de outono",
+        "es": "Seis adultos avanzan deprisa por el pasillo del colegio, vistos a través de las ventanas en un día de otoño"
+      }
+    }
   },
   {
     "number": 27,
