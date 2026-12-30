@@ -659,7 +659,17 @@
         "part": "second",
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669008174262"
       }
-    ]
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-21.webp",
+      "alt": {
+        "ja": "川越まつりで抹茶ソフトを手にする白石藍",
+        "en": "Ai Shiraishi holding matcha soft serve at the Kawagoe Festival",
+        "ko": "가와에 축제에서 말차 소프트크림을 든 시라이시 아이",
+        "pt": "Ai Shiraishi com um sorvete de matcha no Festival de Kawagoe",
+        "es": "Ai Shiraishi con un helado de matcha en el Festival de Kawagoe"
+      }
+    }
   },
   {
     "number": 22,
