@@ -141,5 +141,27 @@
     "source_date": "2026-12-26",
     "source_url": "https://www.columbia.co.jp/press/details/20261226",
     "comment": "AIに全部任せて作品ができるようになるのは、まだまだ先だと思います。今のAIは、人間が表現するための道具なんですよね。いつかAIが自律的に創作を進める時代は来るのでしょうか。今後の進化が気になるところです。"
+  },
+  {
+    "profile": "rintra",
+    "date": "2026-12-30",
+    "category": "ai",
+    "headline": "AIクリエイティブスタジオ「STORIES MATTER」が始動",
+    "summary": "STORIESグループが11名のAIクリエイターらが参画する新事業を始動。BytePlusと提携し、広告・映画・アニメーションなどの企画制作にAIを活用する。",
+    "source": "STORIES合同会社",
+    "source_date": "2026-12-25",
+    "source_url": "https://prtimes.com/main/html/rd/p/000000004.000139108.html",
+    "comment": "すごくいい取り組みだと思います。こうした表現が広がっていけば、日本の独自性あるサブカルチャー産業はさらに強くなりそうですね。今後が楽しみです。"
+  },
+  {
+    "profile": "rintra",
+    "date": "2026-12-30",
+    "category": "ai",
+    "headline": "Sand.ai、映像と音を同時生成するMAGI-2を公開",
+    "summary": "中国発のSand.aiが4820億パラメーターの映像・音声生成モデルMAGI-2の重みと推論コードを公開。文章や画像などを参照できる。商用利用には条件がある。",
+    "source": "Sand.ai",
+    "source_date": "2026-12-29",
+    "source_url": "https://github.com/SandAI-org/MAGI-2",
+    "comment": "動画生成AIは中国勢が強いですね。こうした会社が日本からも出てきてほしいものです。MAGIという名前には、昔の日本のアニメに登場したコンピューターを思い出しました。名前の由来は不明ですが、日本のアニメの影響力についても考えさせられます。"
   }
 ]
