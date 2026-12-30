@@ -163,5 +163,16 @@
     "source_date": "2026-12-29",
     "source_url": "https://github.com/SandAI-org/MAGI-2",
     "comment": "動画生成AIは中国勢が強いですね。こうした会社が日本からも出てきてほしいものです。MAGIという名前には、昔の日本のアニメに登場したコンピューターを思い出しました。名前の由来は不明ですが、日本のアニメの影響力についても考えさせられます。"
+  },
+  {
+    "profile": "dj",
+    "date": "2026-12-30",
+    "category": "ai",
+    "headline": "Alibaba Cloud、画像AI「Wan 2.7」の部分編集機能を紹介",
+    "summary": "Alibaba Cloudの12月28日更新の公式資料で、画像生成・編集AI「Wan 2.7」の範囲指定編集を紹介。1画像につき最大2箇所を指定でき、最大9枚の参考画像に対応する。",
+    "source": "Alibaba Cloud",
+    "source_date": "2026-12-28",
+    "source_url": "https://help.aliyun.com/zh/model-studio/image-model",
+    "comment": "公開されている資料を見る限り、GPTの画像編集機能と大きく変わらない印象です。AlibabaもAIの研究開発に力を入れていると聞きますので、今後の進化が楽しみですね。実際の編集精度にどれほど違いがあるのか、気になるところです。"
   }
 ]
