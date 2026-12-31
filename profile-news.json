@@ -174,5 +174,16 @@
     "source_date": "2026-12-28",
     "source_url": "https://help.aliyun.com/zh/model-studio/image-model",
     "comment": "公開されている資料を見る限り、GPTの画像編集機能と大きく変わらない印象です。AlibabaもAIの研究開発に力を入れていると聞きますので、今後の進化が楽しみですね。実際の編集精度にどれほど違いがあるのか、気になるところです。"
+  },
+  {
+    "profile": "rintra",
+    "date": "2026-12-31",
+    "category": "ai",
+    "headline": "Google、AI検索の分析機能を強化",
+    "summary": "Googleが2026年の検索機能の総括を公開。Search ConsoleでAIによる概要やAIモードにおける表示回数、クリック数、CTRなどを分析できるようになり、質問のテーマ別の分析も段階的に提供している。",
+    "source": "Google Search Central",
+    "source_date": "2026-12-29",
+    "source_url": "https://developers.google.com/search/blog/2026/12/thank-you-2026",
+    "comment": "面白い試みだと思います。ただ、AI検索が広がっていく中で、Googleの計算リソースは大丈夫なのかなと心配にもなります。私の公式ホームページでもこの分析を活用して、AI検索でどのように作品や活動が見つけられているのかを確かめながら、ページを改善していきたいですね。"
   }
 ]
