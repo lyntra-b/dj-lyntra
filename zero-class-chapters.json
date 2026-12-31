@@ -861,7 +861,17 @@
         "part": "single",
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669460510734"
       }
-    ]
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-27.webp",
+      "alt": {
+        "ja": "左手首に黒いブレコンを着け、机の前に座る日向先生",
+        "en": "Akira Hinata seated at a desk with a black bracelet computer on his left wrist",
+        "ko": "검은 브레콘을 왼쪽 손목에 착용하고 책상에 앉은 히나타 선생님",
+        "pt": "O professor Akira Hinata sentado à mesa com um computador de pulso preto no braço esquerdo",
+        "es": "El profesor Akira Hinata sentado ante una mesa con un ordenador de pulsera negro en la muñeca izquierda"
+      }
+    }
   },
   {
     "number": 28,
@@ -884,7 +894,17 @@
         "part": "single",
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669460566376"
       }
-    ]
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-28.webp",
+      "alt": {
+        "ja": "静かな教室で、白石藍の後ろ姿と机の上のわたぼくコーヒー",
+        "en": "Ai Shiraishi seen from behind and a Wataboku coffee carton on a desk in the quiet classroom",
+        "ko": "조용한 교실에서 바라본 시라이시 아이의 뒷모습과 책상 위 와타보쿠 커피",
+        "pt": "Ai Shiraishi vista de costas e uma caixinha de café Wataboku sobre a carteira na sala silenciosa",
+        "es": "Ai Shiraishi de espaldas y un envase de café Wataboku sobre el pupitre en el aula silenciosa"
+      }
+    }
   },
   {
     "number": 29,
@@ -907,7 +927,17 @@
         "part": "single",
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669460625332"
       }
-    ]
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-29.webp",
+      "alt": {
+        "ja": "夜明けの空を背景に手のひらに載せた自作のゲルマニウムラジオ",
+        "en": "A homemade germanium radio held in one hand against the dawn sky",
+        "ko": "동이 트는 하늘을 배경으로 한 손에 든 자작 게르마늄 라디오",
+        "pt": "Um rádio de germânio artesanal na palma da mão, com o céu da alvorada ao fundo",
+        "es": "Una radio de germanio casera sostenida en una mano frente al cielo del amanecer"
+      }
+    }
   },
   {
     "number": 30,
@@ -934,6 +964,86 @@
         "part": "second",
         "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669460734659"
       }
-    ]
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-30.webp",
+      "alt": {
+        "ja": "北本駅でそっと小指を差し出す白石藍",
+        "en": "Ai Shiraishi gently extending her little finger at Kitamoto Station",
+        "ko": "기타모토역에서 조용히 새끼손가락을 내미는 시라이시 아이",
+        "pt": "Ai Shiraishi estende delicadamente o dedo mínimo na estação de Kitamoto",
+        "es": "Ai Shiraishi extiende suavemente el meñique en la estación de Kitamoto"
+      }
+    }
+  },
+  {
+    "number": 31,
+    "title": {
+      "ja": "二度目の二年生",
+      "en": "Second Year, Again",
+      "ko": "두 번째 2학년",
+      "pt": "O segundo ano, outra vez",
+      "es": "Segundo año, otra vez"
+    },
+    "summary": {
+      "ja": "四月、新しい学校で新しい朝を迎える利久。教室の風景と、そこで出会う人々に目を向ける。",
+      "en": "In April, Toshihisa starts a new morning at a new school, taking in his classroom and the people he meets there.",
+      "ko": "4월, 도시히사는 새로운 학교에서 새로운 아침을 맞이한다. 교실의 풍경과 그곳에서 만나는 사람들에게 시선을 돌린다.",
+      "pt": "Em abril, Toshihisa começa uma nova manhã em outra escola, observando a sala de aula e as pessoas que encontra ali.",
+      "es": "En abril, Toshihisa inicia una nueva mañana en otra escuela y observa el aula y a las personas que allí conoce."
+    },
+    "links": [
+      {
+        "part": "single",
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669460843998"
+      }
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-31.webp",
+      "alt": {
+        "ja": "新しい教室の一体型端末机と、窓から見える街の風景",
+        "en": "Integrated classroom terminals and the cityscape beyond the windows of the new classroom",
+        "ko": "새 교실의 일체형 단말기 책상과 창밖 도심 풍경",
+        "pt": "Terminais integrados nas carteiras e a paisagem urbana vista pela janela da nova sala de aula",
+        "es": "Terminales integrados en los pupitres y el paisaje urbano visto desde la nueva aula"
+      }
+    }
+  },
+  {
+    "number": 32,
+    "title": {
+      "ja": "ランサムウェア",
+      "en": "Ransomware",
+      "ko": "랜섬웨어",
+      "pt": "Ransomware",
+      "es": "Ransomware"
+    },
+    "summary": {
+      "ja": "利久のパソコンが戻ってくる。久しぶりの再起動を迎えたストレイと利久は、新たな出来事に直面する。",
+      "en": "Toshihisa gets his computer back. After rebooting Stray for the first time in a while, he faces a new development.",
+      "ko": "도시히사의 컴퓨터가 돌아온다. 오랜만에 재시동한 스트레이와 함께 도시히사는 새로운 사건에 직면한다.",
+      "pt": "O computador de Toshihisa volta. Depois de reiniciar Stray pela primeira vez em muito tempo, ele se depara com um novo acontecimento.",
+      "es": "Toshihisa recupera su ordenador. Tras reiniciar a Stray por primera vez en mucho tiempo, se enfrenta a un nuevo acontecimiento."
+    },
+    "links": [
+      {
+        "part": "first",
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669460900762"
+      },
+      {
+        "part": "second",
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669460954241"
+      }
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-32.webp",
+      "alt": {
+        "ja": "利久のパソコンに映るストレイと起動ログ",
+        "en": "Stray and the boot log on Toshihisa’s computer monitor",
+        "ko": "도시히사의 컴퓨터 화면에 나타난 스트레이와 부팅 로그",
+        "pt": "Stray e o registro de inicialização no monitor de Toshihisa",
+        "es": "Stray y el registro de arranque en el monitor de Toshihisa"
+      }
+    }
   }
 ]
