@@ -185,5 +185,16 @@
     "source_date": "2026-12-29",
     "source_url": "https://developers.google.com/search/blog/2026/12/thank-you-2026",
     "comment": "面白い試みだと思います。ただ、AI検索が広がっていく中で、Googleの計算リソースは大丈夫なのかなと心配にもなります。私の公式ホームページでもこの分析を活用して、AI検索でどのように作品や活動が見つけられているのかを確かめながら、ページを改善していきたいですね。"
+  },
+  {
+    "profile": "dj",
+    "date": "2026-12-31",
+    "category": "ai",
+    "headline": "Suno、AI音楽の制作過程を記録する「Liner Notes」を公開",
+    "summary": "AI音楽生成サービスのSunoが、楽曲の制作履歴やクリエイター自身の制作意図を記録し、共有できる新機能を公開しました。",
+    "source": "Suno",
+    "source_date": "2026-12-29",
+    "source_url": "https://help.suno.com/en/articles/15389441",
+    "comment": "AIで作ったというだけでは、作詞や曲の構想、制作指示など、人間がどこまで関わったのかは分かりません。制作過程を記録し、クリエイターの工夫も伝えられるのは良い試みだと思います。"
   }
 ]
