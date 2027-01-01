@@ -1,6 +1,6 @@
 {
-  "period_start": "2025-12-27",
-  "period_end": "2026-12-26",
+  "period_start": "2025-12-31",
+  "period_end": "2026-12-30",
   "tracks": [
     {
       "video_id": "eWt_8T6yVXM",
@@ -84,13 +84,13 @@
       "small_image": "assets/popular-25Y_aSQ4ggo-320.webp"
     },
     {
-      "video_id": "wFsWBlk0Yu4",
-      "title": "MONTAGEM AME",
-      "variant": "japan",
-      "image": "popular-wFsWBlk0Yu4.webp",
+      "video_id": "wYAce93Phb4",
+      "title": "MONTAGEM TENEBRIS",
+      "variant": "slowed",
+      "image": "popular-wYAce93Phb4.webp",
       "width": 640,
       "height": 360,
-      "small_image": "assets/popular-wFsWBlk0Yu4-320.webp"
+      "small_image": "assets/popular-wYAce93Phb4-320.webp"
     }
   ]
 }
