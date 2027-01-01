@@ -17,7 +17,7 @@ from zero_class_world import generate_zero_class
 BASE = "https://lyntra-b.github.io/dj-lyntra/"
 ACCOUNTS = {"DJ": "dj_lyntra", "RIN": "joyous_quince503"}
 HOMES = ("index.html", "index-en.html", "index-ko.html", "index-pt.html", "index-es.html")
-PROFILES = ("dj-lyntra-profile.html", "rintra.html", "rintra-en.html", "rintra-ko.html", "rintra-pt.html", "rintra-es.html", "dj-lyntra-profile-en.html")
+PROFILES = ("dj-lyntra-profile.html", "rintra.html", "rintra-en.html", "rintra-ko.html", "rintra-pt.html", "rintra-es.html", "dj-lyntra-profile-en.html", "dj-lyntra-profile-ko.html", "dj-lyntra-profile-de.html")
 EXTENSIONS = {".html", ".css", ".js", ".json", ".jpg", ".jpeg", ".png", ".webp", ".svg", ".ico", ".gif", ".woff2"}
 
 def fetch(url, limit=2_000_000):

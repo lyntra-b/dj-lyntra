@@ -41,7 +41,7 @@ layout: null
   <url><loc>{{ '/sobe.html' | absolute_url | xml_escape }}</loc></url>
   <url><loc>{{ '/ame.html' | absolute_url | xml_escape }}</loc></url>
   <url><loc>{{ '/rintra.html' | absolute_url | xml_escape }}</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://lyntra-b.github.io/dj-lyntra/dj-lyntra-profile.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://lyntra-b.github.io/dj-lyntra/dj-lyntra-profile.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>{{ '/annual-report.html' | absolute_url | xml_escape }}</loc></url>
   <url><loc>https://lyntra-b.github.io/dj-lyntra/music-pt.html</loc></url>
   <url><loc>https://lyntra-b.github.io/dj-lyntra/music-es.html</loc></url>
@@ -58,7 +58,9 @@ layout: null
   <url><loc>https://lyntra-b.github.io/dj-lyntra/llama-pt.html</loc></url>
   <url><loc>https://lyntra-b.github.io/dj-lyntra/llama-es.html</loc></url>
   <url><loc>https://lyntra-b.github.io/dj-lyntra/rintra-en.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://lyntra-b.github.io/dj-lyntra/dj-lyntra-profile-en.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://lyntra-b.github.io/dj-lyntra/dj-lyntra-profile-en.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://lyntra-b.github.io/dj-lyntra/dj-lyntra-profile-ko.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://lyntra-b.github.io/dj-lyntra/dj-lyntra-profile-de.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://lyntra-b.github.io/dj-lyntra/rintra-ko.html</loc></url>
   <url><loc>https://lyntra-b.github.io/dj-lyntra/rintra-pt.html</loc></url>
   <url><loc>https://lyntra-b.github.io/dj-lyntra/rintra-es.html</loc></url>
