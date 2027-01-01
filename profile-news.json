@@ -196,5 +196,27 @@
     "source_date": "2026-12-29",
     "source_url": "https://help.suno.com/en/articles/15389441",
     "comment": "AIで作ったというだけでは、作詞や曲の構想、制作指示など、人間がどこまで関わったのかは分かりません。制作過程を記録し、クリエイターの工夫も伝えられるのは良い試みだと思います。"
+  },
+  {
+    "profile": "rintra",
+    "date": "2027-01-01",
+    "category": "ai",
+    "headline": "ByteDance、操作できる仮想世界を生成するSeedWorldを発表",
+    "summary": "文章や画像、ラフ画などをもとに空間を生成し、物体の動きやカメラの視点、イベントを制御する世界モデル。招待企業向けプレビューから提供を開始した。",
+    "source": "ByteDance Seed",
+    "source_date": "2026-12-29",
+    "source_url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+    "comment": "中国系のAIは画像や映像に強いですね。こうした技術とアニメやゲームなどのサブカルチャーが融合していくのかもしれません。今後の創作がどう変わるか楽しみです。"
+  },
+  {
+    "profile": "rintra",
+    "date": "2027-01-01",
+    "category": "ai",
+    "headline": "Sakana AI、経産省・NEDOの研究開発事業に採択",
+    "summary": "東京拠点のAI研究開発企業Sakana AIは、フィジカルAI向けの言語モデルと世界モデルを事前学習から自社開発する計画を発表した。",
+    "source": "Sakana AI",
+    "source_date": "2026-12-25",
+    "source_url": "https://sakana.ai/nedo-sawara/",
+    "comment": "Sakana AIは東京に拠点を置き、海外出身の共同創業者もいる企業です。国産AIと一口に言っても、何をもって国産と呼ぶのか、なかなか難しいところですね。日本を拠点とするAI開発の今後に注目したいです。"
   }
 ]
