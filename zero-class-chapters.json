@@ -1045,5 +1045,203 @@
         "es": "Stray y el registro de arranque en el monitor de Toshihisa"
       }
     }
+  },
+  {
+    "number": 33,
+    "title": {
+      "ja": "近況",
+      "en": "Updates",
+      "ko": "근황",
+      "pt": "Notícias",
+      "es": "Noticias"
+    },
+    "summary": {
+      "ja": "仲間たちから届く近況が、離れて過ごす日々をつなぐ。",
+      "en": "Updates from friends keep them connected through days spent apart.",
+      "ko": "친구들의 근황이 떨어져 지내는 나날을 이어 준다.",
+      "pt": "Notícias dos amigos mantêm os laços apesar da distância.",
+      "es": "Las noticias de los amigos mantienen vivos los lazos a pesar de la distancia."
+    },
+    "links": [
+      {
+        "part": "single",
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669461018633"
+      }
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-33.webp",
+      "alt": {
+        "ja": "机に広げられたエレナの手紙と重ねられた封筒",
+        "en": "Elena’s letter on a desk beside a stack of envelopes",
+        "ko": "책상 위에 펼쳐진 엘레나의 편지와 쌓인 봉투",
+        "pt": "A carta de Elena sobre a mesa e uma pilha de envelopes",
+        "es": "La carta de Elena sobre el escritorio y varios sobres"
+      }
+    }
+  },
+  {
+    "number": 34,
+    "title": {
+      "ja": "岩畳",
+      "en": "Iwadatami",
+      "ko": "이와다타미",
+      "pt": "Iwadatami",
+      "es": "Iwadatami"
+    },
+    "summary": {
+      "ja": "秋の長瀞、岩畳を歩く仲間たち。久しぶりの時間を写真に残す。",
+      "en": "The friends spend time together at Nagatoro’s Iwadatami rocks in autumn and capture the moment in a photograph.",
+      "ko": "가을의 나가토로 이와다타미에서 친구들이 오랜만의 시간을 사진으로 남긴다.",
+      "pt": "No outono, os amigos se reencontram nas rochas de Iwadatami, em Nagatoro, e registram o momento em uma foto.",
+      "es": "En otoño, los amigos se reúnen en las rocas de Iwadatami, en Nagatoro, y guardan el momento en una foto."
+    },
+    "links": [
+      {
+        "part": "single",
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669461077911"
+      }
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-34.webp",
+      "alt": {
+        "ja": "長瀞の岩畳で撮った仲間6人の記念写真",
+        "en": "Group photograph of six friends at Nagatoro’s Iwadatami rocks",
+        "ko": "나가토로 이와다타미에서 찍은 친구 여섯 명의 기념사진",
+        "pt": "Foto dos seis amigos nas rochas de Iwadatami, em Nagatoro",
+        "es": "Foto de los seis amigos en las rocas de Iwadatami, Nagatoro"
+      }
+    }
+  },
+  {
+    "number": 35,
+    "title": {
+      "ja": "数えた答え",
+      "en": "The Counted Answer",
+      "ko": "세어 본 답",
+      "pt": "A resposta contada",
+      "es": "La respuesta contada"
+    },
+    "summary": {
+      "ja": "長瀞で過ごすひととき。利久と藍の会話に、これまでの時間が重なる。",
+      "en": "A quiet moment in Nagatoro brings their shared history into a conversation between Toshihisa and Ai.",
+      "ko": "나가토로의 조용한 시간, 도시히사와 아이의 대화에 지나온 시간이 겹친다.",
+      "pt": "Um momento tranquilo em Nagatoro reúne lembranças na conversa entre Toshihisa e Ai.",
+      "es": "Un instante tranquilo en Nagatoro reúne recuerdos en la conversación entre Toshihisa y Ai."
+    },
+    "links": [
+      {
+        "part": "single",
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669461141633"
+      }
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-35.webp",
+      "alt": {
+        "ja": "月明かりの岩畳にいる北里利久と白石藍",
+        "en": "Toshihisa Kitazato and Ai Shiraishi on moonlit rocks",
+        "ko": "달빛이 비치는 이와다타미의 기타자토 도시히사와 시라이시 아이",
+        "pt": "Toshihisa Kitazato e Ai Shiraishi nas rochas ao luar",
+        "es": "Toshihisa Kitazato y Ai Shiraishi sobre las rocas iluminadas por la luna"
+      }
+    }
+  },
+  {
+    "number": 36,
+    "title": {
+      "ja": "鍵",
+      "en": "The Key",
+      "ko": "열쇠",
+      "pt": "A chave",
+      "es": "La llave"
+    },
+    "summary": {
+      "ja": "ある端末を前に、藍と利久は大切なことに向き合う。",
+      "en": "With a device before them, Ai and Toshihisa face something important.",
+      "ko": "한 단말기를 앞에 두고 아이와 도시히사는 중요한 문제와 마주한다.",
+      "pt": "Diante de um dispositivo, Ai e Toshihisa encaram algo importante.",
+      "es": "Ante un dispositivo, Ai y Toshihisa se enfrentan a algo importante."
+    },
+    "links": [
+      {
+        "part": "single",
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669461207295"
+      }
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-36.webp",
+      "alt": {
+        "ja": "薄い半透明の黒い端末を手にする白石藍",
+        "en": "Ai Shiraishi holding a thin translucent black device",
+        "ko": "얇고 반투명한 검은 단말기를 든 시라이시 아이",
+        "pt": "Ai Shiraishi segura um dispositivo preto, fino e translúcido",
+        "es": "Ai Shiraishi sostiene un dispositivo negro, fino y translúcido"
+      }
+    }
+  },
+  {
+    "number": 37,
+    "title": {
+      "ja": "卒業式",
+      "en": "Graduation",
+      "ko": "졸업식",
+      "pt": "Formatura",
+      "es": "Graduación"
+    },
+    "summary": {
+      "ja": "卒業式の日、第0教室の仲間たちはそれぞれの節目を迎える。",
+      "en": "On graduation day, Class Zero’s friends reach a new milestone.",
+      "ko": "졸업식 날, 제0교실의 친구들은 각자의 새로운 전환점을 맞는다.",
+      "pt": "No dia da formatura, os amigos da Classe Zero chegam a um novo marco.",
+      "es": "El día de la graduación, los amigos de la Clase Cero llegan a una nueva etapa."
+    },
+    "links": [
+      {
+        "part": "single",
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669461259565"
+      }
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-37.webp",
+      "alt": {
+        "ja": "第0教室の前に並ぶ制服姿の仲間たち",
+        "en": "Uniformed friends in front of the Class Zero classroom",
+        "ko": "제0교실 앞에 선 교복 차림의 친구들",
+        "pt": "Amigos uniformizados diante da sala da Classe Zero",
+        "es": "Amigos uniformados delante del aula de la Clase Cero"
+      }
+    }
+  },
+  {
+    "number": 38,
+    "title": {
+      "ja": "一人の三年生",
+      "en": "A Third-Year Student",
+      "ko": "한 명의 3학년",
+      "pt": "Um aluno do terceiro ano",
+      "es": "Un estudiante de tercer año"
+    },
+    "summary": {
+      "ja": "三年生になった利久。仲間との交流が、次の一歩につながっていく。",
+      "en": "Now in his third year, Toshihisa takes another step through his encounters with friends.",
+      "ko": "3학년이 된 도시히사는 친구들과의 교류를 통해 다음 걸음을 내딛는다.",
+      "pt": "No terceiro ano, Toshihisa avança mais um passo através do convívio com os amigos.",
+      "es": "Ya en tercer año, Toshihisa da otro paso gracias al trato con sus amigos."
+    },
+    "links": [
+      {
+        "part": "single",
+        "url": "https://kakuyomu.jp/works/11054822668356571875/episodes/11054822669461312592"
+      }
+    ],
+    "image": {
+      "file": "assets/zero-class/chapter-38.webp",
+      "alt": {
+        "ja": "柔道場で白帯の北里と黒帯の新井",
+        "en": "Kitazato in a white belt and Arai in a black belt in a judo dojo",
+        "ko": "유도장에서 흰 띠의 기타자토와 검은 띠의 아라이",
+        "pt": "Kitazato de faixa branca e Arai de faixa preta no dojo de judô",
+        "es": "Kitazato con cinturón blanco y Arai con cinturón negro en el dojo de judo"
+      }
+    }
   }
 ]
